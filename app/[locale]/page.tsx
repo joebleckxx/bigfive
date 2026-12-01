@@ -1,4 +1,5 @@
-import { locales } from "@/i18n/routing";
+import { pageMetadata } from "@/lib/seo-metadata";
+import { organizationSchema } from "@/lib/structured-data";
 import ReportPreview from "@/app/components/report-preview";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -9,18 +10,13 @@ import { LanguageSwitcher } from "@/app/components/ui/language-switcher";
 import LegalFooter from "@/app/components/ui/legal-footer";
 import Image from "next/image";
 import { Brand } from "@/app/components/ui/logo";
-import { BRAND } from "@/lib/brand";
 import styles from "./home.module.css";
 import payStyles from "./pay/pay.module.css";
 import { AVATARS } from "@/lib/avatars";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({locale, namespace: "Website.home"});
-  const title = t("title"), description = t("description");
-  return { title, description, alternates: { canonical: `${SITE_URL}/${locale}`, languages: Object.fromEntries(locales.map(lang => [lang, `${SITE_URL}/${lang}`])) },
-    openGraph: { title, description, url: `${SITE_URL}/${locale}`, siteName: BRAND.name, type: "website", images: [{ url: `${SITE_URL}/${locale}/social-image`, width: 1200, height: 630, alt: title }] },
-    twitter: { card: "summary_large_image", title, description, images: [`${SITE_URL}/${locale}/social-image`] } };
+  return pageMetadata(locale, "home");
 }
 
 export default async function Page({
@@ -134,7 +130,7 @@ export default async function Page({
           <section className={styles.details}><h2>{tw("moreTitle")}</h2><p><Link href={`/${locale}/how-it-works`}>{tw("moreHow")}</Link>, {tw("moreBody")}</p><p><Link href={`/${locale}/pricing`}>{tw("morePricing")}</Link>.</p></section>
           {trustContent.founder && <section className={styles.details}><h2>{tw("founderTitle")}</h2><p>{trustContent.founder.story}</p><Link href={`/${locale}/about`}>{tw("meetFounder", {name: trustContent.founder.name})}</Link></section>}
           <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@graph": [
-            { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: BRAND.name, url: SITE_URL, logo: `${SITE_URL}/images/brand-j-green.png`, email: "support@hellotmj.com" },
+            organizationSchema(),
             { "@type": "Product", name: t("reportOffer.title"), description: tw("detailsBody"), image: `${SITE_URL}/${locale}/social-image`, category: "Personality report", brand: { "@id": `${SITE_URL}/#organization` }, offers: { "@type": "Offer", price: "1.00", priceCurrency: "USD", availability: "https://schema.org/InStock", url: `${SITE_URL}/${locale}/pricing` } }
           ] }).replace(/</g, "\\u003c") }} />
         </>

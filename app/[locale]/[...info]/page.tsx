@@ -1,3 +1,5 @@
+import { pageMetadata, type SeoPage } from "@/lib/seo-metadata";
+import { pageSchema, jsonLd, organizationSchema } from "@/lib/structured-data";
 import ReportPreview from '@/app/components/report-preview';
 import TMJBackground from '@/app/components/ui/background';
 import type { Metadata } from 'next';
@@ -14,7 +16,7 @@ import { AUDIT_UPDATED, CONTENT_PATHS, SITE_URL, trustContent } from '@/lib/site
 import styles from './info.module.css';
 
 type Params = { locale: string; info: string[] };
-const messageIds: Record<string, string> = {
+const messageIds: Record<string, Exclude<SeoPage, 'home' | 'privacy' | 'terms'>> = {
   pricing: 'pricing', 'how-it-works': 'how', 'sample-report': 'sample',
   about: 'about', 'vs/16personalities': 'compare16', 'vs/mindtypo': 'compareMind',
 };
@@ -27,13 +29,7 @@ export function generateStaticParams() {
 export async function generateMetadata({params}: {params: Promise<Params>}): Promise<Metadata> {
   const {locale, info} = await params; const path = info.join('/');
   if (!isValid(locale, path)) return {robots:{index:false,follow:false}};
-  const t = await getTranslations({locale, namespace:'Website'});
-  const title = t(`titles.${messageIds[path]}`), description = t(`descriptions.${messageIds[path]}`);
-  const url = `${SITE_URL}/${locale}/${path}`;
-  return { title:`${title} | tellmejoe.`, description,
-    alternates:{canonical:url, languages:Object.fromEntries(locales.map(lang => [lang, `${SITE_URL}/${lang}/${path}`]))},
-    openGraph:{title,description,url,type:'website',images:[{url:`${SITE_URL}/${locale}/social-image`,width:1200,height:630,alt:t('home.title')}]},
-    twitter:{card:'summary_large_image',title,description,images:[`${SITE_URL}/${locale}/social-image`]}};
+  return pageMetadata(locale, messageIds[path]);
 }
 
 export default async function InfoPage({params}: {params: Promise<Params>}) {
@@ -47,6 +43,11 @@ export default async function InfoPage({params}: {params: Promise<Params>}) {
   const date = new Intl.DateTimeFormat(locale, {dateStyle:'long', timeZone:'UTC'}).format(new Date(AUDIT_UPDATED));
   return <main className={styles.shell}><TMJBackground /><div className={styles.page}>
     <header className={styles.header}><Brand /><LanguageSwitcher /></header>
+    {path !== 'how-it-works' && <script type="application/ld+json" dangerouslySetInnerHTML={{__html: jsonLd(pageSchema({
+      page: messageIds[path] as Exclude<SeoPage, 'home' | 'how' | 'privacy' | 'terms'>,
+      locale, url: `${SITE_URL}/${locale}/${path}`, name: t(`titles.${messageIds[path]}`),
+      description: t(`descriptions.${messageIds[path]}`),
+    }))}} />}
     <article>
       <h1>{t(`titles.${messageIds[path]}`)}</h1>
       <p className={styles.intro}>{t(`descriptions.${messageIds[path]}`)}</p>
@@ -54,7 +55,7 @@ export default async function InfoPage({params}: {params: Promise<Params>}) {
         <p>{t('howIntro')}</p>
         {faq.map(item=><section key={item.question}><h2>{item.question}</h2><p>{item.answer}</p></section>)}
         <p><Link href={href('privacy')}>{t('common.privacy')}</Link> · <Link href={href('terms')}>{t('common.refundTerms')}</Link></p>
-        <script type='application/ld+json' dangerouslySetInnerHTML={{__html:JSON.stringify({'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(item=>({'@type':'Question',name:item.question,acceptedAnswer:{'@type':'Answer',text:item.answer}}))}).replace(/</g,'\\u003c')}} />
+        <script type='application/ld+json' dangerouslySetInnerHTML={{__html:jsonLd({'@context':'https://schema.org','@graph':[organizationSchema(),{'@type':'FAQPage','@id':`${SITE_URL}/${locale}/${path}#webpage`,url:`${SITE_URL}/${locale}/${path}`,inLanguage:locale,mainEntity:faq.map(item=>({'@type':'Question',name:item.question,acceptedAnswer:{'@type':'Answer',text:item.answer}}))}]})}} />
         <h2>{t('common.compare')}</h2><p><Link href={href('vs/16personalities')}>{t('titles.compare16')}</Link> · <Link href={href('vs/mindtypo')}>{t('titles.compareMind')}</Link></p>
       </>}
       {path === 'pricing' && <>

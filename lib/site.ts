@@ -1,4 +1,4 @@
-export const SITE_URL = "https://hellotmj.com";
+export const SITE_URL = "https://www.hellotmj.com";
 export const AUDIT_UPDATED = "2026-12-01";
 
 export const CONTENT_PATHS = ["pricing", "how-it-works", "sample-report", "about", "vs/16personalities", "vs/mindtypo"];
