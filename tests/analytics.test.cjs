@@ -62,14 +62,19 @@ test('webhook rejects invalid signatures, ignores unpaid sessions, and requests 
   const Stripe=require('stripe'); const secret='whsec_test_local';
   process.env.STRIPE_SECRET_KEY='sk_test_local';process.env.STRIPE_WEBHOOK_SECRET=secret;
   let captured=0,fail=false;
-  const route=load('app/api/stripe/webhook/route.ts',{'@/lib/analytics-server':{capturePayment:async()=>{if(fail)throw Error('offline');captured++;}},'@vercel/analytics/server':{track:async()=>{}},'next/server':{NextResponse:{json:(data,opts)=>Response.json(data,opts)}}},{console:{error:()=>{}}});
+  const heycatchEvents=[];
+  const route=load('app/api/stripe/webhook/route.ts',{'@/lib/analytics-server':{capturePayment:async()=>{if(fail)throw Error('offline');captured++;}},'@vercel/analytics/server':{track:async()=>{}},'@heycatch/sdk':{analytics:{init:()=>{},trackEvent:async(...args)=>heycatchEvents.push(args)}},'next/server':{NextResponse:{json:(data,opts)=>Response.json(data,opts)}}},{console:{error:()=>{}}});
   async function send(status,invalid=false){
-    const body=JSON.stringify({type:'checkout.session.completed',data:{object:{id:'cs_test',payment_status:status,amount_total:100}}});
+    const body=JSON.stringify({type:'checkout.session.completed',data:{object:{id:'cs_test',payment_status:status,amount_total:100,currency:'usd',metadata:{heycatch_distinct_id:'heycatch-visitor'}}}});
     const signature=Stripe.webhooks.generateTestHeaderString({payload:body,secret:invalid?'wrong':secret});
     return route.POST(new Request('http://localhost/api/stripe/webhook',{method:'POST',body,headers:{'stripe-signature':signature}}));
   }
   assert.equal((await send('paid',true)).status,400); assert.equal(captured,0);
   assert.equal((await send('unpaid')).status,200); assert.equal(captured,0);
   assert.equal((await send('paid')).status,200); assert.equal(captured,1);
+  assert.equal(heycatchEvents.length,1);
+  assert.equal(heycatchEvents[0][0],'payment_paid');
+  assert.equal(heycatchEvents[0][1].amount,1);
+  assert.equal(heycatchEvents[0][2].userId,'heycatch-visitor');
   fail=true; assert.equal((await send('paid')).status,503);
 });

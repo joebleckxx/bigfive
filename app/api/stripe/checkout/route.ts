@@ -14,10 +14,16 @@ export async function POST(req: Request) {
       req.headers.get("origin") ||
       "http://localhost:3000";
 
+    // The SDK attaches its anonymous visitor ID to same-origin requests.
+    // Persist it so the signed payment webhook can join the browser identity.
+    const heycatchDistinctId = req.headers.get("X-HeyCatch-Distinct-Id");
+
     const session = await stripe.checkout.sessions.create({
       mode: "payment",
       line_items: [{ price: process.env.STRIPE_PRICE_ID!, quantity: 1 }],
       metadata: {
+        ...(heycatchDistinctId && /^[a-zA-Z0-9_-]{1,200}$/.test(heycatchDistinctId)
+          ? { heycatch_distinct_id: heycatchDistinctId } : {}),
         locale: typeof locale === "string" && locale.length > 0 ? locale : "unknown",
         ...(typeof analytics?.distinctId === "string" && /^[a-zA-Z0-9_-]{1,100}$/.test(analytics.distinctId)
           ? { posthog_distinct_id: analytics.distinctId } : {}),

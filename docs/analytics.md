@@ -44,3 +44,11 @@ Append ?tmj_analytics_test=1 to a URL to mark the entire tab's events as integra
 Verification commands: npm run test:analytics, npx tsc --noEmit, npm run build (requires existing Stripe environment). Tests cover completion deduplication, retakes, DNT, analytics failures, URL sanitation, payment retry identity, webhook signatures and unpaid sessions. Actual paid production purchases must be verified from real signed webhooks; synthetic diagnostics do not prove real payment delivery.
 
 If data disappears: first check PostHog connector permissions and selected project, then the production deployment, host/key overrides, browser requests and Stripe webhook delivery status. Browser blocking and user preferences can prevent some events; no browser analytics guarantees 100% traffic coverage.
+
+## HeyCatch
+
+HeyCatch SDK 0.8.5 is initialized at module scope in `instrumentation-client.ts`, before hydration, using the publishable project key. It automatically captures pageviews, clicks and SPA navigation independently of the PostHog configuration described above. No auth flow or separate analytics consent banner is present in this app.
+
+Single-character paths redirect to `/?utm_source=heycatch&utm_campaign=<char>` through `next.config.ts`. The SDK supplies `X-HeyCatch-Distinct-Id` on same-origin checkout requests; the checkout route validates and saves that anonymous visitor ID in Stripe metadata. The signed webhook awaits `payment_paid` only for paid sessions carrying that ID, with amount and currency read from Stripe. Older checkout sessions without the ID are skipped. No Stripe session ID is used as a HeyCatch user identity. HeyCatch's public API does not expose an event deduplication key, so Stripe webhook redelivery can repeat this event.
+
+Publish the changes before checking the installation. Open the live app in a normal browser, interact for a few seconds, then press “I've installed” on the HeyCatch Install page. Automated browsers are filtered. Also check `/x` on the live domain to verify the short-link redirect.

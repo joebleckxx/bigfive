@@ -10,6 +10,7 @@
     "test:analytics": "node --test tests/analytics.test.cjs"
   },
   "dependencies": {
+    "@heycatch/sdk": "^0.8.5",
     "@react-pdf/renderer": "^4.3.2",
     "@vercel/analytics": "^1.6.1",
     "@vercel/speed-insights": "^1.3.1",

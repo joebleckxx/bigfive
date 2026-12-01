@@ -2,6 +2,9 @@ import Stripe from "stripe";
 import { NextResponse } from "next/server";
 import { track } from "@vercel/analytics/server";
 import { capturePayment } from "@/lib/analytics-server";
+import { analytics } from "@heycatch/sdk";
+
+analytics.init({ projectKey: "hck_pk_qEJ9111mAHekjJCLcxjyb2MmCtY6nQCW" });
 
 export const runtime = "nodejs";
 
@@ -48,6 +51,16 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: "analytics_delivery_failed" }, { status: 503 });
     }
     // A Vercel analytics failure must not make Stripe retry an already captured payment.
+    const heycatchUserId = session.metadata?.heycatch_distinct_id;
+    if (heycatchUserId) {
+      await analytics.trackEvent("payment_paid", {
+        locale: session.metadata?.locale ?? "unknown",
+        amount: (session.amount_total ?? 0) / 100,
+        currency: session.currency,
+        integration_test: !session.livemode || session.metadata?.analytics_test === "true",
+      }, { userId: heycatchUserId });
+    }
+
     try {
       if (session.livemode && session.metadata?.analytics_test !== "true") await track("payment_paid", {
         locale: session.metadata?.locale ?? "unknown",
