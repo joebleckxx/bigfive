@@ -1,19 +1,19 @@
 {
   "Home": {
     "avatarTeaser": {
-      "title": "Which profile is yours?",
+      "title": "Which personality type is yours?",
       "body": "Unlock your avatar and share your result with friends. Compare your profiles and avatars. See what you have in common and where you differ."
     },
     "reportOffer": {
       "title": "Your full personality report",
-      "body": "After the test, unlock your full result and download a PDF report you can return to anytime."
+      "body": "Take the free test - then unlock your full report for $1."
     },
     "landing": {
-      "headline": "Discover your",
-      "headlineAccent": "personality profile",
-      "questions": "25 simple questions. Just a few minutes.",
-      "profiles": "Based on established psychology. One of 16 personality profiles.",
-      "insights": "Practical insight into your strengths and blind spots.",
+      "headline": "Find your personality type",
+      "headlineAccent": "in a few minutes",
+      "questions": "The test is free. 25 simple questions. No account needed.",
+      "profiles": "Big Five traits, explained through one of 16 personality types.",
+      "insights": "Understand your strengths and blind spots. Put your patterns into words.",
       "cta": "Start the test"
     },
     "brand": {
@@ -667,5 +667,167 @@
         "In relationships you’re intense, vivid, and easy to read. People respond quickly to your energy, even if they can’t always keep up. Closeness emerges where there’s room for spontaneity, change, and emotion."
       ]
     }
+  },
+  "Website": {
+    "home": {
+      "title": "tellmejoe. - Free personality test, $1 full report",
+      "description": "Take a free 25-question personality test in a few minutes. Anonymous, no sign-up. Unlock your full 16-type report for $1, one-time.",
+      "audience": "For the curious friend who wants to feel understood - and compare notes.",
+      "how": "How does it work?",
+      "sample": "See a sample report",
+      "nav": "Before you start",
+      "communityAlt": "Illustrative collage of community portraits",
+      "avatarAlt": "Personality avatar {number} of 16",
+      "refund": "Not what you expected? Request a refund within 7 days, no questions asked. One refund per user.",
+      "refundTerms": "Refund terms",
+      "detailsTitle": "Know what your $1 unlocks",
+      "detailsBody": "Your personality type and avatar, trait scores, and six sections on your core, everyday patterns, strengths, blind spots, pressure and relationships. Download the PDF to keep.",
+      "detailsFree": "Answering is free. The full result costs $1. No account needed.",
+      "moreTitle": "A little more before you start?",
+      "moreHow": "Read how the 25 questions work",
+      "moreBody": "including what the result can and cannot tell you.",
+      "morePricing": "See what is free and what costs $1",
+      "founderTitle": "Why I built tellmejoe.",
+      "meetFounder": "Meet {name}",
+      "experiences": "Reader experiences",
+      "mentions": "Independent mentions"
+    },
+    "nav": {
+      "home": "Home",
+      "pricing": "Pricing",
+      "sample": "Sample report",
+      "how": "How it works & FAQ",
+      "about": "About",
+      "compare16": "vs 16Personalities",
+      "compareMind": "vs MindTypo",
+      "footer": "Footer"
+    },
+    "preview": {
+      "label": "Selected screenshots of the personality result",
+      "profileAlt": "Animator screenshot: avatar, your core and how you operate day to day",
+      "detailAlt": "Partially concealed report sections about strengths, blind spots, pressure and relationships",
+      "traitsAlt": "Personality traits screenshot with circular scores and five coloured trait bars",
+      "caption": "A glimpse of the result. Your answers shape your own profile."
+    },
+    "titles": {
+      "pricing": "Free personality test. $1 for your full report.",
+      "how": "How the personality test works",
+      "sample": "See what your $1 report contains",
+      "about": "About tellmejoe.",
+      "compare16": "tellmejoe. vs 16Personalities",
+      "compareMind": "tellmejoe. vs MindTypo"
+    },
+    "descriptions": {
+      "pricing": "Answer 25 questions for free. Unlock your personality type, avatar, trait scores and PDF report for $1 USD, once. No account or subscription.",
+      "how": "What the 25 questions measure, how Big Five traits become 16 tellmejoe. profiles, what accuracy means, and how retakes and refunds work.",
+      "sample": "A glimpse of your result: your personality avatar and trait charts. Just a few details, without revealing the whole report.",
+      "about": "A short personality test for self-reflection, operated by an individual sole proprietor in Sweden. Contact tellmejoe. for report or payment help.",
+      "compare16": "Compare a few-minute, $1 report with the free results and premium career tools at 16Personalities. Different frameworks, explained plainly.",
+      "compareMind": "Compare tellmejoe.’s 25 questions and $1 report with MindTypo’s 93-question test, free basic results and $9.90 complete report."
+    },
+    "common": {
+      "start": "Start the free test",
+      "updated": "Updated {date}",
+      "privacy": "Read the privacy policy",
+      "refundTerms": "Read the full refund terms",
+      "compare": "Compare before you decide",
+      "sample": "Read the sample report",
+      "methodology": "Read our methodology and limitations",
+      "terms": "Terms of Service",
+      "founder": "Meet the founder"
+    },
+    "howIntro": "For people who want words for their everyday patterns and something to compare with friends. This is a self-reflection tool, not a hiring or diagnostic assessment.",
+    "pricing": {
+      "freeTitle": "The test: free",
+      "freeBody": "25 questions. A few minutes. No account needed. Answer first, then decide whether to pay.",
+      "paidNotice": "The full result and personality type are behind the $1 unlock.",
+      "paidTitle": "Your full report: $1 USD",
+      "paidBody": "One payment for one result. No subscription.",
+      "features": [
+        "Your personality type and avatar",
+        "Five trait scores, plus emotional stability",
+        "Six sections: your core, everyday patterns, strengths, blind spots, pressure and relationships",
+        "A PDF you can download and keep"
+      ],
+      "buyTitle": "Know what you are buying",
+      "buyBody": "Read the sample before taking the test. A retake is free; unlocking its new result costs another $1.",
+      "paymentTitle": "Payment and refunds",
+      "paymentBody": "Secure checkout via Stripe. We do not receive your full card details.",
+      "refund": "Not what you expected? Request a refund within 7 days, no questions asked. One refund per user.",
+      "refundLink": "Full terms and how to request a refund",
+      "valueTitle": "A small, one-time purchase",
+      "valueBody": "Our full report is $1. MindTypo lists its complete personality report at $9.90. These are different reports: compare their contents, not just their prices.",
+      "compareLink": "See the comparison and source"
+    },
+    "sample": {
+      "title": "A little preview. Your own result is waiting.",
+      "body": "These selected details show how your result looks. Your own profile, avatar and trait scores depend on your answers.",
+      "included": "The full $1 result includes your core, everyday patterns, strengths, blind spots, responses under pressure and relationships, plus a PDF to keep."
+    },
+    "about": {
+      "title": "A short way to explore your patterns",
+      "body": "tellmejoe. offers a 25-question personality test and a $1 report. It is designed for personal reflection and conversations with friends.",
+      "operatorTitle": "Who operates the service?",
+      "operatorBody": "As described in our Terms of Service, tellmejoe. is operated by an individual sole proprietor based in Sweden.",
+      "contactTitle": "Questions about your report or payment?",
+      "contactBody": "Email support@hellotmj.com. For a refund request, include enough information to locate the transaction. Please do not send your card number.",
+      "howLink": "Read how the test works and what it can tell you"
+    },
+    "comparison": {
+      "intro": "Choose tellmejoe. for a short reflection exercise and a $1 PDF. Choose the other service if its free results, framework or additional tools fit what you need. We are not affiliated with either service.",
+      "caption": "What you get before and after paying",
+      "feature": "Feature",
+      "time": "Time",
+      "free": "Free access",
+      "paid": "Paid option",
+      "framework": "Framework",
+      "ourTime": "25 questions, a few minutes",
+      "mindTime": "93 questions, about 20–25 minutes",
+      "sixteenTime": "About 10 minutes",
+      "ourFree": "The questions; full result costs $1",
+      "mindFree": "Test, type, scores and brief explanation",
+      "sixteenFree": "Personality test and basic type results",
+      "ourPaid": "$1 USD once for one result and PDF",
+      "mindPaid": "Complete report: $9.90, one-time; taxes may apply",
+      "sixteenPaid": "Premium Career Suite; see current regional pricing on its website",
+      "ourFramework": "Big Five traits mapped to 16 tellmejoe. profiles",
+      "mindFramework": "Personality preferences inspired by Jungian typology",
+      "sixteenFramework": "Its own 16-type personality model",
+      "depthTitle": "Different products, different depth",
+      "mindDepth": "MindTypo offers longer assessments and AI-generated complete reports. tellmejoe. uses fixed profile descriptions across six sections and includes a downloadable PDF. A lower price does not mean the reports contain the same material.",
+      "sixteenDepth": "16Personalities offers free type descriptions and paid career guides, assessments and tools. tellmejoe. focuses on a brief personal report, strengths, blind spots and everyday relationships. It does not replace a career suite.",
+      "sourcesTitle": "Sources and date",
+      "sourcesBody": "Checked {date}. Prices and offers may change.",
+      "mindSource": "MindTypo: assessment length and free results",
+      "mindPrice": "MindTypo: complete report pricing",
+      "sixteenSource": "16Personalities: test length",
+      "sixteenPrice": "16Personalities: Premium Career Suite"
+    },
+    "faq": [
+      {
+        "question": "What do the 25 questions measure?",
+        "answer": "Five questions each explore extraversion, openness, conscientiousness, agreeableness and neuroticism: the Big Five traits. You answer on a five-point scale. Scores run from 0 to 100; they describe your answers, not your percentile among other people."
+      },
+      {
+        "question": "How do five traits become 16 personality types?",
+        "answer": "tellmejoe. uses its own mapping: social energy from extraversion, structure from conscientiousness, an orientation combining agreeableness and openness, and calmness from reversed neuroticism. Each axis is split around its midpoint to select one of 16 profiles. These are tellmejoe. profiles, not official MBTI four-letter types."
+      },
+      {
+        "question": "How accurate is it? Is this a clinical assessment?",
+        "answer": "The Big Five is the framework behind the questions, but that does not validate this particular 25-question test or its 16-profile mapping. We do not publish an independently measured accuracy rate. Use the report to reflect on patterns and talk with friends, not to diagnose a condition, hire someone or make a clinical decision."
+      },
+      {
+        "question": "What is free, and what costs $1?",
+        "answer": "Answering all 25 questions is free and needs no account. Your full result, personality type, avatar and downloadable PDF cost $1 USD, paid once for that result. There is no subscription. The free test does not include the full result."
+      },
+      {
+        "question": "Can I retake the test?",
+        "answer": "Yes. Retake resets your current result in this browser. Download your PDF first if you want to keep it. Answering again is free, but unlocking the new result requires another $1 payment. Small changes near a scoring midpoint can change your profile; a different result is not proof that your personality has changed."
+      },
+      {
+        "question": "What if the report is not what I expected?",
+        "answer": "Our terms allow a refund request within 7 days, no questions asked, limited to one refund per user. Email support@hellotmj.com with enough information to locate the payment. Checkout is handled by Stripe; tellmejoe. does not receive your full card details."
+      }
+    ]
   }
 }

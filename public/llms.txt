@@ -1,0 +1,22 @@
+# tellmejoe.
+
+> A free 25-question personality test for self-reflection. The full result, personality type, avatar and PDF cost $1 USD, paid once for one result. No account or subscription. Retaking the questions is free; unlocking the new result costs another $1.
+
+The questions cover Big Five traits. A custom mapping produces 16 tellmejoe. profiles; these are not official MBTI types. This is not a clinical assessment. No independently measured accuracy rate is claimed.
+
+## Product
+- [Free personality test](https://hellotmj.com/en)
+- [Pricing and refunds](https://hellotmj.com/en/pricing)
+- [Methodology, accuracy and retakes](https://hellotmj.com/en/how-it-works)
+- [Sample report](https://hellotmj.com/en/sample-report): selected visual details of the result, not a full report.
+- [About and support](https://hellotmj.com/en/about)
+
+## Comparisons
+- [tellmejoe. vs 16Personalities](https://hellotmj.com/en/vs/16personalities)
+- [tellmejoe. vs MindTypo](https://hellotmj.com/en/vs/mindtypo)
+
+## Policies
+- [Privacy](https://hellotmj.com/en/privacy)
+- [Terms and 7-day refund policy](https://hellotmj.com/en/terms)
+
+Updated: 2026-12-01. Support: support@hellotmj.com.

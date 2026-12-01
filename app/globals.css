@@ -2,6 +2,15 @@
 @import "tailwindcss";
 
 :root {
+  --tmj-link: #bca3ed;
+  --tmj-link-hover: #dbc5ff;
+  --tmj-link-underline: #bca3ed4d;
+  --tmj-text-heading: #f5f0ff;
+  --tmj-text-body: #b8b5c7;
+  --tmj-text-caption: #a59caf;
+  --tmj-section-body-size: .9375rem;
+  --tmj-section-body-leading: 1.65;
+  --tmj-section-title-size: 1.625rem;
   --background: #0b0c14;
   --foreground: #ffffff;
   --tmj-brand-gradient: linear-gradient(115deg, #a4afff 0%, #c4afff 48%, #f582d0 92%);
@@ -116,3 +125,16 @@ button,
 @media (max-width: 640px) {
   .tmj-page-spacing { padding-top: 32px; }
 }
+
+/* Shared editorial link colour and subtle one-pixel underline. */
+.tmj-editorial-link {
+  color: var(--tmj-link);
+  text-decoration: underline;
+  text-decoration-color: var(--tmj-link-underline);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+  transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+.tmj-editorial-link:hover { color: var(--tmj-link-hover); text-decoration-color: currentColor; }
+
+.tmj-footer { --tmj-link: #b3a0cf; --tmj-link-underline: #b3a0cf45; }

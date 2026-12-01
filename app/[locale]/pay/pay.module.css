@@ -26,7 +26,7 @@
 .benefit { position: relative; display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 16px; padding-bottom: 32px; }
 .step { display: grid; place-items: center; width: 52px; height: 60px; color: #b78aff; }
 .benefit h3 { margin: 3px 0 8px; color: #f3edff; font-size: 19px; line-height: 1.35; font-weight: 700; letter-spacing: -.02em; }
-.benefit p { margin: 0; color: #b8b5c7; font-size: 15px; line-height: 1.65; }
+.benefit p { margin: 0; color: var(--tmj-text-body); font-size: var(--tmj-section-body-size); line-height: var(--tmj-section-body-leading); }
 .socialProof {
   position: relative;
   margin-top: 24px;
@@ -89,8 +89,8 @@
 }
 
 .profilesTeaser { margin-top: 40px; padding-top: 32px; border-top: 1px solid #b99ae626; text-align: center; }
-.profilesTeaserTitle { max-width: 380px; margin: 0 auto; color: #f5f0ff; font-size: 26px; font-weight: 700; line-height: 1.2; letter-spacing: -.025em; text-wrap: balance; }
-.profilesTeaserBody { max-width: 390px; margin: 16px auto 0; color: #b8b5c7; font-size: 15px; line-height: 1.65; }
+.profilesTeaserTitle { max-width: 380px; margin: 0 auto; color: var(--tmj-text-heading); font-size: var(--tmj-section-title-size); font-weight: 700; line-height: 1.2; letter-spacing: -.025em; text-wrap: balance; }
+.profilesTeaserBody { max-width: 390px; margin: 16px auto 0; color: var(--tmj-text-body); font-size: var(--tmj-section-body-size); line-height: var(--tmj-section-body-leading); }
 .avatarWindow { position: relative; width: 78%; max-width: 340px; aspect-ratio: 1; margin: 28px auto 0; overflow: hidden; border-radius: 50%; mask-image: radial-gradient(circle closest-side, #000 62%, #000b 78%, transparent 100%); -webkit-mask-image: radial-gradient(circle closest-side, #000 62%, #000b 78%, transparent 100%); }
 .avatarCollage { position: absolute; inset: 0; isolation: isolate; }
 .teaserAvatar { position: absolute; left: var(--avatar-left); top: var(--avatar-top); display: block; width: 40%; max-width: none; height: auto; object-fit: contain; transform: translate(-50%, -50%); filter: drop-shadow(0 4px 6px #0005); }
@@ -100,4 +100,4 @@
 .teaserAvatar:nth-child(3) { --avatar-left: 67.63%; --avatar-top: 74.27%; z-index: 2; }
 .teaserAvatar:nth-child(4) { --avatar-left: 32.37%; --avatar-top: 74.27%; z-index: 3; }
 .teaserAvatar:nth-child(5) { --avatar-left: 21.47%; --avatar-top: 40.73%; z-index: 1; }
-.profilesTeaserCaption { margin: 16px 0 0; color: #a59caf; font-size: 13px; line-height: 1.5; }
+.profilesTeaserCaption { margin: 16px 0 0; color: var(--tmj-text-caption); font-size: .8125rem; line-height: 1.5; }

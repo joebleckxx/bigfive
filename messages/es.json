@@ -1,19 +1,19 @@
 {
   "Home": {
     "avatarTeaser": {
-      "title": "¿Cuál es tu perfil?",
+      "title": "¿Cuál es tu tipo de personalidad?",
       "body": "Desbloquea tu avatar y comparte tu resultado con amigos. Comparad vuestros perfiles y avatares. Descubrid qué tenéis en común y qué os diferencia."
     },
     "reportOffer": {
       "title": "Tu informe completo de personalidad",
-      "body": "Después del test, desbloquea tu resultado completo y descarga un informe PDF al que podrás volver cuando quieras."
+      "body": "Haz el test gratis - después desbloquea tu informe completo por 1 $."
     },
     "landing": {
-      "headline": "Descubre tu",
-      "headlineAccent": "perfil de personalidad",
-      "questions": "25 preguntas sencillas. Solo unos minutos.",
-      "profiles": "Basado en la psicología reconocida. Uno de 16 perfiles de personalidad.",
-      "insights": "Una visión práctica de tus fortalezas y puntos ciegos.",
+      "headline": "Descubre tu tipo de personalidad",
+      "headlineAccent": "en pocos minutos",
+      "questions": "El test es gratis. 25 preguntas sencillas. No necesitas una cuenta.",
+      "profiles": "Rasgos Big Five explicados a través de uno de 16 tipos de personalidad.",
+      "insights": "Comprende tus fortalezas y puntos ciegos. Pon en palabras tus patrones.",
       "cta": "Empezar el test"
     },
     "brand": {
@@ -662,5 +662,167 @@
         "En las relaciones eres intenso/a, vivo/a y fácil de percibir. La gente reacciona rápido a tu energía, aunque no siempre pueda seguirla. La cercanía aparece donde hay espacio para espontaneidad, cambio y emoción."
       ]
     }
+  },
+  "Website": {
+    "home": {
+      "title": "tellmejoe. - Test de personalidad gratis, informe completo por 1 $",
+      "description": "Haz un test de personalidad gratuito de 25 preguntas en pocos minutos. Anónimo, sin registro. Desbloquea tu informe completo de uno de 16 perfiles por 1 $, en un solo pago.",
+      "audience": "Para quienes sienten curiosidad, quieren sentirse comprendidos - y compartir impresiones.",
+      "how": "¿Cómo funciona?",
+      "sample": "Ver un informe de ejemplo",
+      "nav": "Antes de empezar",
+      "communityAlt": "Collage ilustrativo de retratos de la comunidad",
+      "avatarAlt": "Avatar de personalidad {number} de 16",
+      "refund": "¿No era lo que esperabas? Solicita un reembolso en un plazo de 7 días, sin dar explicaciones. Un reembolso por usuario.",
+      "refundTerms": "Condiciones de reembolso",
+      "detailsTitle": "Qué obtienes por 1 $",
+      "detailsBody": "Tu tipo de personalidad y avatar, puntuaciones y seis secciones sobre tu esencia, tu día a día, fortalezas, puntos ciegos, presión y relaciones. Descarga el PDF para guardarlo.",
+      "detailsFree": "Responder es gratis. El resultado completo cuesta 1 $. No necesitas una cuenta.",
+      "moreTitle": "¿Quieres saber algo más antes de empezar?",
+      "moreHow": "Descubre cómo funcionan las 25 preguntas",
+      "moreBody": "y qué puede y qué no puede decirte el resultado.",
+      "morePricing": "Descubre qué es gratis y qué cuesta 1 $",
+      "founderTitle": "Por qué creé tellmejoe.",
+      "meetFounder": "Conoce a {name}",
+      "experiences": "Experiencias de lectores",
+      "mentions": "Menciones independientes"
+    },
+    "nav": {
+      "home": "Inicio",
+      "pricing": "Precios",
+      "sample": "Informe de ejemplo",
+      "how": "Cómo funciona y preguntas frecuentes",
+      "about": "Acerca de",
+      "compare16": "vs 16Personalities",
+      "compareMind": "vs MindTypo",
+      "footer": "Pie de página"
+    },
+    "preview": {
+      "label": "Capturas seleccionadas del resultado de personalidad",
+      "profileAlt": "Captura del perfil Animator: avatar, tu esencia y cómo te desenvuelves día a día",
+      "detailAlt": "Secciones parcialmente ocultas sobre fortalezas, puntos ciegos, presión y relaciones",
+      "traitsAlt": "Captura de rasgos de personalidad con puntuaciones circulares y cinco barras de colores",
+      "caption": "Un vistazo al resultado. Tus respuestas dan forma a tu propio perfil."
+    },
+    "titles": {
+      "pricing": "Test de personalidad gratis. Informe completo por 1 $.",
+      "how": "Cómo funciona el test de personalidad",
+      "sample": "Descubre qué incluye tu informe de 1 $",
+      "about": "Acerca de tellmejoe.",
+      "compare16": "tellmejoe. vs 16Personalities",
+      "compareMind": "tellmejoe. vs MindTypo"
+    },
+    "descriptions": {
+      "pricing": "Responde gratis a 25 preguntas. Desbloquea tu tipo de personalidad, avatar, puntuaciones e informe PDF por 1 USD, en un solo pago. Sin cuenta ni suscripción.",
+      "how": "Qué miden las 25 preguntas, cómo los rasgos Big Five se convierten en 16 perfiles tellmejoe., la precisión y cómo repetir el test o solicitar un reembolso.",
+      "sample": "Un vistazo a tu resultado: tu avatar de personalidad y los gráficos de tus rasgos. Solo unos detalles, sin revelar todo el informe.",
+      "about": "Un breve test de personalidad para reflexionar sobre ti, gestionado por un empresario individual en Suecia. Contacta con tellmejoe. si necesitas ayuda con el informe o el pago.",
+      "compare16": "Compara un informe de 1 $ que obtienes en pocos minutos con los resultados gratuitos y las herramientas profesionales prémium de 16Personalities. Modelos diferentes, explicados con claridad.",
+      "compareMind": "Compara las 25 preguntas y el informe de 1 $ de tellmejoe. con el test de 93 preguntas de MindTypo, sus resultados básicos gratuitos y su informe completo de 9,90 $."
+    },
+    "common": {
+      "start": "Empezar el test gratis",
+      "updated": "Actualizado el {date}",
+      "privacy": "Leer la política de privacidad",
+      "refundTerms": "Leer las condiciones completas de reembolso",
+      "compare": "Compara antes de decidir",
+      "sample": "Ver el informe de ejemplo",
+      "methodology": "Leer nuestra metodología y sus limitaciones",
+      "terms": "Términos del servicio",
+      "founder": "Conoce al fundador"
+    },
+    "howIntro": "Para quienes quieren poner en palabras sus patrones cotidianos y compartirlos con amigos. Es una herramienta de reflexión personal, no una evaluación para contratar ni para diagnosticar.",
+    "pricing": {
+      "freeTitle": "El test: gratis",
+      "freeBody": "25 preguntas. Pocos minutos. Sin necesidad de cuenta. Responde primero y después decide si quieres pagar.",
+      "paidNotice": "El resultado completo y el tipo de personalidad se desbloquean por 1 $.",
+      "paidTitle": "Tu informe completo: 1 USD",
+      "paidBody": "Un pago por un resultado. Sin suscripción.",
+      "features": [
+        "Tu tipo de personalidad y avatar",
+        "Cinco puntuaciones de rasgos, más estabilidad emocional",
+        "Seis secciones: tu esencia, tu día a día, fortalezas, puntos ciegos, presión y relaciones",
+        "Un PDF para descargar y guardar"
+      ],
+      "buyTitle": "Sabe qué estás comprando",
+      "buyBody": "Mira el ejemplo antes de hacer el test. Repetirlo es gratis; desbloquear el nuevo resultado cuesta otro dólar.",
+      "paymentTitle": "Pago y reembolsos",
+      "paymentBody": "Pago seguro a través de Stripe. No recibimos los datos completos de tu tarjeta.",
+      "refund": "¿No era lo que esperabas? Solicita un reembolso en un plazo de 7 días, sin dar explicaciones. Un reembolso por usuario.",
+      "refundLink": "Condiciones completas y cómo solicitar un reembolso",
+      "valueTitle": "Una pequeña compra, una sola vez",
+      "valueBody": "Nuestro informe completo cuesta 1 $. MindTypo anuncia su informe completo de personalidad por 9,90 $. Son informes diferentes: compara su contenido, no solo el precio.",
+      "compareLink": "Ver la comparación y la fuente"
+    },
+    "sample": {
+      "title": "Un pequeño adelanto. Tu propio resultado te espera.",
+      "body": "Estos detalles seleccionados muestran cómo se ve tu resultado. Tu perfil, avatar y puntuaciones dependen de tus respuestas.",
+      "included": "El resultado completo de 1 $ incluye tu esencia, tu día a día, fortalezas, puntos ciegos, reacciones bajo presión y relaciones, además de un PDF para guardar."
+    },
+    "about": {
+      "title": "Una forma breve de explorar tus patrones",
+      "body": "tellmejoe. ofrece un test de personalidad de 25 preguntas y un informe de 1 $. Está pensado para la reflexión personal y las conversaciones con amigos.",
+      "operatorTitle": "¿Quién gestiona el servicio?",
+      "operatorBody": "Como explican nuestros términos del servicio, tellmejoe. está gestionado por un empresario individual con sede en Suecia.",
+      "contactTitle": "¿Preguntas sobre tu informe o tu pago?",
+      "contactBody": "Escribe a support@hellotmj.com. Para solicitar un reembolso, incluye la información necesaria para localizar la transacción. No envíes el número de tu tarjeta.",
+      "howLink": "Descubre cómo funciona el test y qué puede decirte"
+    },
+    "comparison": {
+      "intro": "Elige tellmejoe. para un ejercicio breve de reflexión y un PDF de 1 $. Elige el otro servicio si sus resultados gratuitos, modelo o herramientas adicionales se ajustan mejor a tus necesidades. No estamos afiliados a ninguno de los dos servicios.",
+      "caption": "Qué obtienes antes y después de pagar",
+      "feature": "Característica",
+      "time": "Tiempo",
+      "free": "Acceso gratuito",
+      "paid": "Opción de pago",
+      "framework": "Modelo",
+      "ourTime": "25 preguntas, pocos minutos",
+      "mindTime": "93 preguntas, unos 20–25 minutos",
+      "sixteenTime": "Unos 10 minutos",
+      "ourFree": "Las preguntas; el resultado completo cuesta 1 $",
+      "mindFree": "Test, tipo, puntuaciones y explicación breve",
+      "sixteenFree": "Test de personalidad y resultados básicos del tipo",
+      "ourPaid": "1 USD en un solo pago por un resultado y PDF",
+      "mindPaid": "Informe completo: 9,90 $, pago único; pueden aplicarse impuestos",
+      "sixteenPaid": "Premium Career Suite; consulta los precios actuales de tu región en su web",
+      "ourFramework": "Rasgos Big Five asociados a 16 perfiles tellmejoe.",
+      "mindFramework": "Preferencias de personalidad inspiradas en la tipología de Jung",
+      "sixteenFramework": "Su propio modelo de personalidad de 16 tipos",
+      "depthTitle": "Productos diferentes, distinto nivel de detalle",
+      "mindDepth": "MindTypo ofrece evaluaciones más largas e informes completos generados por IA. tellmejoe. usa descripciones de perfil predefinidas en seis secciones e incluye un PDF descargable. Un precio menor no significa que los informes contengan lo mismo.",
+      "sixteenDepth": "16Personalities ofrece descripciones de tipos gratuitas y guías, evaluaciones y herramientas profesionales de pago. tellmejoe. se centra en un breve informe personal, fortalezas, puntos ciegos y relaciones cotidianas. No sustituye a un conjunto de herramientas profesionales.",
+      "sourcesTitle": "Fuentes y fecha",
+      "sourcesBody": "Comprobado el {date}. Los precios y las ofertas pueden cambiar.",
+      "mindSource": "MindTypo: duración del test y resultados gratuitos",
+      "mindPrice": "MindTypo: precio del informe completo",
+      "sixteenSource": "16Personalities: duración del test",
+      "sixteenPrice": "16Personalities: Premium Career Suite"
+    },
+    "faq": [
+      {
+        "question": "¿Qué miden las 25 preguntas?",
+        "answer": "Cinco preguntas exploran cada uno de los rasgos Big Five: extraversión, apertura, responsabilidad, amabilidad y neuroticismo. Respondes en una escala de cinco puntos. Las puntuaciones van de 0 a 100 y describen tus respuestas, no tu percentil respecto a otras personas."
+      },
+      {
+        "question": "¿Cómo se convierten cinco rasgos en 16 tipos de personalidad?",
+        "answer": "tellmejoe. usa su propia correspondencia: energía social a partir de la extraversión, estructura a partir de la responsabilidad, una orientación que combina amabilidad y apertura, y calma a partir del neuroticismo invertido. Cada eje se divide alrededor de su punto medio para seleccionar uno de 16 perfiles. Son perfiles tellmejoe., no tipos oficiales MBTI de cuatro letras."
+      },
+      {
+        "question": "¿Qué precisión tiene? ¿Es una evaluación clínica?",
+        "answer": "Las preguntas se basan en el modelo Big Five, pero eso no valida este test concreto de 25 preguntas ni su correspondencia con 16 perfiles. No publicamos una tasa de precisión medida de forma independiente. Usa el informe para reflexionar sobre tus patrones y hablar con amigos, no para diagnosticar, contratar a alguien o tomar una decisión clínica."
+      },
+      {
+        "question": "¿Qué es gratis y qué cuesta 1 $?",
+        "answer": "Responder a las 25 preguntas es gratis y no requiere una cuenta. Tu resultado completo, tipo de personalidad, avatar y PDF descargable cuestan 1 USD, pagado una vez por ese resultado. No hay suscripción. El test gratuito no incluye el resultado completo."
+      },
+      {
+        "question": "¿Puedo repetir el test?",
+        "answer": "Sí. Repetirlo restablece tu resultado actual en este navegador. Descarga primero tu PDF si quieres conservarlo. Responder de nuevo es gratis, pero desbloquear el nuevo resultado requiere otro pago de 1 $. Pequeños cambios cerca del punto medio de una escala pueden cambiar tu perfil; un resultado diferente no demuestra que tu personalidad haya cambiado."
+      },
+      {
+        "question": "¿Y si el informe no era lo que esperaba?",
+        "answer": "Nuestros términos permiten solicitar un reembolso en un plazo de 7 días, sin dar explicaciones, con un límite de uno por usuario. Escribe a support@hellotmj.com con información suficiente para localizar el pago. Stripe gestiona el pago; tellmejoe. no recibe los datos completos de tu tarjeta."
+      }
+    ]
   }
 }

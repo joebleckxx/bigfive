@@ -1,10 +1,12 @@
 "use client";
 
+import { useTranslations } from "next-intl";
 import { BRAND } from "@/lib/brand";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 
-export default function LegalFooter() {
+export default function LegalFooter({ showExplore = false }: { showExplore?: boolean }) {
+  const tw = useTranslations("Website.nav");
   const params = useParams();
   const locale = (params?.locale as string) || "en";
 
@@ -21,32 +23,19 @@ export default function LegalFooter() {
   const t = labels[locale] ?? labels.en;
 
   return (
-    <footer className="mt-10 border-t border-[#FFFFFF33] pt-6">
-      <div className="flex items-center justify-center gap-3 text-xs text-white/45">
-        <Link
-          href={`/${locale}/privacy`}
-          className="hover:text-white/70 transition"
-        >
-          {t.privacy}
-        </Link>
-        <span className="opacity-70">·</span>
-        <Link
-          href={`/${locale}/terms`}
-          className="hover:text-white/70 transition"
-        >
-          {t.terms}
-        </Link>
-        <span className="opacity-70">·</span>
-        <a
-          href="mailto:support@hellotmj.com"
-          className="hover:text-white/70 transition"
-        >
-          {t.support}
-        </a>
-      </div>
+    <footer className="tmj-footer mt-10 border-t border-[#FFFFFF33] pt-6">
+      <nav aria-label={tw("footer")} className="mx-auto flex max-w-[35rem] flex-wrap justify-center gap-x-5 gap-y-1 text-[0.8125rem]">
+        <Link href={`/${locale}`} className="inline-flex min-h-11 items-center tmj-editorial-link">{tw("home")}</Link>
+        {showExplore && [["pricing", "pricing"], ["sample-report", "sample"], ["how-it-works", "how"], ["about", "about"], ["vs/16personalities", "compare16"], ["vs/mindtypo", "compareMind"]].map(([path,label]) => (
+          <Link key={path} href={`/${locale}/${path}`} className="inline-flex min-h-11 items-center tmj-editorial-link">{tw(label)}</Link>
+        ))}
+        <Link href={`/${locale}/privacy`} className="inline-flex min-h-11 items-center tmj-editorial-link">{t.privacy}</Link>
+        <Link href={`/${locale}/terms`} className="inline-flex min-h-11 items-center tmj-editorial-link">{t.terms}</Link>
+        <a href="mailto:support@hellotmj.com" className="inline-flex min-h-11 items-center tmj-editorial-link">{t.support}</a>
+      </nav>
 
-      <p className="mt-5 text-center text-xs text-white/40">
-        {BRAND.name} © {new Date().getFullYear()}
+      <p className="mt-5 text-center text-xs text-white/60">
+        <span className="text-[0.8125rem]">{BRAND.name}</span> © {new Date().getFullYear()}
       </p>
     </footer>
   );

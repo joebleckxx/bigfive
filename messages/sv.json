@@ -1,19 +1,19 @@
 {
   "Home": {
     "avatarTeaser": {
-      "title": "Vilken profil är du?",
+      "title": "Vilken personlighetstyp är du?",
       "body": "Lås upp din avatar och dela ditt resultat med vänner. Jämför era profiler och avatarer. Se vad ni har gemensamt och vad som skiljer er åt."
     },
     "reportOffer": {
       "title": "Din fullständiga personlighetsrapport",
-      "body": "Lås upp hela ditt resultat efter testet och ladda ner en PDF-rapport som du kan återvända till när du vill."
+      "body": "Gör det kostnadsfria testet - lås sedan upp hela rapporten för 1 USD."
     },
     "landing": {
-      "headline": "Upptäck din",
-      "headlineAccent": "personlighetsprofil",
-      "questions": "25 enkla frågor. Bara några minuter.",
-      "profiles": "Baserat på etablerad psykologi. En av 16 personlighetsprofiler.",
-      "insights": "Praktisk insikt i dina styrkor och blinda fläckar.",
+      "headline": "Hitta din personlighetstyp",
+      "headlineAccent": "på några minuter",
+      "questions": "Testet är gratis. 25 enkla frågor. Inget konto behövs.",
+      "profiles": "Big Five-drag förklarade genom en av 16 personlighetstyper.",
+      "insights": "Förstå dina styrkor och blinda fläckar. Sätt ord på dina mönster.",
       "cta": "Starta testet"
     },
     "brand": {
@@ -668,5 +668,167 @@
         "I relationer är du intensiv, levande och lätt att läsa. Människor reagerar snabbt på din energi, även om de inte alltid hinner med. Närhet uppstår där det finns utrymme för spontanitet, förändring och känslor."
       ]
     }
+  },
+  "Website": {
+    "home": {
+      "title": "tellmejoe. - Gratis personlighetstest, full rapport för 1 USD",
+      "description": "Gör ett gratis personlighetstest med 25 frågor på några minuter. Anonymt, utan registrering. Lås upp din fullständiga rapport för en av 16 typer för 1 USD, en gång.",
+      "audience": "För dig som är nyfiken och vill känna dig förstådd - och jämföra tankar med vänner.",
+      "how": "Hur fungerar det?",
+      "sample": "Se ett exempel på resultat",
+      "nav": "Innan du börjar",
+      "communityAlt": "Illustrativt collage av porträtt",
+      "avatarAlt": "Personlighetsavatar {number} av 16",
+      "refund": "Inte vad du förväntade dig? Begär återbetalning inom 7 dagar, utan att ange skäl. En återbetalning per användare.",
+      "refundTerms": "Återbetalningsvillkor",
+      "detailsTitle": "Vad får du för 1 USD?",
+      "detailsBody": "Din personlighetstyp och avatar, egenskapspoäng och sex avsnitt om din kärna, vardagsmönster, styrkor, blinda fläckar, press och relationer. Ladda ner PDF:en och spara den.",
+      "detailsFree": "Det är gratis att svara. Det fullständiga resultatet kostar 1 USD. Inget konto behövs.",
+      "moreTitle": "Vill du veta mer innan du börjar?",
+      "moreHow": "Läs hur de 25 frågorna fungerar",
+      "moreBody": "och vad resultatet kan och inte kan säga dig.",
+      "morePricing": "Se vad som är gratis och vad som kostar 1 USD",
+      "founderTitle": "Varför jag skapade tellmejoe.",
+      "meetFounder": "Möt {name}",
+      "experiences": "Användarnas erfarenheter",
+      "mentions": "Oberoende omnämnanden"
+    },
+    "nav": {
+      "home": "Hem",
+      "pricing": "Pris",
+      "sample": "Exempelresultat",
+      "how": "Så fungerar det och vanliga frågor",
+      "about": "Om oss",
+      "compare16": "Jämför med 16Personalities",
+      "compareMind": "Jämför med MindTypo",
+      "footer": "Sidfot"
+    },
+    "preview": {
+      "label": "Utvalda skärmbilder av personlighetsresultatet",
+      "profileAlt": "Animator-resultat: avatar, din kärna och hur du fungerar i vardagen",
+      "detailAlt": "Delvis dolda avsnitt om styrkor, blinda fläckar, press och relationer",
+      "traitsAlt": "Personlighetsdiagram med cirkulära poäng och fem färgade staplar",
+      "caption": "En glimt av resultatet. Dina svar formar din egen profil."
+    },
+    "titles": {
+      "pricing": "Gratis personlighetstest. Full rapport för 1 USD.",
+      "how": "Så fungerar personlighetstestet",
+      "sample": "Se vad din rapport för 1 USD innehåller",
+      "about": "Om tellmejoe.",
+      "compare16": "tellmejoe. jämfört med 16Personalities",
+      "compareMind": "tellmejoe. jämfört med MindTypo"
+    },
+    "descriptions": {
+      "pricing": "Svara gratis på 25 frågor. Lås upp din personlighetstyp, avatar, egenskapspoäng och PDF-rapport för 1 USD, en gång. Inget konto eller abonnemang.",
+      "how": "Vad de 25 frågorna mäter, hur Big Five-egenskaper blir 16 tellmejoe.-profiler, vad träffsäkerhet betyder och hur omtest och återbetalningar fungerar.",
+      "sample": "En glimt av ditt resultat: din personlighetsavatar och egenskapsdiagram. Några detaljer utan att visa hela rapporten.",
+      "about": "Ett kort personlighetstest för självreflektion, drivet av en enskild näringsidkare i Sverige. Kontakta tellmejoe. för hjälp med rapport eller betalning.",
+      "compare16": "Jämför en kort rapport för 1 USD med gratisresultat och betalda karriärverktyg hos 16Personalities. Olika modeller, enkelt förklarade.",
+      "compareMind": "Jämför tellmejoe.s 25 frågor och rapport för 1 USD med MindTypos 93 frågor, gratis grundresultat och fullständiga rapport för 9,90 USD."
+    },
+    "common": {
+      "start": "Starta det gratis testet",
+      "updated": "Uppdaterad {date}",
+      "privacy": "Läs integritetspolicyn",
+      "refundTerms": "Läs alla återbetalningsvillkor",
+      "compare": "Jämför innan du bestämmer dig",
+      "sample": "Se exempelresultatet",
+      "methodology": "Läs om vår metod och dess begränsningar",
+      "terms": "Användarvillkor",
+      "founder": "Möt grundaren"
+    },
+    "howIntro": "För dig som vill sätta ord på dina vardagsmönster och jämföra med vänner. Det här är ett verktyg för självreflektion, inte för rekrytering eller diagnostik.",
+    "pricing": {
+      "freeTitle": "Testet: gratis",
+      "freeBody": "25 frågor. Några minuter. Inget konto behövs. Svara först och bestäm sedan om du vill betala.",
+      "paidNotice": "Det fullständiga resultatet och personlighetstypen låses upp för 1 USD.",
+      "paidTitle": "Din fullständiga rapport: 1 USD",
+      "paidBody": "En betalning för ett resultat. Inget abonnemang.",
+      "features": [
+        "Din personlighetstyp och avatar",
+        "Fem egenskapspoäng samt emotionell stabilitet",
+        "Sex avsnitt: din kärna, vardagsmönster, styrkor, blinda fläckar, press och relationer",
+        "En PDF att ladda ner och spara"
+      ],
+      "buyTitle": "Se vad du köper",
+      "buyBody": "Titta på exemplet innan du gör testet. Att göra om testet är gratis; att låsa upp det nya resultatet kostar ytterligare 1 USD.",
+      "paymentTitle": "Betalning och återbetalning",
+      "paymentBody": "Säker betalning via Stripe. Vi får inte dina fullständiga kortuppgifter.",
+      "refund": "Inte vad du förväntade dig? Begär återbetalning inom 7 dagar, utan att ange skäl. En återbetalning per användare.",
+      "refundLink": "Fullständiga villkor och hur du begär återbetalning",
+      "valueTitle": "Ett litet engångsköp",
+      "valueBody": "Vår fullständiga rapport kostar 1 USD. MindTypo anger 9,90 USD för sin fullständiga personlighetsrapport. Det är olika rapporter: jämför innehållet, inte bara priset.",
+      "compareLink": "Se jämförelsen och källan"
+    },
+    "sample": {
+      "title": "En liten förhandstitt. Ditt eget resultat väntar.",
+      "body": "De här utvalda detaljerna visar hur resultatet ser ut. Din profil, avatar och dina egenskapspoäng beror på dina svar.",
+      "included": "Det fullständiga resultatet för 1 USD omfattar din kärna, vardagsmönster, styrkor, blinda fläckar, reaktioner under press och relationer samt en PDF att spara."
+    },
+    "about": {
+      "title": "Ett kort sätt att utforska dina mönster",
+      "body": "tellmejoe. erbjuder ett personlighetstest med 25 frågor och en rapport för 1 USD. Det är gjort för personlig reflektion och samtal med vänner.",
+      "operatorTitle": "Vem driver tjänsten?",
+      "operatorBody": "Som det står i våra användarvillkor drivs tellmejoe. av en enskild näringsidkare i Sverige.",
+      "contactTitle": "Frågor om rapporten eller betalningen?",
+      "contactBody": "Mejla support@hellotmj.com. Vid en återbetalningsbegäran behöver vi uppgifter som hjälper oss att hitta transaktionen. Skicka inte ditt kortnummer.",
+      "howLink": "Läs hur testet fungerar och vad det kan säga dig"
+    },
+    "comparison": {
+      "intro": "Välj tellmejoe. för en kort reflektionsövning och en PDF för 1 USD. Välj den andra tjänsten om dess gratisresultat, modell eller extra verktyg passar dig bättre. Vi är inte kopplade till någon av tjänsterna.",
+      "caption": "Vad du får före och efter betalning",
+      "feature": "Egenskap",
+      "time": "Tid",
+      "free": "Gratis tillgång",
+      "paid": "Betalt alternativ",
+      "framework": "Modell",
+      "ourTime": "25 frågor, några minuter",
+      "mindTime": "93 frågor, cirka 20–25 minuter",
+      "sixteenTime": "Cirka 10 minuter",
+      "ourFree": "Frågorna; fullständigt resultat kostar 1 USD",
+      "mindFree": "Test, typ, poäng och kort förklaring",
+      "sixteenFree": "Personlighetstest och grundläggande typresultat",
+      "ourPaid": "1 USD en gång för ett resultat och en PDF",
+      "mindPaid": "Fullständig rapport: 9,90 USD som engångsköp; skatt kan tillkomma",
+      "sixteenPaid": "Premium Career Suite; se aktuella regionala priser på webbplatsen",
+      "ourFramework": "Big Five-egenskaper omvandlade till 16 tellmejoe.-profiler",
+      "mindFramework": "Personlighetspreferenser inspirerade av Jungs typologi",
+      "sixteenFramework": "En egen modell med 16 personlighetstyper",
+      "depthTitle": "Olika produkter, olika djup",
+      "mindDepth": "MindTypo erbjuder längre test och AI-genererade fullständiga rapporter. tellmejoe. använder fasta profilbeskrivningar i sex avsnitt och innehåller en nedladdningsbar PDF. Lägre pris betyder inte att rapporterna har samma innehåll.",
+      "sixteenDepth": "16Personalities erbjuder gratis typbeskrivningar och betalda karriärguider, test och verktyg. tellmejoe. fokuserar på en kort personlig rapport, styrkor, blinda fläckar och vardagliga relationer. Det ersätter inte ett karriärpaket.",
+      "sourcesTitle": "Källor och datum",
+      "sourcesBody": "Kontrollerat {date}. Priser och erbjudanden kan ändras.",
+      "mindSource": "MindTypo: testets längd och gratisresultat",
+      "mindPrice": "MindTypo: pris för fullständig rapport",
+      "sixteenSource": "16Personalities: testets längd",
+      "sixteenPrice": "16Personalities: Premium Career Suite"
+    },
+    "faq": [
+      {
+        "question": "Vad mäter de 25 frågorna?",
+        "answer": "Fem frågor vardera undersöker extraversion, öppenhet, samvetsgrannhet, vänlighet och neuroticism: Big Five-egenskaperna. Du svarar på en femgradig skala. Poängen går från 0 till 100 och beskriver dina svar, inte din percentil jämfört med andra."
+      },
+      {
+        "question": "Hur blir fem egenskaper 16 personlighetstyper?",
+        "answer": "tellmejoe. använder en egen omvandling: social energi från extraversion, struktur från samvetsgrannhet, en inriktning som kombinerar vänlighet och öppenhet samt lugn från omvänd neuroticism. Varje axel delas runt mittpunkten för att välja en av 16 profiler. Det är tellmejoe.-profiler, inte officiella MBTI-typer med fyra bokstäver."
+      },
+      {
+        "question": "Hur träffsäkert är det? Är det en klinisk bedömning?",
+        "answer": "Frågorna bygger på Big Five, men det validerar inte just detta test med 25 frågor eller dess 16 profiler. Vi publicerar ingen oberoende uppmätt träffsäkerhet. Använd rapporten för reflektion och samtal med vänner, inte för diagnoser, rekrytering eller kliniska beslut."
+      },
+      {
+        "question": "Vad är gratis och vad kostar 1 USD?",
+        "answer": "Att svara på alla 25 frågor är gratis och kräver inget konto. Ditt fullständiga resultat, personlighetstyp, avatar och nedladdningsbara PDF kostar 1 USD, betalat en gång för just det resultatet. Det finns inget abonnemang. Det gratis testet omfattar inte det fullständiga resultatet."
+      },
+      {
+        "question": "Kan jag göra om testet?",
+        "answer": "Ja. Ett omtest återställer ditt nuvarande resultat i den här webbläsaren. Ladda ner PDF:en först om du vill spara den. Att svara igen är gratis, men att låsa upp det nya resultatet kräver en ny betalning på 1 USD. Små förändringar nära skalans mittpunkt kan ändra profilen; ett annat resultat bevisar inte att din personlighet har förändrats."
+      },
+      {
+        "question": "Vad händer om rapporten inte var vad jag förväntade mig?",
+        "answer": "Våra villkor tillåter en återbetalningsbegäran inom 7 dagar utan att ange skäl, begränsat till en återbetalning per användare. Mejla support@hellotmj.com med uppgifter så att vi kan hitta betalningen. Betalningen hanteras av Stripe; tellmejoe. får inte dina fullständiga kortuppgifter."
+      }
+    ]
   }
 }

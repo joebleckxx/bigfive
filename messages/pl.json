@@ -1,19 +1,19 @@
 {
   "Home": {
     "avatarTeaser": {
-      "title": "Który profil jest Twój?",
+      "title": "Który typ osobowości jest Twój?",
       "body": "Odblokuj swój avatar i podziel się wynikiem ze znajomymi. Porównajcie profile i awatary. Sprawdźcie, co Was łączy, a co różni."
     },
     "reportOffer": {
       "title": "Twój pełny raport osobowości",
-      "body": "Po teście odblokuj pełny wynik i pobierz raport PDF, do którego możesz wrócić w każdej chwili."
+      "body": "Zrób darmowy test - potem odblokuj pełny raport za 1 USD."
     },
     "landing": {
-      "headline": "Odkryj swój",
-      "headlineAccent": "profil osobowości",
-      "questions": "25 prostych pytań. Tylko kilka minut.",
-      "profiles": "W oparciu o uznaną psychologię. Jeden z 16 profili osobowości.",
-      "insights": "Praktyczny wgląd w Twoje mocne strony i słabe punkty.",
+      "headline": "Odkryj swój typ osobowości",
+      "headlineAccent": "w kilka minut",
+      "questions": "Test jest darmowy. 25 prostych pytań. Bez zakładania konta.",
+      "profiles": "Cechy Big Five wyjaśnione przez jeden z 16 typów osobowości.",
+      "insights": "Poznaj swoje mocne strony i słabe punkty. Nazwij swoje schematy.",
       "cta": "Rozpocznij test"
     },
     "brand": {
@@ -662,5 +662,167 @@
         "W relacjach jesteś intensywny, żywy i łatwy do wyczucia. Ludzie szybko reagują na Twoją energię, nawet jeśli nie zawsze potrafią za nią nadążyć. Bliskość pojawia się tam, gdzie jest przestrzeń na spontaniczność, zmienność i emocje."
       ]
     }
+  },
+  "Website": {
+    "home": {
+      "title": "tellmejoe. - Darmowy test osobowości, pełny raport za 1 USD",
+      "description": "Zrób darmowy test osobowości: 25 pytań w kilka minut. Anonimowo, bez rejestracji. Odblokuj pełny raport jednego z 16 typów za 1 USD, jednorazowo.",
+      "audience": "Dla tych, którzy chcą lepiej zrozumieć siebie - i porównać spostrzeżenia ze znajomymi.",
+      "how": "Jak to działa?",
+      "sample": "Zobacz przykładowy wynik",
+      "nav": "Zanim zaczniesz",
+      "communityAlt": "Ilustracyjny kolaż portretów społeczności",
+      "avatarAlt": "Awatar osobowości {number} z 16",
+      "refund": "Nie tego oczekiwałeś? Poproś o zwrot w ciągu 7 dni, bez podawania powodu. Jeden zwrot na użytkownika.",
+      "refundTerms": "Zasady zwrotów",
+      "detailsTitle": "Co odblokujesz za 1 USD?",
+      "detailsBody": "Twój typ osobowości i awatar, wyniki cech oraz sześć części o tym, co Cię napędza, codziennych zachowaniach, mocnych stronach, słabych punktach, presji i relacjach. Pobierz PDF i zachowaj go na później.",
+      "detailsFree": "Odpowiadanie jest darmowe. Pełny wynik kosztuje 1 USD. Nie potrzebujesz konta.",
+      "moreTitle": "Chcesz wiedzieć więcej, zanim zaczniesz?",
+      "moreHow": "Sprawdź, jak działa test z 25 pytaniami",
+      "moreBody": "oraz co wynik może Ci powiedzieć, a czego nie.",
+      "morePricing": "Sprawdź, co jest darmowe, a co kosztuje 1 USD",
+      "founderTitle": "Dlaczego stworzyłem tellmejoe.",
+      "meetFounder": "Poznaj: {name}",
+      "experiences": "Opinie użytkowników",
+      "mentions": "Niezależne wzmianki"
+    },
+    "nav": {
+      "home": "Start",
+      "pricing": "Cena",
+      "sample": "Przykładowy wynik",
+      "how": "Jak to działa i FAQ",
+      "about": "O nas",
+      "compare16": "Porównanie z 16Personalities",
+      "compareMind": "Porównanie z MindTypo",
+      "footer": "Stopka"
+    },
+    "preview": {
+      "label": "Wybrane zrzuty ekranu wyniku osobowości",
+      "profileAlt": "Wynik Animatora: awatar, główne cechy i codzienne zachowania",
+      "detailAlt": "Częściowo zasłonięte sekcje o mocnych stronach, słabych punktach, presji i relacjach",
+      "traitsAlt": "Wykresy cech osobowości: okrągłe wskaźniki i pięć kolorowych pasków",
+      "caption": "Fragment przykładowego wyniku. Twój profil zależy od Twoich odpowiedzi."
+    },
+    "titles": {
+      "pricing": "Darmowy test osobowości. Pełny raport za 1 USD.",
+      "how": "Jak działa test osobowości",
+      "sample": "Zobacz, co zawiera raport za 1 USD",
+      "about": "O tellmejoe.",
+      "compare16": "tellmejoe. a 16Personalities",
+      "compareMind": "tellmejoe. a MindTypo"
+    },
+    "descriptions": {
+      "pricing": "Odpowiedz bezpłatnie na 25 pytań. Odblokuj typ osobowości, awatar, wyniki cech i raport PDF za 1 USD, jednorazowo. Bez konta i subskrypcji.",
+      "how": "Co mierzy 25 pytań, jak cechy Big Five tworzą 16 profili tellmejoe., co oznacza trafność i jak działają ponowne testy oraz zwroty.",
+      "sample": "Fragment Twojego wyniku: awatar osobowości i wykresy cech. Kilka szczegółów, bez odsłaniania całego raportu.",
+      "about": "Krótki test osobowości do autorefleksji, prowadzony przez osobę z jednoosobową działalnością w Szwecji. Skontaktuj się z tellmejoe. w sprawie raportu lub płatności.",
+      "compare16": "Porównaj krótki raport za 1 USD z darmowymi wynikami i płatnymi narzędziami kariery 16Personalities. Różne podejścia, wyjaśnione prostym językiem.",
+      "compareMind": "Porównaj 25 pytań i raport za 1 USD w tellmejoe. z testem MindTypo: 93 pytania, darmowe wyniki podstawowe i pełny raport za 9,90 USD."
+    },
+    "common": {
+      "start": "Rozpocznij darmowy test",
+      "updated": "Aktualizacja: {date}",
+      "privacy": "Przeczytaj politykę prywatności",
+      "refundTerms": "Przeczytaj pełne zasady zwrotów",
+      "compare": "Porównaj, zanim zdecydujesz",
+      "sample": "Zobacz przykładowy wynik",
+      "methodology": "Poznaj metodologię i ograniczenia",
+      "terms": "Regulamin",
+      "founder": "Poznaj autora"
+    },
+    "howIntro": "Dla osób, które chcą nazwać swoje codzienne zachowania i porównać je ze znajomymi. To narzędzie do autorefleksji, nie do rekrutacji ani diagnozy.",
+    "pricing": {
+      "freeTitle": "Test: bezpłatny",
+      "freeBody": "25 pytań. Kilka minut. Bez zakładania konta. Najpierw odpowiedz, potem zdecyduj, czy chcesz zapłacić.",
+      "paidNotice": "Pełny wynik i typ osobowości odblokujesz za 1 USD.",
+      "paidTitle": "Pełny raport: 1 USD",
+      "paidBody": "Jedna płatność za jeden wynik. Bez subskrypcji.",
+      "features": [
+        "Twój typ osobowości i awatar",
+        "Wyniki pięciu cech oraz stabilność emocjonalna",
+        "Sześć części: główne cechy, codzienne zachowania, mocne strony, słabe punkty, presja i relacje",
+        "PDF do pobrania i zachowania"
+      ],
+      "buyTitle": "Zobacz, co kupujesz",
+      "buyBody": "Obejrzyj próbkę przed rozpoczęciem testu. Powtórzenie testu jest darmowe; odblokowanie nowego wyniku kosztuje kolejne 1 USD.",
+      "paymentTitle": "Płatność i zwroty",
+      "paymentBody": "Bezpieczna płatność przez Stripe. Nie otrzymujemy pełnych danych Twojej karty.",
+      "refund": "Nie tego oczekiwałeś? Poproś o zwrot w ciągu 7 dni, bez podawania powodu. Jeden zwrot na użytkownika.",
+      "refundLink": "Pełne zasady i sposób zgłoszenia zwrotu",
+      "valueTitle": "Niewielki, jednorazowy zakup",
+      "valueBody": "Nasz pełny raport kosztuje 1 USD. MindTypo podaje cenę 9,90 USD za pełny raport osobowości. To różne raporty: porównaj ich zawartość, nie tylko cenę.",
+      "compareLink": "Zobacz porównanie i źródło"
+    },
+    "sample": {
+      "title": "Mały podgląd. Twój własny wynik czeka.",
+      "body": "Te wybrane fragmenty pokazują wygląd wyniku. Twój profil, awatar i wyniki cech zależą od Twoich odpowiedzi.",
+      "included": "Pełny wynik za 1 USD obejmuje główne cechy, codzienne zachowania, mocne strony, słabe punkty, reakcje pod presją i relacje oraz PDF do zachowania."
+    },
+    "about": {
+      "title": "Krótki sposób na poznanie swoich zachowań",
+      "body": "tellmejoe. oferuje test osobowości z 25 pytaniami i raport za 1 USD. Służy osobistej refleksji i rozmowom ze znajomymi.",
+      "operatorTitle": "Kto prowadzi serwis?",
+      "operatorBody": "Zgodnie z regulaminem tellmejoe. jest prowadzone przez osobę z jednoosobową działalnością gospodarczą w Szwecji.",
+      "contactTitle": "Masz pytania o raport lub płatność?",
+      "contactBody": "Napisz na support@hellotmj.com. Przy prośbie o zwrot podaj dane pozwalające odnaleźć transakcję. Nie wysyłaj numeru karty.",
+      "howLink": "Sprawdź, jak działa test i czego możesz się z niego dowiedzieć"
+    },
+    "comparison": {
+      "intro": "Wybierz tellmejoe., jeśli chcesz krótkiej autorefleksji i PDF za 1 USD. Wybierz inny serwis, jeśli jego darmowe wyniki, model lub dodatkowe narzędzia lepiej odpowiadają Twoim potrzebom. Nie jesteśmy powiązani z żadnym z tych serwisów.",
+      "caption": "Co otrzymujesz przed płatnością i po niej",
+      "feature": "Cecha",
+      "time": "Czas",
+      "free": "Dostęp bezpłatny",
+      "paid": "Opcja płatna",
+      "framework": "Model",
+      "ourTime": "25 pytań, kilka minut",
+      "mindTime": "93 pytania, około 20–25 minut",
+      "sixteenTime": "Około 10 minut",
+      "ourFree": "Pytania; pełny wynik kosztuje 1 USD",
+      "mindFree": "Test, typ, wyniki cech i krótkie wyjaśnienie",
+      "sixteenFree": "Test osobowości i podstawowe wyniki typu",
+      "ourPaid": "1 USD jednorazowo za jeden wynik i PDF",
+      "mindPaid": "Pełny raport: 9,90 USD jednorazowo; mogą dojść podatki",
+      "sixteenPaid": "Premium Career Suite; aktualne ceny regionalne na stronie serwisu",
+      "ourFramework": "Cechy Big Five przeliczone na 16 profili tellmejoe.",
+      "mindFramework": "Preferencje osobowości inspirowane typologią Junga",
+      "sixteenFramework": "Własny model 16 typów osobowości",
+      "depthTitle": "Różne produkty, różna szczegółowość",
+      "mindDepth": "MindTypo oferuje dłuższe testy i pełne raporty generowane przez AI. tellmejoe. korzysta ze stałych opisów profili w sześciu częściach i zawiera PDF do pobrania. Niższa cena nie oznacza identycznej zawartości.",
+      "sixteenDepth": "16Personalities oferuje darmowe opisy typów oraz płatne poradniki kariery, testy i narzędzia. tellmejoe. skupia się na krótkim raporcie osobistym, mocnych stronach, słabych punktach i codziennych relacjach. Nie zastępuje pakietu narzędzi kariery.",
+      "sourcesTitle": "Źródła i data",
+      "sourcesBody": "Sprawdzono: {date}. Ceny i oferty mogą się zmienić.",
+      "mindSource": "MindTypo: długość testu i darmowe wyniki",
+      "mindPrice": "MindTypo: cena pełnego raportu",
+      "sixteenSource": "16Personalities: czas testu",
+      "sixteenPrice": "16Personalities: Premium Career Suite"
+    },
+    "faq": [
+      {
+        "question": "Co mierzy 25 pytań?",
+        "answer": "Po pięć pytań dotyczy ekstrawersji, otwartości, sumienności, ugodowości i neurotyczności, czyli cech Big Five. Odpowiadasz na pięciostopniowej skali. Wyniki od 0 do 100 opisują Twoje odpowiedzi, a nie pozycję procentylową względem innych osób."
+      },
+      {
+        "question": "Jak pięć cech tworzy 16 typów osobowości?",
+        "answer": "tellmejoe. stosuje własne przeliczenie: energia społeczna wynika z ekstrawersji, potrzeba struktury z sumienności, orientacja łączy ugodowość i otwartość, a spokój jest odwrotnością neurotyczności. Każda oś jest dzielona wokół środka, aby wybrać jeden z 16 profili. To profile tellmejoe., nie oficjalne czteroliterowe typy MBTI."
+      },
+      {
+        "question": "Czy wynik jest trafny? Czy to diagnoza kliniczna?",
+        "answer": "Pytania opierają się na modelu Big Five, ale nie oznacza to walidacji tego konkretnego testu z 25 pytaniami ani jego 16 profili. Nie publikujemy niezależnie zmierzonego wskaźnika trafności. Raport służy refleksji i rozmowom ze znajomymi, nie diagnozowaniu, rekrutacji ani decyzjom klinicznym."
+      },
+      {
+        "question": "Co jest darmowe, a co kosztuje 1 USD?",
+        "answer": "Odpowiedzi na wszystkie 25 pytań są darmowe i nie wymagają konta. Pełny wynik, typ osobowości, awatar i PDF do pobrania kosztują 1 USD, płatne jednorazowo za dany wynik. Nie ma subskrypcji. Darmowy test nie obejmuje pełnego wyniku."
+      },
+      {
+        "question": "Czy mogę powtórzyć test?",
+        "answer": "Tak. Ponowne podejście resetuje obecny wynik w tej przeglądarce. Najpierw pobierz PDF, jeśli chcesz go zachować. Ponowne odpowiadanie jest darmowe, ale odblokowanie nowego wyniku wymaga kolejnej płatności 1 USD. Niewielkie zmiany przy środku skali mogą zmienić profil; inny wynik nie dowodzi zmiany osobowości."
+      },
+      {
+        "question": "Co jeśli raport nie spełnia moich oczekiwań?",
+        "answer": "Regulamin pozwala poprosić o zwrot w ciągu 7 dni bez podawania powodu, z limitem jednego zwrotu na użytkownika. Napisz na support@hellotmj.com i podaj informacje pozwalające odnaleźć płatność. Obsługuje ją Stripe; tellmejoe. nie otrzymuje pełnych danych Twojej karty."
+      }
+    ]
   }
 }

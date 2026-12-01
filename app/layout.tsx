@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 import { BRAND } from "@/lib/brand";
 import { getLocale } from "next-intl/server";
 import { Analytics } from "@vercel/analytics/react";
@@ -7,6 +8,7 @@ import "./globals.css";
 import ProductAnalytics from "./components/analytics";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: BRAND.name,
   description: "Personality test",
 };

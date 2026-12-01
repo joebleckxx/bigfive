@@ -1,0 +1,27 @@
+.preview { width: 100%; margin: 36px 0; }
+.stage { position: relative; width: 100%; max-width: 760px; aspect-ratio: 1 / .84; margin-inline: auto; isolation: isolate; }
+.profile, .detail, .traits {
+  position: absolute;
+  width: 42%;
+  padding: 3px;
+  overflow: hidden;
+  border: 1px solid #ffffff14;
+  border-radius: clamp(10px, 2.5vw, 22px);
+  background: #191829;
+  box-shadow: 0 12px 28px #00000055;
+  transform-origin: 50% 95%;
+}
+.profile { left: 14%; top: 9%; transform: rotate(-10deg); z-index: 1; }
+.detail { left: 29%; top: 4%; transform: rotate(-1deg); z-index: 2; }
+.traits { right: 18%; top: 9%; transform: rotate(10deg); z-index: 3; }
+.screen { display: block; width: 100%; max-width: none; height: auto; mask-size: 100% 100%; mask-repeat: no-repeat; -webkit-mask-size: 100% 100%; -webkit-mask-repeat: no-repeat; }
+.profile .screen { mask-image: url('/graphics/masks/result-1.svg'); -webkit-mask-image: url('/graphics/masks/result-1.svg'); }
+.detail .screen { mask-image: url('/graphics/masks/result-2.svg'); -webkit-mask-image: url('/graphics/masks/result-2.svg'); }
+.traits .screen { mask-image: url('/graphics/masks/result-3.svg'); -webkit-mask-image: url('/graphics/masks/result-3.svg'); }
+.caption { text-align: center; margin-top: 16px; font-size: .8125rem; line-height: 1.5; color: var(--tmj-text-caption); }
+@media (max-width: 440px) {
+  .profile, .detail, .traits { padding: 1px; box-shadow: 0 8px 18px #00000044; }
+}
+
+/* A gentle edge fade, preserving the avatar and the colourful trait bars. */
+.stage { mask-image: radial-gradient(ellipse 72% 68% at 50% 43%, #000 62%, #000e 82%, #0008 100%); -webkit-mask-image: radial-gradient(ellipse 72% 68% at 50% 43%, #000 62%, #000e 82%, #0008 100%); }
