@@ -350,7 +350,7 @@ export default function PayPage() {
               </div>
 
               <div className="min-w-0 text-center">
-                <div className="mt-6 text-[2.6rem] font-semibold tracking-tight text-white">
+                <div className="mt-6 text-[2.6rem] font-semibold tracking-tight text-white blur-[3px]">
                   {profileName}
                 </div>
                 <div className="mx-auto mt-3 max-w-[20rem] text-[1.02rem] leading-relaxed text-white/72 italic">

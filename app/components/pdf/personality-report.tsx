@@ -1,23 +1,8 @@
 import React from "react";
+// Advance widths (em units) from the bundled Liberation Sans regular/bold fonts.
+import fontMetrics from "./font-metrics.json";
 import { BRAND } from "@/lib/brand";
-import {
-  Document,
-  Page,
-  Text,
-  View,
-  StyleSheet,
-  Image,
-  Svg,
-  Circle,
-  Defs,
-  LinearGradient,
-  Stop,
-  Rect,
-  Path,
-  Font
-} from "@react-pdf/renderer";
-
-type Trait = "E" | "O" | "C" | "A" | "N" | "S";
+import { Document, Page, Text, View, StyleSheet, Image, Svg, Circle, Defs, LinearGradient, Stop, Rect, Path, Font } from "@react-pdf/renderer";
 
 export type PdfProfileSection = {
   key: string;
@@ -60,206 +45,64 @@ export type PdfReportData = {
   disclaimer: string;
 };
 
-const C = {
-  bg: "#0b0c14",
-  cardBg: "#191829",
-  border: "#292739",
-  title: "rgba(255,255,255,0.90)",
-  brandAccent: "#9F7AEA",
-  titleAccentFirst: "#a4afff",
-  titleAccentSecond: "#f582d0",
-  text90: "rgba(255,255,255,0.90)",
-  text85: "rgba(255,255,255,0.85)",
-  text80: "rgba(255,255,255,0.80)",
-  text75: "rgba(255,255,255,0.75)",
-  text70: "rgba(255,255,255,0.70)",
-  text65: "rgba(255,255,255,0.65)",
-  text55: "rgba(255,255,255,0.55)",
-  text50: "rgba(255,255,255,0.50)",
-  text45: "rgba(255,255,255,0.45)",
-  text40: "rgba(255,255,255,0.40)",
-  barBg: "#2d293d",
-  gradStart: "#52D4FF",
-  gradMid: "#79C1FF",
-  gradMid2: "#B79FFF",
-  gradEnd: "#F087EE"
-};
+// The homepage previews use Arial. Liberation Sans preserves its metrics and
+// embeds accented glyphs, with an open font license bundled in public/fonts.
+if (typeof window !== "undefined") {
+  const base = window.location.origin;
+  Font.register({ family: "ReportSans", fonts: [
+    { src: `${base}/fonts/LiberationSans-Regular.ttf`, fontWeight: 400 },
+    { src: `${base}/fonts/LiberationSans-Bold.ttf`, fontWeight: 700 },
+    { src: `${base}/fonts/LiberationSans-Italic.ttf`, fontStyle: "italic" },
+  ] });
+}
+Font.registerHyphenationCallback((word) => [word]);
 
-const SECTION_ICON_SIZE = 18;
+const C = { bg: "#0d0c14", card: "#191829", border: "#232232", text: "#c2c1c8" };
+const SECTION_ICON_SIZE = 24;
 const SECTION_ICON_OPACITY = 1;
 const SECTION_ICON_COLORS = {
-  core: "#59CA73",
-  daily: "#57D6FF",
-  strengths: "#7CB6FF",
-  watchOut: "#A58EFF",
-  underPressure: "#C57EFF",
-  relationships: "#F582AE"
+  core: "#59CA73", daily: "#57D6FF", strengths: "#7CB6FF",
+  watchOut: "#A58EFF", underPressure: "#C57EFF", relationships: "#F582AE"
 } as const;
-
-let fontRegistered = false;
-
-// Embed the bundled font to preserve accented characters across all report languages.
-if (typeof window !== "undefined" && !fontRegistered) {
-  const baseUrl = window.location.origin;
-
-  Font.register({
-    family: "GeistSans",
-    fonts: [
-      { src: `${baseUrl}/fonts/GeistSans-Regular.ttf`, fontWeight: 400 },
-      { src: `${baseUrl}/fonts/GeistSans-Bold.ttf`, fontWeight: 700 }
-    ]
-  });
-
-  fontRegistered = true;
-}
-
+const TRAIT_COLORS: Record<string, [string, string, string]> = {
+  S: ["#20C979", "#42D65A", "#7BE58C"],
+  E: ["#4ED7FF", "#69C8FF", "#86E0FF"],
+  O: ["#7D66FF", "#A67EFF", "#C68BFF"],
+  C: ["#F25FB3", "#FF7DCC", "#FF9FB8"],
+  A: ["#FF9B5F", "#FFB15B", "#FFD08A"]
+};
+// A4 is the same aspect ratio as the three homepage screenshots. Dimensions
+// below are their desktop proportions scaled uniformly to PDF points.
 const styles = StyleSheet.create({
-  page: {
-    padding: 36,
-    paddingBottom: 60,
-    fontSize: 10,
-    fontFamily: "GeistSans",
-    color: "#FFFFFF",
-    backgroundColor: C.bg
-  },
-  pageBg: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0 },
-
-  headerRow: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    alignItems: "flex-start",
-    marginBottom: 18
-  },
-  brand: { flexDirection: "column" },
-  brandLogo: { width: 65, height: 14, objectFit: "contain" },
-  brandSubtitle: { fontSize: 9, color: C.text55, marginTop: 1 },
-
-  title: { fontSize: 26, lineHeight: 1.12, fontWeight: 700, marginBottom: 6, color: C.title },
-  sub: { fontSize: 10, lineHeight: 1.5, color: C.text75, marginBottom: 20 },
-
-  card: {
-    borderWidth: 1,
-    borderColor: C.border,
-    borderRadius: 18,
-    padding: 16,
-    marginBottom: 14,
-    backgroundColor: C.cardBg
-  },
-
-  profileRow: { flexDirection: "row", alignItems: "center" },
-  avatarWrap: {
-    width: 64,
-    height: 64,
-    borderRadius: 999,
-    marginRight: 14,
-    alignItems: "center",
-    justifyContent: "center",
-    backgroundColor: "#171922",
-    borderWidth: 1,
-    borderColor: C.border
-  },
-  avatarIcon: { width: 64, height: 64, objectFit: "contain" },
-  avatarFallback: { fontSize: 20, fontWeight: 700, color: C.text90 },
-  typeLabel: {
-    fontSize: 8.5,
-    color: C.text55,
-    marginBottom: 4,
-    letterSpacing: 0.6
-  },
-  typeName: { fontSize: 20, fontWeight: 700, color: C.text85 },
-  typeDesc: { fontSize: 10, color: C.text80, marginTop: 8, lineHeight: 1.35 },
-
-  sectionTitle: {
-    fontSize: 11,
-    fontWeight: 700,
-    marginBottom: 10,
-    color: C.text85
-  },
-
-  bigFiveHeader: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    alignItems: "center",
-    marginBottom: 12
-  },
-  bigFiveIconWrap: {
-    width: 42,
-    height: 42,
-    borderRadius: 999,
-    alignItems: "center",
-    justifyContent: "center",
-    backgroundColor: "#171922",
-    borderWidth: 1,
-    borderColor: C.border
-  },
-  bigFiveIcon: { width: 22, height: 22, objectFit: "contain" },
-  barRow: { marginBottom: 12 },
-  barTop: { flexDirection: "row", justifyContent: "space-between" },
-  barLabelRow: { flexDirection: "row", alignItems: "center" },
-  barLabel: { fontSize: 10, color: C.text80 },
-  barVal: { fontSize: 10, color: C.text70 },
-  barBg: {
-    height: 8,
-    borderRadius: 999,
-    backgroundColor: C.barBg,
-    marginTop: 5,
-    overflow: "hidden"
-  },
-  barFillWrap: { height: 8, borderRadius: 999, overflow: "hidden" },
-  barGradient: { width: "100%", height: "100%" },
-  barMetaRow: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    alignItems: "center",
-    marginTop: 4
-  },
-  barMetaText: { fontSize: 8.5, color: C.text45, lineHeight: 1.2 },
-  barMetaNote: { fontSize: 8.5, color: C.text55, marginTop: 3, lineHeight: 1.2 },
-  topTrait: { marginLeft: 6 },
-
-  // profile sections
-  psTitleRow: { flexDirection: "row", alignItems: "center", marginBottom: 10, paddingHorizontal: 10, paddingVertical: 9, borderRadius: 10, borderLeftWidth: 2 },
-  psKicker: {
-    fontSize: 10,
-    fontWeight: 700,
-    flex: 1,
-    color: C.text90,
-    letterSpacing: 0.6,
-    textTransform: "uppercase"
-  },
-  psIconWrap: {
-    width: 22,
-    height: 22,
-    flexShrink: 0,
-    alignItems: "center",
-    justifyContent: "center",
-    marginRight: 9
-  },
-
-  psBody: { fontSize: 10, color: C.text75, lineHeight: 1.45 },
-  psPara: { marginTop: 6 },
-
-  disclaimer: { fontSize: 8.5, color: C.text40, lineHeight: 1.3, marginTop: 8 },
-
-  footer: {
-    position: "absolute",
-    left: 36,
-    right: 36,
-    bottom: 24,
-    fontSize: 8.5,
-    color: C.text40,
-    textAlign: "center"
-  }
+  page: { minHeight: 841.89, maxHeight: 841.89, padding: 11, paddingTop: 14, paddingBottom: 16, fontFamily: "ReportSans", backgroundColor: C.bg, color: C.text },
+  card: { backgroundColor: C.card, borderWidth: 1, borderColor: C.border, borderRadius: 40, padding: 23 },
+  profile: { height: 342, alignItems: "center", paddingTop: 32, marginBottom: 36 },
+  avatar: { width: 180, height: 180, borderRadius: 90, objectFit: "cover" },
+  typeName: { fontSize: 34, fontWeight: 700, color: "#ffffff", textAlign: "center", marginTop: 27 },
+  typeDesc: { fontSize: 16, fontStyle: "italic", color: "#b8b7c0", textAlign: "center", marginTop: 12, lineHeight: 1.25 },
+  sections: { flexGrow: 1, gap: 18 },
+  section: { flexGrow: 1, justifyContent: "center" },
+  psTitleRow: { flexDirection: "row", alignItems: "center", minHeight: 58, padding: 16, borderRadius: 18, borderLeftWidth: 2, marginBottom: 14, overflow: "hidden" },
+  titleTint: { position: "absolute", top: 0, bottom: 0, left: 0, right: 0 },
+  psIconWrap: { width: 24, marginRight: 17 },
+  psKicker: { flex: 1, fontSize: 15.5, fontWeight: 700, letterSpacing: 0.7, textTransform: "uppercase", color: "#e5e5ec" },
+  psBody: { fontSize: 16, lineHeight: 1.6 },
+  traits: { flexGrow: 1, paddingTop: 37, paddingBottom: 30 },
+  traitsTitle: { fontSize: 16, letterSpacing: 2, textTransform: "uppercase", textAlign: "center", color: "#f1f0f5" },
+  circles: { flexDirection: "row", marginTop: 46, marginBottom: 46 },
+  circleItem: { flex: 1, alignItems: "center" },
+  ring: { width: 96, height: 96, alignItems: "center", justifyContent: "center" },
+  ringSvg: { position: "absolute", left: 0, top: 0, width: 96, height: 96 },
+  ringValue: { fontSize: 24, color: "#ffffff" },
+  circleLabel: { fontSize: 16, textAlign: "center", marginTop: 20 },
+  circlePole: { fontSize: 16, textAlign: "center", marginTop: 9 },
+  bars: { borderTopWidth: 1, borderTopColor: "#33313f", paddingTop: 29, flexGrow: 1, justifyContent: "space-between" },
+  barTop: { flexDirection: "row", justifyContent: "space-between", fontSize: 16, color: "#e9e8ee" },
+  bar: { height: 11, marginTop: 16, borderRadius: 6, backgroundColor: "#302e3e", overflow: "hidden" },
+  poles: { flexDirection: "row", justifyContent: "space-between", marginTop: 11, fontSize: 14, color: "#7c7988" },
+  disclaimer: { fontSize: 6, color: "#777481", textAlign: "center", marginTop: 4, lineHeight: 1.2 },
 });
-
-function clampPct(n: number) {
-  return Math.max(0, Math.min(100, Math.round(n)));
-}
-
-function getYearFromISO(dateISO: string) {
-  const y = Number(String(dateISO).slice(0, 4));
-  return Number.isFinite(y) ? String(y) : String(new Date().getFullYear());
-}
+function clampPct(n: number) { return Math.max(0, Math.min(100, Math.round(n))); }
 
 function SectionIcon({ sectionKey }: { sectionKey: string }) {
   const color =
@@ -362,200 +205,111 @@ function SectionIcon({ sectionKey }: { sectionKey: string }) {
   }
 }
 
-function PageBackground() {
-  return (
-    <View style={styles.pageBg} fixed>
-      <Svg width="100%" height="100%" viewBox="0 0 595 842">
-        <Defs>
-          <LinearGradient id="pageBaseBg" x1="0" y1="0" x2="0" y2="1">
-            <Stop offset="0%" stopColor="#282846" />
-            <Stop offset="48%" stopColor="#141321" />
-            <Stop offset="100%" stopColor="#0b0c14" />
-          </LinearGradient>
-        </Defs>
-        <Rect x="0" y="0" width="595" height="842" fill="url(#pageBaseBg)" />
+
+function textLines(text: string, width: number, size: number, bold = false) {
+  const metrics: Record<string, number> = bold ? fontMetrics.bold : fontMetrics.regular;
+  let lines = 1, used = 0;
+  for (const word of text.split(/\s+/)) {
+    const length = [...word].reduce((sum, char) => sum + (metrics[char] ?? 0.6) * size + (bold ? 0.7 : 0), 0);
+    if (used && used + size * 0.278 + length > width) { lines++; used = length; }
+    else used += (used ? size * 0.278 : 0) + length;
+  }
+  return lines;
+}
+
+function SectionGroup({ sections, height }: { sections: PdfProfileSection[]; height: number }) {
+  // Fit actual translated copy before rendering; never clip it or add a fourth page.
+  const heights = sections.map(section => 60 + Math.max(58, textLines(section.title.toUpperCase(), 450, 15.5, true) * 18 + 32)
+    + 14 + textLines(section.lines.join(" "), 523, 16) * 25.6);
+  const available = height - Math.max(0, sections.length - 1) * 18;
+  const total = heights.reduce((sum, value) => sum + value, 0);
+  const scale = Math.min(1, available / total);
+  const extra = Math.max(0, available - total) / sections.length;
+  return <View style={[styles.sections, { height, flexGrow: 0, flexShrink: 0 }]}>
+    {sections.map((section, index) => <ProfileSection key={section.key} section={section} scale={scale} height={heights[index] * scale + extra} />)}
+  </View>;
+}
+
+function ProfileSection({ section, scale, height }: { section: PdfProfileSection; scale: number; height: number }) {
+  const accent = SECTION_ICON_COLORS[section.key as keyof typeof SECTION_ICON_COLORS] ?? SECTION_ICON_COLORS.core;
+  return <View style={[styles.card, styles.section, { height, flexGrow: 0, flexShrink: 0, padding: 23 * scale }]}>
+    <View style={[styles.psTitleRow, { borderLeftColor: accent, minHeight: 58 * scale, padding: 16 * scale, marginBottom: 14 * scale }]}>
+      <Svg style={styles.titleTint} viewBox="0 0 526 58" preserveAspectRatio="none">
+        <Defs><LinearGradient id={`section-${section.key}`} x1="0" y1="0" x2="1" y2="0">
+          <Stop offset="0%" stopColor={accent} stopOpacity={0.14} />
+          <Stop offset="100%" stopColor={accent} stopOpacity={0.01} />
+        </LinearGradient></Defs>
+        <Rect width="526" height="58" fill={`url(#section-${section.key})`} />
       </Svg>
+      <View style={styles.psIconWrap}><SectionIcon sectionKey={section.key} /></View>
+      <Text style={[styles.psKicker, { fontSize: 15.5 * scale }]}>{section.title}</Text>
     </View>
-  );
+    <Text style={[styles.psBody, { fontSize: 16 * scale }]}>{section.lines.map(line => line.trim()).filter(Boolean).join(" ")}</Text>
+  </View>;
 }
 
-function ReportHeader({ data }: { data: PdfReportData }) {
-  return (
-    <View style={styles.headerRow} fixed>
-      <View style={{ flexDirection: "row", alignItems: "center", gap: 9 }}>
-        {/* eslint-disable-next-line jsx-a11y/alt-text */}
-        <Image src={data.logoImageUrl ?? BRAND.logoSrc} style={{ width: 32, height: 32, borderRadius: 9 }} />
-        <View>
-          <Text style={{ fontSize: 13, fontWeight: 700, color: "#42D65A" }}>{BRAND.name}</Text>
-        </View>
-      </View>
+function TraitRing({ row }: { row: PdfReportData["bigFive"][number] }) {
+  const value = clampPct(row.value);
+  const colors = TRAIT_COLORS[row.key] ?? TRAIT_COLORS.O;
+  const angle = value / 100 * Math.PI * 2;
+  const endX = 48 + 44 * Math.sin(angle);
+  const endY = 48 - 44 * Math.cos(angle);
+  return <View style={styles.circleItem}>
+    <View style={styles.ring}>
+      <Svg style={styles.ringSvg} viewBox="0 0 96 96">
+        <Circle cx="48" cy="48" r="39" stroke={colors[0]} strokeOpacity={0.12} strokeWidth="2" fill="none" />
+        <Circle cx="48" cy="48" r="44" stroke="#2c304b" strokeWidth="7" fill="none" />
+        {value === 100 ? <Circle cx="48" cy="48" r="44" stroke={colors[1]} strokeWidth="7" fill="none" /> : value > 0 ?
+          <Path d={`M48 4 A44 44 0 ${value > 50 ? 1 : 0} 1 ${endX} ${endY}`} stroke={colors[1]} strokeWidth="7" strokeLinecap="round" fill="none" /> : null}
+      </Svg>
+      <Text style={styles.ringValue}>{value}%</Text>
     </View>
-  );
-}
-
-const TRAIT_COLORS: Record<string, [string, string, string]> = {
-  S: ["#20C979", "#42D65A", "#7BE58C"],
-  E: ["#4ED7FF", "#69C8FF", "#86E0FF"],
-  O: ["#7D66FF", "#A67EFF", "#C68BFF"],
-  C: ["#F25FB3", "#FF7DCC", "#FF9FB8"],
-  A: ["#FF9B5F", "#FFB15B", "#FFD08A"]
-};
-
-function blendColor(from: string, to: string, amount: number) {
-  const channels = [1, 3, 5].map((offset) => {
-    const start = parseInt(from.slice(offset, offset + 2), 16);
-    const end = parseInt(to.slice(offset, offset + 2), 16);
-    return Math.round(start + (end - start) * amount).toString(16).padStart(2, "0");
-  });
-  return `#${channels.join("")}`;
-}
-
-function titleGradient(position: number) {
-  return position <= 0.48
-    ? blendColor("#a4afff", "#c4afff", position / 0.48)
-    : blendColor("#c4afff", "#f582d0", Math.min(1, (position - 0.48) / 0.44));
-}
-
-function Footer({ data }: { data: PdfReportData }) {
-  return (
-    <Text style={styles.footer} fixed>
-      {BRAND.name} © {getYearFromISO(data.dateISO)}
-    </Text>
-  );
+    <Text style={styles.circleLabel}>{row.label}</Text>
+    <Text style={[styles.circlePole, { color: colors[1] }]}>{value >= 50 ? row.rightPole : row.leftPole}</Text>
+  </View>;
 }
 
 export function PersonalityReportPDF({ data }: { data: PdfReportData }) {
-  const showAvatar = true;
-
-  const bigFiveOrder: Trait[] = ["S", "E", "O", "C", "A", "N"];
-  const bigFiveMap = new Map(data.bigFive.map((row) => [row.key, row]));
-  const isBigFiveRow = (
-    row: PdfReportData["bigFive"][number] | undefined
-  ): row is PdfReportData["bigFive"][number] => Boolean(row);
-
-  const orderedBigFive = [
-    ...bigFiveOrder.map((key) => bigFiveMap.get(key)).filter(isBigFiveRow),
-    ...data.bigFive.filter((row) => !bigFiveOrder.includes(row.key as Trait))
-  ];
-
-  const sections = (data.profileSections ?? []).filter(
-    (s) => Array.isArray(s.lines) && s.lines.length > 0
-  );
-
-  return (
-    <Document title={`${BRAND.name} — ${data.typeName}`} author={BRAND.name}>
-      {/* PAGE 1+: header + hero + profile + 6 sections (wrap across pages) */}
-      <Page size="A4" style={styles.page} wrap>
-        <PageBackground />
-        <ReportHeader data={data} />
-
-        <Text style={styles.title}>
-          {data.titleBefore}{" "}
-          {[...data.titleAccent].map((character, index, characters) => (
-            <Text key={index} style={{ color: titleGradient(index / Math.max(1, characters.length - 1)) }}>{character}</Text>
-          ))}
-        </Text>
-        <Text style={styles.sub}>{data.subtitle}</Text>
-
-        {/* Profile card */}
-        <View style={styles.card}>
-          <View style={styles.profileRow}>
-            {showAvatar && (
-              <View style={styles.avatarWrap}>
-                {data.avatarUrl ? (
-                  // eslint-disable-next-line jsx-a11y/alt-text
-                  <Image
-                    style={styles.avatarIcon}
-                    src={data.avatarUrl}
-                  />
-                ) : (
-                  <Text style={styles.avatarFallback}>
-                    {data.typeName?.charAt(0) || "?"}
-                  </Text>
-                )}
-              </View>
-            )}
-
-            <View style={{ flexGrow: 1, flexShrink: 1 }}>
-              <Text style={styles.typeName}>{data.typeName}</Text>
-              <Text style={styles.typeDesc}>{data.typeDescription}</Text>
-            </View>
-          </View>
-        </View>
-
-        {/* Keep each section together when paginating. */}
-        {sections.map((section) => {
-          const accent = SECTION_ICON_COLORS[section.key as keyof typeof SECTION_ICON_COLORS] ?? SECTION_ICON_COLORS.core;
-          const copy = section.lines.map((line) => line.trim()).filter(Boolean).join(" ");
-          return (
-            <View key={section.key} style={styles.card} wrap={false}>
-              <View style={[styles.psTitleRow, { backgroundColor: blendColor(C.cardBg, accent, 0.08), borderLeftColor: blendColor(C.cardBg, accent, 0.6) }]}>
-                <View style={styles.psIconWrap}>
-                  <SectionIcon sectionKey={section.key} />
-                </View>
-                <Text style={styles.psKicker}>{section.title}</Text>
-              </View>
-              <Text style={styles.psBody}>{copy}</Text>
-            </View>
-          );
-        })}
-
-        <Footer data={data} />
-      </Page>
-
-      {/* LAST PAGE: Big Five details */}
-      <Page size="A4" style={styles.page}>
-        <PageBackground />
-        <ReportHeader data={data} />
-
-        <View style={styles.card}>
-          <View style={styles.bigFiveHeader}>
-            <Text style={styles.sectionTitle}>{data.traitsTitle}</Text>
-            {data.bigFiveIconUrl ? (
-              <View style={styles.bigFiveIconWrap}>
-                {/* eslint-disable-next-line jsx-a11y/alt-text */}
-                <Image style={styles.bigFiveIcon} src={data.bigFiveIconUrl} />
-              </View>
-            ) : null}
-          </View>
-
-          {orderedBigFive.map((row) => (
-            <View key={row.key} style={styles.barRow}>
-              <View style={styles.barTop}>
-                <View style={styles.barLabelRow}>
-                  <Text style={styles.barLabel}>{row.label}</Text>
-                </View>
-                <Text style={[styles.barVal, { color: (TRAIT_COLORS[row.key] ?? TRAIT_COLORS.O)[1], fontWeight: 700 }]}>{clampPct(row.value)}%</Text>
-              </View>
-
-              <View style={styles.barBg}>
-                <View style={[styles.barFillWrap, { width: `${clampPct(row.value)}%` }]}>
-                  <Svg style={styles.barGradient} viewBox="0 0 100 8" preserveAspectRatio="none">
-                    <Defs>
-                      <LinearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
-                        <Stop offset="0%" stopColor={(TRAIT_COLORS[row.key] ?? TRAIT_COLORS.O)[0]} />
-                        <Stop offset="55%" stopColor={(TRAIT_COLORS[row.key] ?? TRAIT_COLORS.O)[1]} />
-                        <Stop offset="100%" stopColor={(TRAIT_COLORS[row.key] ?? TRAIT_COLORS.O)[2]} />
-                      </LinearGradient>
-                    </Defs>
-                    <Rect x="0" y="0" width="100" height="8" fill="url(#barGrad)" rx="999" ry="999" />
-                  </Svg>
-                </View>
-              </View>
-
-              <View style={styles.barMetaRow}>
-                <Text style={styles.barMetaText}>{row.leftPole ?? ""}</Text>
-                <Text style={styles.barMetaText}>{row.rightPole ?? ""}</Text>
-              </View>
-              {row.note ? <Text style={styles.barMetaNote}>{row.note}</Text> : null}
-            </View>
-          ))}
-
-          <Text style={styles.disclaimer}>{data.disclaimer}</Text>
-        </View>
-
-        <Footer data={data} />
-      </Page>
-    </Document>
-  );
+  const sections = data.profileSections.filter(section => section.lines.length > 0);
+  const intro = sections.filter(section => ["core", "daily"].includes(section.key));
+  const details = sections.filter(section => !["core", "daily"].includes(section.key));
+  const order = ["S", "E", "O", "C", "A", "N"];
+  const rows = [...data.bigFive].sort((a, b) => order.indexOf(a.key) - order.indexOf(b.key));
+  return <Document title={`${BRAND.name} — ${data.typeName}`} author={BRAND.name}>
+    <Page size="A4" style={styles.page} wrap={false}>
+      <View style={[styles.card, styles.profile]}>
+        {/* eslint-disable-next-line jsx-a11y/alt-text */}
+        {data.avatarUrl ? <Image src={data.avatarUrl} style={styles.avatar} /> : <View style={[styles.avatar, { alignItems: "center", justifyContent: "center" }]}><Text style={styles.typeName}>{data.typeName.charAt(0)}</Text></View>}
+        <Text style={styles.typeName}>{data.typeName}</Text>
+        <Text style={styles.typeDesc}>{data.typeDescription}</Text>
+      </View>
+      <SectionGroup sections={intro} height={433.89} />
+    </Page>
+    <Page size="A4" style={styles.page} wrap={false}>
+      <SectionGroup sections={details} height={811.89} />
+    </Page>
+    <Page size="A4" style={styles.page} wrap={false}>
+      <View style={[styles.card, styles.traits]}>
+        <Text style={styles.traitsTitle}>{data.traitsTitle}</Text>
+        <View style={styles.circles}>{rows.slice(0, 3).map(row => <TraitRing key={row.key} row={row} />)}</View>
+        <View style={styles.bars}>{rows.map(row => {
+          const colors = TRAIT_COLORS[row.key] ?? TRAIT_COLORS.O;
+          const value = clampPct(row.value);
+          return <View key={row.key}>
+            <View style={styles.barTop}><Text>{row.label}</Text><Text style={{ color: colors[1], fontWeight: 700 }}>{value}%</Text></View>
+            <View style={styles.bar}><View style={{ width: `${value}%`, height: 11, borderRadius: 6, overflow: "hidden" }}>
+              {value > 0 && <Svg style={{ width: "100%", height: 11 }} viewBox="0 0 100 11" preserveAspectRatio="none">
+                <Defs><LinearGradient id={`bar-${row.key}`} x1="0" y1="0" x2="1" y2="0">
+                  <Stop offset="0%" stopColor={colors[0]} /><Stop offset="55%" stopColor={colors[1]} /><Stop offset="100%" stopColor={colors[2]} />
+                </LinearGradient></Defs>
+                <Rect width="100" height="11" fill={`url(#bar-${row.key})`} />
+              </Svg>}
+            </View></View>
+            <View style={styles.poles}><Text>{row.leftPole}</Text><Text>{row.rightPole}</Text></View>
+          </View>;
+        })}</View>
+      </View>
+      <Text style={styles.disclaimer}>{data.disclaimer}</Text>
+    </Page>
+  </Document>;
 }
