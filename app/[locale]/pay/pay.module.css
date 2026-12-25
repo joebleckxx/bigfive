@@ -43,7 +43,7 @@
 .profilePortrait:first-child { transform: translate(12px, 8px) rotate(-12deg); }
 .profilePortrait:nth-child(2) { position: relative; z-index: 1; width: 88px; height: 88px; transform: translateY(-4px); }
 .profilePortrait:last-child { transform: translate(-12px, 8px) rotate(12deg); }
-.headline { margin: 24px 0 0; text-align: center; font-size: clamp(50px, 13.5vw, 68px); font-weight: 700; line-height: 1.04; letter-spacing: -.05em; color: #e8ecff; }
+.headline { margin: 24px 0 0; text-align: center; font-size: clamp(50px, 13.5vw, 68px); font-weight: 700; line-height: 1.04; letter-spacing: -.05em; color: #e8ecff; overflow-wrap: anywhere; hyphens: auto; text-wrap: balance; }
 .benefit:nth-child(1) .step { color: #bd91fa; }
 .benefit:nth-child(2) .step { color: #b58af7; }
 .benefit:nth-child(3) .step { color: #ad83f4; }

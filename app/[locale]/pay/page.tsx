@@ -161,7 +161,7 @@ export default function PayPage() {
         return;
       } catch (e) {
         console.error("Local unlock failed", e);
-        alert("Unlock error. Please try again.");
+        alert(t("errors.unlock"));
         return;
       }
     }
@@ -197,7 +197,7 @@ export default function PayPage() {
       console.error("Stripe checkout failed", e);
     }
     setIsRedirecting(false);
-    alert("Payment setup error. Please try again.");
+    alert(t("errors.checkout"));
   }
 
   const previewTypeCode = useSyncExternalStore(
@@ -228,21 +228,21 @@ export default function PayPage() {
   const benefitCards = [
     {
       icon: "/icons/pay/benefit-traits.svg",
-      iconAlt: "Trait scores icon",
+      iconAlt: "",
       iconBgClass: "bg-[rgba(56,167,214,0.18)]",
       title: t("editorial.title1"),
       text: t("editorial.line1"),
     },
     {
       icon: "/icons/pay/benefit-strengths.svg",
-      iconAlt: "Strengths icon",
+      iconAlt: "",
       iconBgClass: "bg-[rgba(170,85,247,0.17)]",
       title: t("editorial.title2"),
       text: t("editorial.line2"),
     },
     {
       icon: "/icons/pay/benefit-balance.svg",
-      iconAlt: "Balance icon",
+      iconAlt: "",
       iconBgClass: "bg-[rgba(129,99,246,0.17)]",
       title: t("editorial.title3"),
       text: t("editorial.line3"),

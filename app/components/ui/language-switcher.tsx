@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link, usePathname } from "@/navigation";
 import styles from "./language-switcher.module.css";
 import { locales, type Locale } from "@/i18n/routing";
@@ -17,6 +17,7 @@ const LABEL: Record<Locale, string> = {
 };
 
 export function LanguageSwitcher() {
+  const t = useTranslations("Website.nav");
   const active = useLocale() as Locale;
   const pathname = usePathname();
 
@@ -55,7 +56,7 @@ export function LanguageSwitcher() {
         className={styles.trigger}
         aria-haspopup="menu"
         aria-expanded={open}
-        aria-label="Language"
+        aria-label={t("language")}
       >
         {activeLabel}
         <span className="ml-1.5 text-white/35">▾</span>

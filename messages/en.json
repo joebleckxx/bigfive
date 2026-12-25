@@ -105,7 +105,7 @@
       "patterns": "Includes behavior, pressure, and relationship patterns",
       "cta": "Start test"
     },
-    "tip": "Takes about 5 minutes. Trust your intuition - there are no wrong answers.",
+    "tip": "Takes about 4 minutes. Trust your intuition — there are no wrong answers.",
     "footer": "TMJ • tellmejoe."
   },
   "Scale": {
@@ -153,10 +153,18 @@
     "quote": {
       "line1": "Once you see the pattern,",
       "line2": "you stop guessing."
+    },
+    "errors": {
+      "unlock": "We couldn’t unlock your result. Please try again.",
+      "checkout": "We couldn’t open the payment page. Please try again."
     }
   },
   "Result": {
-    "resetDialog": {"title": "Retake the test?", "cancel": "Cancel", "confirm": "Retake test"},
+    "resetDialog": {
+      "title": "Retake the test?",
+      "cancel": "Cancel",
+      "confirm": "Retake test"
+    },
     "brandTitle": "tellmejoe.",
     "brandSubtitle": "no judgment • just patterns",
     "noData": {
@@ -175,7 +183,7 @@
       "download": "Download PDF",
       "downloading": "Generating…",
       "generated": "Generated",
-      "error": "Could not generate PDF. Check the console for details.",
+      "error": "We couldn’t create your PDF. Please try again in a moment.",
       "disclaimer": "This report is for personal insight only. It is not a medical, clinical, or diagnostic assessment."
     },
     "share": "Share",
@@ -228,7 +236,8 @@
           "left": "Steady",
           "right": "Sensitive"
         }
-      }
+      },
+      "stabilityMeaning": "Emotional stability describes how calm you tend to stay under pressure."
     },
     "disclaimer": "This test is based on established personality research and is for informational purposes only - it is not a clinical assessment.",
     "traits": {
@@ -700,14 +709,16 @@
       "about": "About",
       "compare16": "vs 16Personalities",
       "compareMind": "vs MindTypo",
-      "footer": "Footer"
+      "footer": "Footer",
+      "language": "Choose language"
     },
     "preview": {
       "label": "Selected screenshots of the personality result",
       "profileAlt": "Animator screenshot: avatar, your core and how you operate day to day",
       "detailAlt": "Partially concealed report sections about strengths, blind spots, pressure and relationships",
       "traitsAlt": "Personality traits screenshot with circular scores and five coloured trait bars",
-      "caption": "A glimpse of the result. Your answers shape your own profile."
+      "caption": "A glimpse of the result. Your answers shape your own profile.",
+      "languageNote": "Sample report in English. Your report will be in your selected language."
     },
     "titles": {
       "pricing": "Free personality test. $1 for your full report.",
@@ -829,5 +840,12 @@
         "answer": "Our terms allow a refund request within 7 days, no questions asked, limited to one refund per user. Email support@hellotmj.com with enough information to locate the payment. Checkout is handled by Stripe; tellmejoe. does not receive your full card details."
       }
     ]
+  },
+  "Legal": {
+    "back": "Back",
+    "privacyTitle": "Privacy Policy",
+    "termsTitle": "Terms of Service",
+    "updated": "Last updated: {date}",
+    "languageNotice": "This document is currently available in English."
   }
 }

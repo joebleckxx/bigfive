@@ -35,7 +35,9 @@ export default function ReportPreview() {
           />
         </div>
       </div>
-      <figcaption className={styles.caption}>{t("caption")}</figcaption>
+      <figcaption className={styles.caption}>
+        {t("caption")} <span>{t("languageNote")}</span>
+      </figcaption>
     </figure>
   );
 }

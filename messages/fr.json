@@ -6,19 +6,19 @@
     },
     "reportOffer": {
       "title": "Ton rapport de personnalité complet",
-      "body": "Passe le test gratuit - puis débloque ton rapport complet pour 1 $."
+      "body": "Passe le test gratuit - puis débloque ton rapport complet pour 1 USD."
     },
     "landing": {
       "headline": "Découvre ton type de personnalité",
       "headlineAccent": "en quelques minutes",
       "questions": "Le test est gratuit. 25 questions simples. Aucun compte nécessaire.",
       "profiles": "Les traits du Big Five, expliqués à travers l’un des 16 types de personnalité.",
-      "insights": "Comprends tes forces et tes angles morts. Mets des mots sur tes habitudes.",
+      "insights": "Découvre tes points forts et ce que tu ne remarques pas toujours. Mets des mots sur ta façon d’être.",
       "cta": "Commencer le test"
     },
     "brand": {
       "title": "tellmejoe.",
-      "subtitle": "no judgment • just patterns"
+      "subtitle": "sans jugement • pour mieux te connaître"
     },
     "headline": {
       "line1": "Découvre",
@@ -44,12 +44,12 @@
     },
     "editorial": {
       "line1": "Une description claire de ta personnalité en six sections sur tes forces, tes habitudes, la pression et les relations.",
-      "line2": "Explore comment tes schémas influencent tes décisions, tes actions et tes relations.",
+      "line2": "Découvre comment ta façon d’être se retrouve dans tes décisions, tes actions et tes relations.",
       "line3": "Débloque ton résultat complet après le test, puis télécharge ton rapport en PDF pour le relire quand tu veux."
     },
     "footer": "tellmejoe. · TMJ",
     "heroTitle": "Comprends-toi mieux.",
-    "heroAccent": "Découvre tes schémas.",
+    "heroAccent": "Découvre ce qui te caractérise.",
     "paymentNote": "Réponds d’abord. Débloque ton résultat complet pour 1 USD.",
     "benefitsTitle": "Ce que tu obtiens"
   },
@@ -98,14 +98,14 @@
     "start": "Démarrer",
     "intro": {
       "questions": "25 questions",
-      "headline": "Découvre ce qui se cache derrière tes schémas",
-      "subheadline": "Un aperçu rapide de la façon dont tu agis, réagis et entres en relation.",
+      "headline": "Apprends à mieux te connaître",
+      "subheadline": "Découvre comment tu agis, réagis et noues des liens au quotidien.",
       "duration": "Environ 4 minutes",
       "privacy": "Entièrement privé",
-      "patterns": "Schémas dans ta façon d’agir, dans tes relations et sous pression",
+      "patterns": "Explore tes habitudes, tes relations et tes réactions sous pression.",
       "cta": "Commencer le test"
     },
-    "tip": "Ça prend environ 5 minutes. Fais confiance à ton intuition - il n’y a pas de mauvaise réponse.",
+    "tip": "Le test prend environ 4 minutes. Fie-toi à ton intuition : il n’y a pas de mauvaise réponse.",
     "footer": "TMJ • tellmejoe."
   },
   "Scale": {
@@ -120,22 +120,22 @@
     "profilesTeaserBody": "Partage ton résultat avec tes amis. Comparez vos profils et vos avatars. Découvrez vos points communs et vos différences.",
     "profilesTeaserCaption": "16 profils. Différents regards sur la personnalité.",
     "brandTitle": "tellmejoe.",
-    "brandSubtitle": "no judgment • just patterns",
+    "brandSubtitle": "sans jugement • pour mieux te connaître",
     "headline": {
-      "before": "Débloque toute ta",
-      "accent": "lucidité",
+      "before": "Découvre ton",
+      "accent": "résultat complet",
       "after": ""
     },
-    "description": "Un regard clair et structuré sur ta façon de fonctionner. Plus en profondeur sur ce qui se cache vraiment derrière tes réactions et ta manière d’agir.",
+    "description": "Comprends mieux ce qui te motive, tes points forts et ta façon de réagir au quotidien.",
     "editorial": {
-      "line1": "Scores détaillés des traits (0–100) et correspondance de vos schémas à 1 des 16 profils de personnalité.",
-      "line2": "Comprends comment tes forces - et tes angles morts - se traduisent dans ta manière d’agir.",
+      "line1": "Tes scores de 0 à 100 et l’un de nos 16 profils de personnalité, choisi en fonction de tes réponses.",
+      "line2": "Découvre comment tes points forts et ce que tu remarques moins influencent ta façon d’agir.",
       "line3": "Des éclairages sur ta façon de réagir sous pression et sur ce qui t’aide à garder l’équilibre dans tes relations.",
       "title1": "Ton profil personnel",
-      "title2": "Révélez vos angles morts",
-      "title3": "Maîtrise sous pression"
+      "title2": "Découvre ce qui t’échappe",
+      "title3": "Tes réactions sous pression"
     },
-    "cta": "DÉBLOQUEZ LE RÉSULTAT COMPLET",
+    "cta": "DÉBLOQUER MON RÉSULTAT COMPLET",
     "testReady": "Le résultat de ton test est prêt",
     "profileReady": "Ton profil complet est prêt.",
     "whatWillIGet": "Qu’est-ce que je vais obtenir ?",
@@ -143,8 +143,8 @@
     "stripeNote": "Paiement sécurisé via Stripe",
     "loading": "Redirection vers le paiement sécurisé...",
     "footer": "TMJ • tellmejoe.",
-    "badge": "ANALYSE TERMINÉE 99%",
-    "primaryArchetype": "Votre archétype principal",
+    "badge": "ANALYSE TERMINÉE À 99 %",
+    "primaryArchetype": "Ton type de personnalité",
     "socialProof": "Rejoins plus de 12 000 personnes qui explorent leur personnalité.",
     "socialProofCount": "+12k",
     "onlyOneDollarPrefix": "Seulement",
@@ -153,6 +153,10 @@
     "quote": {
       "line1": "Quand tu vois le schéma,",
       "line2": "il devient plus facile de te comprendre."
+    },
+    "errors": {
+      "unlock": "Ton résultat n’a pas pu être débloqué. Réessaie.",
+      "checkout": "La page de paiement n’a pas pu être ouverte. Réessaie."
     }
   },
   "Result": {
@@ -162,16 +166,16 @@
       "confirm": "Refaire le test"
     },
     "brandTitle": "tellmejoe.",
-    "brandSubtitle": "no judgment • just patterns",
+    "brandSubtitle": "sans jugement • pour mieux te connaître",
     "noData": {
-      "title": "Aucune donnée",
-      "text": "Je ne vois aucun résultat enregistré. Reviens au test et réponds aux questions.",
+      "title": "Aucun résultat trouvé",
+      "text": "Aucun résultat n’est enregistré dans ce navigateur. Reviens au test pour répondre aux questions.",
       "backToTest": "Retour au test"
     },
     "hero": {
-      "before": "Tes",
-      "accent": "schémas de personnalité",
-      "sub": "Un aperçu clair de ta façon de penser, d’agir et de créer du lien - façonné par notre modèle hybride."
+      "before": "Ton",
+      "accent": "profil de personnalité",
+      "sub": "Découvre ta façon de penser, d’agir et de nouer des liens. Ton profil associe tes traits du Big Five à l’un de nos 16 types de personnalité."
     },
     "menu": "Menu",
     "menuRetake": "Recommencer",
@@ -179,14 +183,14 @@
       "download": "Télécharger le PDF",
       "downloading": "Génération…",
       "generated": "Généré",
-      "error": "Impossible de générer le PDF. Vérifie la console.",
+      "error": "Le PDF n’a pas pu être créé. Réessaie dans quelques instants.",
       "disclaimer": "Ce rapport est fourni à titre informatif uniquement. Ce n’est pas un outil médical ni diagnostique."
     },
     "share": "Partager",
     "shareTitle": "tellmejoe.",
-    "shareText": "Je viens de faire TMJ. Fais le test et découvre ton résultat.",
+    "shareText": "J’ai mon résultat tellmejoe. Fais le test et comparons nos profils !",
     "shareCopied": "Lien copié",
-    "sharePrompt": "Copiez ce lien :",
+    "sharePrompt": "Copie ce lien :",
     "shareError": "Impossible de partager pour le moment",
     "retake": "Recommencer",
     "retakeConfirm": "Recommencer réinitialisera ce résultat. Un nouveau résultat nécessite un paiement. Continuer ?",
@@ -227,7 +231,8 @@
           "left": "Stable",
           "right": "Sensible"
         }
-      }
+      },
+      "stabilityMeaning": "La stabilité émotionnelle décrit ta capacité à garder ton calme sous pression."
     },
     "disclaimer": "Ce test s’appuie sur des recherches reconnues en personnalité et est informatif - ce n’est pas un test clinique.",
     "traits": {
@@ -244,12 +249,17 @@
     },
     "footer": "TMJ • tellmejoe.",
     "profileSections": {
-      "core": "Ton noyau",
+      "core": "Ce qui te motive",
       "daily": "Comment tu agis au quotidien",
       "strengths": "Points forts",
-      "watchOut": "À surveiller",
+      "watchOut": "Les points à surveiller",
       "underPressure": "Comment tu réagis sous pression",
       "relationships": "Ton style relationnel"
+    },
+    "stability": {
+      "high": "Élevée",
+      "medium": "Moyenne",
+      "low": "Faible"
     }
   },
   "Questions": {
@@ -264,14 +274,14 @@
     "O4": "J’aime remettre en question les façons de faire établies.",
     "O5": "Je me sens plus en confiance avec des méthodes éprouvées qu’en essayant de nouvelles solutions.",
     "C1": "En général, je planifie les tâches à l’avance et je les mène à terme.",
-    "C2": "Les échéances sont importantes pour moi et je les respecte activement.",
+    "C2": "Les échéances comptent pour moi et je veille à ne pas les oublier.",
     "C3": "J’aime quand les choses sont ordonnées et structurées.",
     "C4": "Je termine ce que je commence, même quand la motivation baisse.",
     "C5": "Je remets souvent les choses au dernier moment.",
     "A1": "Il m’est facile de comprendre le point de vue des autres.",
     "A2": "Je choisis mes mots avec soin, même si je ne suis pas d’accord.",
     "A3": "En cas de conflit, je préfère un compromis plutôt que de gagner.",
-    "A4": "Je soutiens souvent les autres, même quand ce n’est pas confortable pour moi.",
+    "A4": "Je soutiens souvent les autres, même quand cela m’arrange peu.",
     "A5": "Il m’arrive de parler franchement, même si cela déplaît à quelqu’un.",
     "N1": "Je stresse facilement, même pour de petites choses.",
     "N2": "J’ai du mal à me calmer après une situation désagréable.",
@@ -282,7 +292,7 @@
   "Types": {
     "P01": {
       "name": "Penseur",
-      "desc": "Pense intensément et à sa manière - agit par vagues, porté par un élan intérieur."
+      "desc": "Met ses idées en ordre avant d’agir."
     },
     "P02": {
       "name": "Explorateur",
@@ -294,7 +304,7 @@
     },
     "P04": {
       "name": "Guide",
-      "desc": "Apporte aux autres un sentiment de direction et de stabilité."
+      "desc": "Aide les autres à trouver leur voie et leurs repères."
     },
     "P05": {
       "name": "Visionnaire",
@@ -317,8 +327,8 @@
       "desc": "Centré sur les faits et sur ce qui fonctionne en pratique."
     },
     "P10": {
-      "name": "Praticien",
-      "desc": "Pense par l’action - se sent le mieux dans le concret."
+      "name": "Pragmatique",
+      "desc": "Se sent dans son élément en passant à l’action."
     },
     "P11": {
       "name": "Analyste",
@@ -342,7 +352,7 @@
     },
     "P16": {
       "name": "Animateur",
-      "desc": "Apporte de l’énergie et met le mouvement en marche autour de lui."
+      "desc": "Apporte de l’énergie et donne aux autres l’envie d’agir."
     }
   },
   "Profiles": {
@@ -351,10 +361,10 @@
         "Ta pensée est intense et autonome, souvent détachée des attentes de ton entourage. Tu suis tes propres élans et une logique intérieure, même si elle est difficile à expliquer."
       ],
       "daily": [
-        "Tu fonctionnes par vagues : tu peux être très engagé(e), puis te retirer d’un coup. Tu ne t’accroches pas à des schémas fixes ; tu réagis à ce qui capte ton attention sur le moment. Tu décides selon l’instant, l’humeur ou un élan intérieur."
+        "Ton engagement varie : tu peux te consacrer à fond à quelque chose, puis prendre soudain du recul. Tu suis ce qui attire ton attention plutôt qu’un plan fixe. Ton humeur et tes élans du moment influencent tes décisions."
       ],
       "strengths": [
-        "Tu as le courage de penser et de réagir autrement que la plupart. Tu remarques ce qui échappe aux autres, justement parce que tu ne filtres pas le monde à travers les normes et les attentes. Ton authenticité peut être brute, mais elle est vraie."
+        "Tu oses penser et réagir autrement. Comme tu ne prends pas les normes et les attentes pour des évidences, tu remarques ce qui échappe aux autres. Ta franchise peut surprendre, mais tu ne joues pas un rôle."
       ],
       "watchOut": [
         "Le manque de structure peut rendre difficile le fait de boucler les choses ou de garder un cap sur la durée. Les émotions fortes peuvent prendre le contrôle avant même que tu aies le temps de les nommer."
@@ -368,7 +378,7 @@
     },
     "P02": {
       "core": [
-        "Tu es porté(e) par la curiosité du monde et le besoin de comprendre à ta façon. Tu te sens le mieux quand tu peux regarder, écouter et vérifier sans pression de réponse immédiate."
+        "La curiosité te pousse à comprendre le monde à ta façon. Tu te sens bien quand tu peux observer, écouter et essayer sans devoir trouver tout de suite une réponse."
       ],
       "daily": [
         "Tu avances calmement, en te donnant le temps d’observer et d’expérimenter. Tu t’attaches rarement à une seule direction, car le processus de découverte compte plus que l’objectif. Le changement est pour toi un état naturel."
@@ -377,18 +387,18 @@
         "Tu gardes un regard frais là où les autres se sont habitués depuis longtemps. Tu relies les faits sans précipitation, en voyant souvent des liens qui passaient inaperçus. Ta curiosité apaise ton entourage."
       ],
       "watchOut": [
-        "Tu peux repousser une décision, parce que tu vois toujours une option de plus à explorer. Parfois, il t’est difficile de tracer une limite claire entre explorer et t’arrêter."
+        "Tu peux repousser une décision parce qu’il reste toujours une autre piste à explorer. Il t’est parfois difficile de te dire que tu en sais assez pour choisir."
       ],
       "underPressure": [
         "Sous pression, tu te replis dans l’observation plutôt que d’agir tout de suite. Il te faut un moment pour remettre de l’ordre dans ta tête et retrouver de la clarté."
       ],
       "relationships": [
-        "Dans les relations, tu es attentif(ve) et peu intrusif(ve). Tu écoutes plus que tu ne mènes la conversation. Pour les autres, tu peux être une présence calme et rassurante."
+        "Tu écoutes avec attention sans imposer ton point de vue. Tu laisses plus volontiers la parole aux autres que tu ne diriges la conversation. À tes côtés, on peut se sentir en confiance."
       ]
     },
     "P03": {
       "core": [
-        "Tu es guidé(e) par un fort sens intérieur du sens et de la cohérence. Si quelque chose ne résonne pas avec tes valeurs, tu le ressens très vite."
+        "Tu as besoin que tes actions aient du sens et soient en accord avec tes valeurs. Quand quelque chose va à leur encontre, tu le ressens vite."
       ],
       "daily": [
         "Tu t’investis profondément, mais seulement là où tu vois du sens, pas uniquement un objectif. Quand une situation s’éloigne de ce qui compte pour toi, tu te retires sans grandes déclarations. Tu préfères perdre du rythme plutôt que ton authenticité."
@@ -400,10 +410,10 @@
         "La déception peut te frapper plus fort que tu ne le montres. Quand la réalité s’éloigne trop des idéaux, la tension monte vite."
       ],
       "underPressure": [
-        "Sous pression, tu réagis de façon émotionnelle, avec une intensité intérieure. Il te faut du temps pour distinguer ce que tu ressens de ce qui se passe réellement."
+        "Sous pression, tu ressens beaucoup de choses, même si cela ne se voit pas toujours. Il te faut du temps pour distinguer tes émotions de ce qui se passe réellement."
       ],
       "relationships": [
-        "Dans les relations, tu cherches un vrai lien, pas un échange de politesse. Tu évites les conversations superficielles, même si cela complique les liens. Pour certains, tu es exigeant(e) ; pour d’autres, très vrai(e)."
+        "Tu recherches des liens sincères, pas seulement des échanges de politesse. Les conversations superficielles te laissent sur ta faim, quitte à compliquer certains rapports. Les uns y voient de l’exigence, les autres apprécient ton authenticité."
       ]
     },
     "P04": {
@@ -417,7 +427,7 @@
         "Tu sais réunir des perspectives opposées sans devoir trancher qui a raison. Tu donnes aux autres un sentiment de direction, même sans indiquer le chemin clairement. À tes côtés, il est plus facile de s’apaiser."
       ],
       "watchOut": [
-        "Il t’arrive de prendre en charge plus que ce qui te revient vraiment. Parfois, tu oublies qu’il n’est pas nécessaire de porter chaque situation."
+        "Tu prends parfois plus de responsabilités qu’il ne t’en revient. Tu peux oublier que tu n’as pas à gérer chaque situation difficile toi-même."
       ],
       "underPressure": [
         "Sous pression, tu te replis en toi et tu commences à tout organiser dans ta tête. La tension monte lentement, mais peut être profonde."
@@ -431,7 +441,7 @@
         "Ta pensée dépasse naturellement ce qui se passe ici et maintenant. Ce qui t’attire, c’est ce qui peut encore naître, plus que ce qui existe déjà."
       ],
       "daily": [
-        "Quand quelque chose te passionne, tu peux te plonger longtemps dans une direction. Tu te coupes des stimuli du quotidien, en te concentrant sur une image qui se précise peu à peu. Ta vision te porte plus loin que les circonstances."
+        "Quand une idée te passionne, tu peux t’y consacrer longtemps. Tu laisses de côté les distractions pour préciser peu à peu ce que tu imagines. Cette vision te motive à avancer, même quand les circonstances sont difficiles."
       ],
       "strengths": [
         "Tu vois du potentiel là où d’autres voient des limites ou du risque. Tu penses large et en avance, même sans toutes les données. Tes idées ont du poids et une direction."
@@ -443,7 +453,7 @@
         "Sous pression, tu te réfugies dans des scénarios futurs et la planification. Cela t’aide à retrouver une sensation de contrôle."
       ],
       "relationships": [
-        "Dans les relations, tu parles le langage des idées et des possibilités. Tout le monde ne suit pas ta façon de penser. Pour certains, tu es inspirant(e) ; pour d’autres, distant(e)."
+        "Tu aimes parler d’idées et de possibilités. Tout le monde ne suit pas ton raisonnement : certaines personnes y trouvent de l’inspiration, d’autres ressentent une distance."
       ]
     },
     "P06": {
@@ -454,21 +464,21 @@
         "Tu agis avec constance, en t’appuyant sur une structure et des règles claires. Tu réagis rarement de façon impulsive ; tu préfères garder le contrôle du déroulement. Tu prends des décisions consciemment, même lorsqu’elles sont inconfortables."
       ],
       "strengths": [
-        "Tu sais maintenir l’ordre là où les autres vacillent. Tu apportes de la stabilité par la prévisibilité et des cadres clairs. Ta fermeté inspire confiance."
+        "Tu gardes le cap quand les autres commencent à douter. Ta constance et tes limites claires leur donnent des repères. Ta fermeté inspire confiance."
       ],
       "watchOut": [
-        "Tu peux paraître froid(e) ou émotionnellement peu accessible. Lâcher le contrôle peut être difficile pour toi."
+        "Tu peux donner une impression de froideur ou de distance. Il t’est parfois difficile de laisser une part du contrôle aux autres."
       ],
       "underPressure": [
         "Sous pression, tu te concentres sur l’action plutôt que sur la tension. Tu remets les émotions à plus tard, en te focalisant sur les solutions."
       ],
       "relationships": [
-        "Dans les relations, tu es concret(e) et clair(e), laissant peu de place aux suppositions. Les gens savent vite où ils en sont et à quoi s’attendre. Tu offres stabilité et ordre plutôt que chaos émotionnel."
+        "Tu t’exprimes clairement et laisses peu de place aux suppositions. Les autres savent vite à quoi s’attendre avec toi. Tu apportes de la stabilité dans tes relations."
       ]
     },
     "P07": {
       "core": [
-        "Ton attention se tourne naturellement vers les personnes et l’étape où elles en sont. Plus que les résultats rapides, c’est le processus de maturation qui t’intéresse."
+        "Tu t’intéresses aux personnes et à ce qu’elles traversent. Plus que les résultats immédiats, tu apprécies de les voir apprendre et progresser à leur rythme."
       ],
       "daily": [
         "Avant de réagir, tu observes avec attention le rythme, les tensions et les besoins autour de toi. Tu ne pousses pas les choses de force ; tu les laisses se mettre en place au bon moment. Souvent, tu agis plus discrètement que les autres ne s’y attendent."
@@ -480,10 +490,10 @@
         "Il t’arrive de porter davantage de problèmes des autres que tu ne le devrais. Tes propres besoins peuvent passer au second plan, sans que tu t’en rendes compte."
       ],
       "underPressure": [
-        "Sous pression, tu te concentres sur la stabilisation de ce qui t’entoure. Ce n’est qu’après que tu réalises à quel point tu étais tendu(e)."
+        "Sous pression, tu cherches d’abord à apaiser la situation autour de toi. Ce n’est qu’après que tu prends conscience de ta propre tension."
       ],
       "relationships": [
-        "Dans les relations, tu es présent(e) et attentif(ve), même quand tu parles peu. Les gens sentent qu’ils peuvent ralentir et réfléchir à tes côtés. Souvent, tu deviens important(e) avant même que quelqu’un ne le nomme."
+        "Tu fais attention aux autres, même quand tu parles peu. Avec toi, on peut ralentir et prendre le temps de réfléchir. Tu comptes souvent beaucoup pour les gens avant même qu’ils ne te le disent."
       ]
     },
     "P08": {
@@ -491,19 +501,19 @@
         "Ton attention va naturellement vers ce qui demande protection et stabilisation. Tu te sens le mieux quand il y a du calme et que les tensions sont sous contrôle."
       ],
       "daily": [
-        "Tu réagis souvent avant qu’une situation ne s’aggrave clairement, car tu captes vite les signaux subtils. Tu préfères prévenir les problèmes plutôt que d’éteindre leurs conséquences, donc tu fais beaucoup de choses en silence. Pour toi, la sécurité compte plus que le rythme ou le résultat."
+        "Tu repères les petits signaux et réagis souvent avant qu’un problème ne s’aggrave. Tu préfères prévenir les difficultés plutôt que réparer leurs conséquences. Tu fais donc beaucoup de choses discrètement. La sécurité compte plus pour toi que la vitesse ou l’effet produit."
       ],
       "strengths": [
         "Tu sais créer une atmosphère dans laquelle les autres respirent plus calmement. Tu remarques les petits détails qui font le confort et la confiance. À tes côtés, il est plus facile de retrouver l’équilibre."
       ],
       "watchOut": [
-        "Il arrive que les besoins des autres relèguent les tiens au second plan. Avec le temps, cela peut mener à une fatigue que tu nommes tard."
+        "Les besoins des autres peuvent prendre le pas sur les tiens. À la longue, cela risque de t’épuiser sans que tu t’en rendes compte tout de suite."
       ],
       "underPressure": [
-        "Sous pression, tu te concentres sur le maintien de l’ordre et du calme autour de toi. Ce n’est qu’après que tu réalises à quel point tu étais tendu(e)."
+        "Sous pression, tu veilles d’abord à préserver le calme autour de toi. Tu ne remarques parfois ta propre tension qu’une fois la situation passée."
       ],
       "relationships": [
-        "Dans les relations, tu es fiable et chaleureux(se), sans grands discours. Les gens sentent qu’ils peuvent compter sur toi, même dans les moments difficiles. Souvent, tu deviens un repère sécurisant pour quelqu’un."
+        "Tu montres ton affection par ta constance et tes attentions, sans grands discours. Les autres savent qu’ils peuvent compter sur toi dans les moments difficiles. Tu es souvent la personne auprès de qui ils se sentent en sécurité."
       ]
     },
     "P09": {
@@ -537,13 +547,13 @@
         "Tu transformes rapidement les idées en étapes concrètes, sans délais inutiles. Tu te débrouilles bien là où les conditions changent et où tout n’est pas clair. À tes côtés, les choses se mettent en mouvement."
       ],
       "watchOut": [
-        "Il t’arrive d’aller plus loin avant de vérifier où cela mène. Le pause et la réflexion n’arrivent pas toujours au bon moment."
+        "Tu avances parfois avant de vérifier où cela te mène. Le temps de pause et de réflexion arrive alors après l’action."
       ],
       "underPressure": [
         "Sous pression, tu accélères encore, en cherchant la solution dans le mouvement. Agir t’aide à gérer la tension."
       ],
       "relationships": [
-        "Dans les relations, tu es concret(e), mais pas froid(e). Tu apprécies les échanges qui mènent à une décision ou à un changement. Les gens sentent qu’avec toi, les choses prennent une forme réelle."
+        "Tu vas au concret tout en gardant de la chaleur dans tes échanges. Tu apprécies les conversations qui débouchent sur une décision ou un changement. Avec toi, il est plus facile de passer des paroles aux actes."
       ]
     },
     "P11": {
@@ -551,7 +561,7 @@
         "Ta pensée va naturellement plus loin que la surface des événements. Avant de tenir quelque chose pour vrai, tu dois le démonter, le vérifier et le comprendre selon tes propres règles."
       ],
       "daily": [
-        "Avant de décider, tu observes longtemps et tu recueilles des informations, même si d’autres agissent déjà. L’analyse te rassure, car elle te permet d’avancer sans simplifications. Souvent, tu sais plus que tu ne montres."
+        "Avant de décider, tu observes et rassembles des informations, même si les autres agissent déjà. L’analyse te rassure : elle t’aide à tenir compte des nuances plutôt qu’à simplifier trop vite. Tu en sais souvent plus que tu ne le montres."
       ],
       "strengths": [
         "Tu sais voir des liens qui restent invisibles pour d’autres. Tu relies les faits en un ensemble cohérent sans perdre en précision. Ton attention organise le chaos."
@@ -571,16 +581,16 @@
         "Tu as un fort besoin d’amener les choses au point où elles fonctionnent vraiment. Ce n’est pas l’idée qui te satisfait, mais le moment où quelque chose cesse d’être théorique."
       ],
       "daily": [
-        "Tu relies les personnes et les actions en un mouvement cohérent, même quand les conditions ne sont pas idéales. Quand tu vois une direction, tu peux entraîner les autres sans attendre un accord total. Ce qui compte pour toi, c’est le progrès, pas la préparation parfaite."
+        "Tu sais coordonner les personnes et les tâches, même quand les conditions ne sont pas idéales. Quand le cap est clair pour toi, tu entraînes les autres sans attendre un accord unanime. Tu préfères avancer plutôt que tout préparer à la perfection."
       ],
       "strengths": [
-        "Tu amènes les choses au point où elles ne sont plus une promesse mais un fonctionnement réel. Tu vois où le processus se bloque et, sans drame, tu le fais avancer jusqu’à ce que ça reparte. Avec toi, les idées ne restent pas en l’air : elles atterrissent."
+        "Tu sais transformer les idées en résultats. Tu repères ce qui bloque et trouves comment faire avancer les choses sans les compliquer davantage. Avec toi, les projets ne restent pas de simples intentions."
       ],
       "watchOut": [
         "Il t’arrive de pousser plus vite que les autres ne peuvent suivre. Parfois, tu ne réalises qu’après coup que le rythme a coûté plus que prévu."
       ],
       "underPressure": [
-        "Sous pression, tu te concentres encore davantage sur l’action, en rétrécissant ton champ de vision. L’efficacité t’aide à traverser la tension, mais peut te couper des signaux d’alerte."
+        "Sous pression, tu te concentres encore davantage sur la tâche à terminer. Cela t’aide à gérer la tension, mais peut aussi te faire négliger certains signaux d’alerte."
       ],
       "relationships": [
         "Dans les relations, tu es la personne sur qui l’on peut compter quand il faut mener quelque chose jusqu’au bout. Les gens sentent qu’avec toi, ça avance, même si c’est parfois intense. Tu prends souvent la responsabilité avant que les autres ne la nomment."
@@ -600,10 +610,10 @@
         "Parfois, la distance devient un abri plutôt qu’un choix conscient. Tu peux t’en rendre compte trop tard : l’observation a remplacé l’action."
       ],
       "underPressure": [
-        "Sous pression, tu te refermes encore davantage dans l’analyse, en cherchant du sens plutôt que du mouvement. La tension n’explose pas, mais peut tourner longtemps sous la surface."
+        "Sous pression, tu te réfugies encore plus dans l’analyse. Tu cherches à comprendre avant d’agir. Tu exprimes rarement ta tension d’un coup, mais tu peux la garder longtemps en toi."
       ],
       "relationships": [
-        "Dans les relations, tu es souvent présent(e) davantage intérieurement qu’extérieurement. Les gens peuvent sentir qu’il est difficile de se rapprocher de toi, même si tu es là. La confiance se construit lentement, mais peut être profonde."
+        "Tu ressens souvent plus de choses que tu n’en montres. Les autres peuvent avoir du mal à se rapprocher de toi, même quand vous passez du temps ensemble. La confiance se construit lentement, mais les liens peuvent devenir profonds."
       ]
     },
     "P14": {
@@ -611,13 +621,13 @@
         "Tu as un fort besoin de donner aux choses ton propre sens, plutôt que d’adopter des formes toutes faites. Ce que tu fais doit être aligné avec toi, sinon cela perd vite sa valeur."
       ],
       "daily": [
-        "Tu plonges profondément dans ce qui t’absorbe sur le moment, en te coupant du reste du monde. Quand ça résonne, tu peux travailler intensément et longtemps sans compter le temps. Quand le sens disparaît, l’énergie s’en va presque immédiatement."
+        "Quand quelque chose te passionne, tu t’y plonges au point d’oublier le reste. Tu peux y travailler longtemps sans regarder l’heure. Mais si tu n’y trouves plus de sens, ta motivation retombe vite."
       ],
       "strengths": [
         "Tu sais extraire du sens du chaos et lui donner une forme. Tu apportes un regard neuf là où tout commence à se répéter et à se rigidifier. Ta sensibilité te permet de voir ce que les autres n’ont pas encore nommé."
       ],
       "watchOut": [
-        "Parfois, le manque de sens te fait perdre continuité et direction. Quand l’inspiration faiblit, tu peux tomber dans la tension plutôt que de chercher des cadres simples pour revenir au mouvement."
+        "Quand tu ne vois plus l’intérêt de ce que tu fais, tu as du mal à garder le rythme. Le manque d’inspiration peut te frustrer. Une routine simple peut alors t’aider à te remettre au travail."
       ],
       "underPressure": [
         "Sous pression, tu te replis dans ton monde intérieur pour retrouver cohérence et sens. Plus les attentes extérieures sont fortes, plus il t’est difficile d’agir au rythme imposé."
@@ -628,7 +638,7 @@
     },
     "P15": {
       "core": [
-        "Tu as un fort besoin de tester les limites - les tiennes et celles imposées par l’extérieur. La vie devient réelle pour toi quand l’incertitude et l’enjeu apparaissent."
+        "Tu aimes tester tes limites et celles que les autres te fixent. Tu te sens particulièrement en vie lorsque l’issue est incertaine et qu’il y a quelque chose à tenter."
       ],
       "daily": [
         "Tu entres dans les situations sans garantie totale de sécurité, car c’est justement l’absence de contrôle qui te donne de l’énergie. Tu agis plus vite que tu ne peux tout analyser, en faisant confiance à ton instinct. Le mouvement et la décision sont ta façon d’apprivoiser la peur."
@@ -637,24 +647,24 @@
         "Tu gardes du courage là où d’autres reculent ou s’arrêtent. Tu te débrouilles bien aux moments de bascule, quand il faut faire un pas vers l’inconnu. Ta capacité à prendre des risques ouvre souvent de nouveaux chemins."
       ],
       "watchOut": [
-        "Parfois, l’intensité te masque les conséquences qui viennent plus tard. Il t’arrive de confondre tension et direction."
+        "L’excitation du moment peut te faire oublier les conséquences à venir. Parfois, tu prends l’intensité d’une expérience pour le signe que tu es sur la bonne voie."
       ],
       "underPressure": [
         "Sous pression, tu pousses encore plus vers l’avant au lieu de ralentir. L’adrénaline t’aide à agir, mais peut étouffer les signaux d’alerte."
       ],
       "relationships": [
-        "Dans les relations, tu es intense et captivant(e), mais pas toujours stable. Les gens ressentent de l’excitation avec toi, même s’ils ont parfois du mal à suivre ton rythme. La proximité apparaît là où il y a de la place pour le changement et la vitesse."
+        "Tu apportes de l’intensité et de l’enthousiasme, mais pas toujours de la stabilité. On vit des moments forts avec toi, même s’il est parfois difficile de suivre ton rythme. Tu te sens proche des autres quand il y a de la place pour le changement et la spontanéité."
       ]
     },
     "P16": {
       "core": [
-        "Tu as un fort besoin de faire bouger les personnes et les situations plutôt que d’observer passivement. La vie prend sens pour toi quand quelque chose réagit, change et répond à ta présence."
+        "Tu préfères donner envie d’agir plutôt que regarder de loin. Tu trouves du sens dans le fait de voir les personnes s’animer et les choses évoluer grâce à ta présence."
       ],
       "daily": [
-        "Tu apportes naturellement de l’énergie là où il y avait stagnation ou suspension. Tu réagis aux personnes, aux émotions et à la dynamique du moment plus vite que tu ne peux le nommer. Souvent, tu déclenches le mouvement avant que les autres ne réalisent qu’il leur manquait quelque chose."
+        "Tu apportes de l’énergie quand l’ambiance est au point mort. Tu perçois vite les émotions des autres et réagis à ce qui se passe sur le moment. Souvent, tu prends une initiative avant que quelqu’un ne remarque qu’il manquait un élan."
       ],
       "strengths": [
-        "Tu sais réveiller l’atmosphère et activer un potentiel endormi. Tu rassembles les gens autour d’un élan, d’une émotion ou d’un moment partagé, même s’il est bref. Ta présence fait que les choses se mettent à se passer."
+        "Tu sais animer l’ambiance et donner envie de participer. Tu rassembles les gens autour d’une idée, d’une émotion ou d’un moment partagé. Avec toi, quelque chose se met en route."
       ],
       "watchOut": [
         "Parfois, le mouvement constant masque le besoin de s’arrêter et de boucler les choses. Quand l’énergie retombe, tu peux ressentir du vide ou de l’impatience."
@@ -663,14 +673,14 @@
         "Sous pression, tu cherches encore plus de stimuli et de contact au lieu de ralentir. Le mouvement t’aide à décharger la tension, mais peut aussi repousser le moment de réflexion."
       ],
       "relationships": [
-        "Dans les relations, tu es intense, vivant(e) et facile à ressentir. Les gens réagissent vite à ton énergie, même s’ils ne peuvent pas toujours suivre. La proximité apparaît là où il y a de la place pour la spontanéité, le changement et l’émotion."
+        "Tu exprimes tes émotions et ton énergie se communique vite aux autres. Tout le monde ne peut pas toujours suivre ton rythme. Tu crées des liens là où il y a de la place pour la spontanéité, les changements et les émotions."
       ]
     }
   },
   "Website": {
     "home": {
-      "title": "tellmejoe. - Test de personnalité gratuit, rapport complet à 1 $",
-      "description": "Passe un test de personnalité gratuit de 25 questions en quelques minutes. Anonyme, sans inscription. Débloque ton rapport complet parmi 16 profils pour 1 $, en un seul paiement.",
+      "title": "tellmejoe. - Test de personnalité gratuit, rapport complet à 1 USD",
+      "description": "Passe un test de personnalité gratuit de 25 questions en quelques minutes. Anonyme, sans inscription. Débloque ton rapport complet parmi 16 profils pour 1 USD, en un seul paiement.",
       "audience": "Pour les esprits curieux qui veulent se sentir compris - et échanger avec leurs amis.",
       "how": "Comment ça marche ?",
       "sample": "Voir un exemple de rapport",
@@ -679,16 +689,16 @@
       "avatarAlt": "Avatar de personnalité {number} sur 16",
       "refund": "Le rapport ne correspond pas à tes attentes ? Demande un remboursement sous 7 jours, sans justification. Un seul remboursement par utilisateur.",
       "refundTerms": "Conditions de remboursement",
-      "detailsTitle": "Ce que ton dollar te donne",
-      "detailsBody": "Ton type de personnalité et ton avatar, tes scores et six sections sur ta nature profonde, ton quotidien, tes forces, tes angles morts, la pression et les relations. Télécharge le PDF pour le conserver.",
-      "detailsFree": "Répondre est gratuit. Le résultat complet coûte 1 $. Aucun compte nécessaire.",
+      "detailsTitle": "Ce que tu obtiens pour 1 USD",
+      "detailsBody": "Ton type de personnalité, ton avatar et tes scores. Six sections pour découvrir ce qui te motive, tes habitudes, tes points forts, ce qui peut t’échapper, tes réactions sous pression et tes relations. Avec un PDF à conserver.",
+      "detailsFree": "Répondre est gratuit. Le résultat complet coûte 1 USD. Aucun compte nécessaire.",
       "moreTitle": "Encore quelques précisions avant de commencer ?",
       "moreHow": "Découvre comment fonctionnent les 25 questions",
       "moreBody": "et ce que le résultat peut ou ne peut pas te dire.",
-      "morePricing": "Découvre ce qui est gratuit et ce qui coûte 1 $",
+      "morePricing": "Découvre ce qui est gratuit et ce qui coûte 1 USD",
       "founderTitle": "Pourquoi j’ai créé tellmejoe.",
       "meetFounder": "Rencontre {name}",
-      "experiences": "Retours de lecteurs",
+      "experiences": "Retours d’utilisateurs",
       "mentions": "Mentions indépendantes"
     },
     "nav": {
@@ -699,19 +709,21 @@
       "about": "À propos",
       "compare16": "vs 16Personalities",
       "compareMind": "vs MindTypo",
-      "footer": "Pied de page"
+      "footer": "Pied de page",
+      "language": "Choisir la langue"
     },
     "preview": {
       "label": "Extraits du résultat de personnalité",
-      "profileAlt": "Capture du profil Animator : avatar, nature profonde et fonctionnement au quotidien",
+      "profileAlt": "Exemple de rapport en anglais : avatar, motivations et habitudes au quotidien",
       "detailAlt": "Sections partiellement masquées sur les forces, les angles morts, la pression et les relations",
       "traitsAlt": "Capture des traits de personnalité avec scores circulaires et cinq barres colorées",
-      "caption": "Un aperçu du résultat. Tes réponses définissent ton propre profil."
+      "caption": "Un aperçu du résultat. Tes réponses définissent ton propre profil.",
+      "languageNote": "Exemple en anglais. Ton rapport sera dans la langue que tu as choisie."
     },
     "titles": {
-      "pricing": "Test de personnalité gratuit. Rapport complet à 1 $.",
+      "pricing": "Test de personnalité gratuit. Rapport complet à 1 USD.",
       "how": "Comment fonctionne le test de personnalité",
-      "sample": "Découvre le contenu de ton rapport à 1 $",
+      "sample": "Découvre le contenu de ton rapport à 1 USD",
       "about": "À propos de tellmejoe.",
       "compare16": "tellmejoe. vs 16Personalities",
       "compareMind": "tellmejoe. vs MindTypo"
@@ -721,8 +733,8 @@
       "how": "Ce que mesurent les 25 questions, comment les traits du Big Five donnent 16 profils tellmejoe., la fiabilité des résultats, les nouveaux tests et les remboursements.",
       "sample": "Un aperçu de ton résultat : ton avatar et les graphiques de tes traits. Quelques détails, sans dévoiler tout le rapport.",
       "about": "Un court test de personnalité pour réfléchir sur soi, proposé par un entrepreneur individuel en Suède. Contacte tellmejoe. pour toute question sur le rapport ou le paiement.",
-      "compare16": "Compare un rapport à 1 $ obtenu en quelques minutes aux résultats gratuits et aux outils de carrière premium de 16Personalities. Des modèles différents, expliqués simplement.",
-      "compareMind": "Compare les 25 questions et le rapport à 1 $ de tellmejoe. au test de 93 questions de MindTypo, à ses résultats de base gratuits et à son rapport complet à 9,90 $."
+      "compare16": "Compare un rapport à 1 USD obtenu en quelques minutes aux résultats gratuits et aux outils de carrière premium de 16Personalities. Des modèles différents, expliqués simplement.",
+      "compareMind": "Compare les 25 questions et le rapport à 1 USD de tellmejoe. au test de 93 questions de MindTypo, à ses résultats de base gratuits et à son rapport complet à 9,90 USD."
     },
     "common": {
       "start": "Commencer le test gratuit",
@@ -739,33 +751,33 @@
     "pricing": {
       "freeTitle": "Le test : gratuit",
       "freeBody": "25 questions. Quelques minutes. Aucun compte nécessaire. Réponds d’abord, puis décide si tu souhaites payer.",
-      "paidNotice": "Le résultat complet et le type de personnalité se débloquent pour 1 $.",
+      "paidNotice": "Le résultat complet et le type de personnalité se débloquent pour 1 USD.",
       "paidTitle": "Ton rapport complet : 1 USD",
       "paidBody": "Un paiement pour un résultat. Aucun abonnement.",
       "features": [
         "Ton type de personnalité et ton avatar",
         "Cinq scores de traits, plus la stabilité émotionnelle",
-        "Six sections : nature profonde, quotidien, forces, angles morts, pression et relations",
+        "Six sections : motivations, habitudes, points forts, points à surveiller, pression et relations",
         "Un PDF à télécharger et à conserver"
       ],
-      "buyTitle": "Sache ce que tu achètes",
-      "buyBody": "Consulte l’exemple avant de passer le test. Repasser le test est gratuit ; débloquer le nouveau résultat coûte à nouveau 1 $.",
+      "buyTitle": "Découvre ce que contient le rapport",
+      "buyBody": "Consulte l’exemple avant de passer le test. Repasser le test est gratuit ; débloquer le nouveau résultat coûte à nouveau 1 USD.",
       "paymentTitle": "Paiement et remboursements",
       "paymentBody": "Paiement sécurisé via Stripe. Nous ne recevons pas les données complètes de ta carte.",
       "refund": "Le rapport ne correspond pas à tes attentes ? Demande un remboursement sous 7 jours, sans justification. Un seul remboursement par utilisateur.",
       "refundLink": "Conditions complètes et demande de remboursement",
       "valueTitle": "Un petit achat, une seule fois",
-      "valueBody": "Notre rapport complet coûte 1 $. MindTypo affiche son rapport complet à 9,90 $. Ces rapports sont différents : compare leur contenu, pas seulement leur prix.",
+      "valueBody": "Notre rapport complet coûte 1 USD. MindTypo affiche son rapport complet à 9,90 USD. Ces rapports sont différents : compare leur contenu, pas seulement leur prix.",
       "compareLink": "Voir la comparaison et la source"
     },
     "sample": {
-      "title": "Un petit aperçu. Votre propre résultat t’attend.",
+      "title": "Un premier aperçu. Ton propre résultat t’attend.",
       "body": "Ces extraits montrent à quoi ressemble ton résultat. Ton profil, ton avatar et tes scores dépendent de tes réponses.",
-      "included": "Le résultat complet à 1 $ comprend ta nature profonde, ton quotidien, tes forces, tes angles morts, tes réactions sous pression et tes relations, ainsi qu’un PDF à conserver."
+      "included": "Pour 1 USD, découvre tes motivations, tes habitudes, tes points forts, les points à surveiller, tes réactions sous pression et tes relations. Tu peux aussi garder le rapport en PDF."
     },
     "about": {
-      "title": "Un moyen rapide d’explorer tes habitudes",
-      "body": "tellmejoe. propose un test de personnalité de 25 questions et un rapport à 1 $. Il est conçu pour la réflexion personnelle et les échanges entre amis.",
+      "title": "Quelques minutes pour mieux te connaître",
+      "body": "tellmejoe. propose un test de personnalité de 25 questions et un rapport à 1 USD. Il est conçu pour la réflexion personnelle et les échanges entre amis.",
       "operatorTitle": "Qui gère le service ?",
       "operatorBody": "Comme indiqué dans nos conditions d’utilisation, tellmejoe. est exploité par un entrepreneur individuel établi en Suède.",
       "contactTitle": "Une question sur ton rapport ou ton paiement ?",
@@ -773,7 +785,7 @@
       "howLink": "Découvre comment fonctionne le test et ce qu’il peut t’apprendre"
     },
     "comparison": {
-      "intro": "Choisis tellmejoe. pour un court exercice de réflexion et un PDF à 1 $. Choisis l’autre service si ses résultats gratuits, son modèle ou ses outils répondent mieux à tes besoins. Nous ne sommes affiliés à aucun de ces services.",
+      "intro": "Choisis tellmejoe. pour un court exercice de réflexion et un PDF à 1 USD. Choisis l’autre service si ses résultats gratuits, son modèle ou ses outils répondent mieux à tes besoins. Nous ne sommes affiliés à aucun de ces services.",
       "caption": "Ce que tu obtiens avant et après le paiement",
       "feature": "Fonctionnalité",
       "time": "Durée",
@@ -783,11 +795,11 @@
       "ourTime": "25 questions, quelques minutes",
       "mindTime": "93 questions, environ 20 à 25 minutes",
       "sixteenTime": "Environ 10 minutes",
-      "ourFree": "Les questions ; le résultat complet coûte 1 $",
+      "ourFree": "Les questions ; le résultat complet coûte 1 USD",
       "mindFree": "Test, type, scores et brève explication",
-      "sixteenFree": "Test de personnalité et résultats de base du type",
+      "sixteenFree": "Test de personnalité et description de base du type",
       "ourPaid": "1 USD en un paiement pour un résultat et un PDF",
-      "mindPaid": "Rapport complet : 9,90 $, en un paiement ; taxes possibles",
+      "mindPaid": "Rapport complet : 9,90 USD, en un paiement ; taxes possibles",
       "sixteenPaid": "Premium Career Suite ; consulte les tarifs actuels de ta région sur son site",
       "ourFramework": "Traits du Big Five associés à 16 profils tellmejoe.",
       "mindFramework": "Préférences de personnalité inspirées de la typologie jungienne",
@@ -809,24 +821,31 @@
       },
       {
         "question": "Comment cinq traits donnent-ils 16 types de personnalité ?",
-        "answer": "tellmejoe. utilise sa propre correspondance : énergie sociale à partir de l’extraversion, structure à partir de la conscienciosité, orientation combinant agréabilité et ouverture, et calme à partir du névrosisme inversé. Chaque axe est divisé autour de son milieu pour sélectionner l’un des 16 profils. Ce sont des profils tellmejoe., pas les types officiels à quatre lettres du MBTI."
+        "answer": "Nous combinons les résultats à notre façon : l’extraversion décrit l’énergie dans les échanges, la conscienciosité le besoin d’organisation, et l’agréabilité associée à l’ouverture forme une troisième dimension. Le calme est calculé à l’inverse du névrosisme. Selon que le score se situe d’un côté ou de l’autre du milieu de chacune de ces quatre échelles, l’un des 16 profils est choisi. Ce sont des profils tellmejoe., pas les types officiels à quatre lettres du MBTI."
       },
       {
         "question": "Quelle est sa fiabilité ? Est-ce une évaluation clinique ?",
-        "answer": "Les questions s’appuient sur le Big Five, mais cela ne valide pas ce test particulier de 25 questions ni sa correspondance avec 16 profils. Nous ne publions pas de taux de fiabilité mesuré indépendamment. Utilise le rapport pour réfléchir à tes habitudes et échanger avec tes amis, pas pour établir un diagnostic, recruter ou prendre une décision clinique."
+        "answer": "Les questions s’appuient sur le modèle du Big Five. Cela ne signifie pas que la fiabilité de ce test précis et de ses 16 profils a été vérifiée de façon indépendante. Nous ne publions pas de pourcentage de fiabilité. Utilise le rapport pour mieux te connaître et en parler avec tes amis, pas pour établir un diagnostic, recruter ou prendre une décision médicale."
       },
       {
-        "question": "Qu’est-ce qui est gratuit et qu’est-ce qui coûte 1 $ ?",
+        "question": "Qu’est-ce qui est gratuit et qu’est-ce qui coûte 1 USD ?",
         "answer": "Répondre aux 25 questions est gratuit et ne nécessite aucun compte. Ton résultat complet, ton type, ton avatar et le PDF téléchargeable coûtent 1 USD, payé une fois pour ce résultat. Il n’y a pas d’abonnement. Le test gratuit n’inclut pas le résultat complet."
       },
       {
         "question": "Puis-je repasser le test ?",
-        "answer": "Oui. Repasser le test réinitialise ton résultat actuel dans ce navigateur. Télécharge d’abord ton PDF si tu souhaites le conserver. Répondre à nouveau est gratuit, mais débloquer le nouveau résultat nécessite un nouveau paiement de 1 $. De petits écarts près du milieu d’une échelle peuvent changer le profil ; un résultat différent ne prouve pas que ta personnalité a changé."
+        "answer": "Oui. Repasser le test réinitialise ton résultat actuel dans ce navigateur. Télécharge d’abord ton PDF si tu souhaites le conserver. Répondre à nouveau est gratuit, mais débloquer le nouveau résultat nécessite un nouveau paiement de 1 USD. De petits écarts près du milieu d’une échelle peuvent changer le profil ; un résultat différent ne prouve pas que ta personnalité a changé."
       },
       {
         "question": "Et si le rapport ne correspond pas à mes attentes ?",
         "answer": "Nos conditions permettent de demander un remboursement sous 7 jours, sans justification, dans la limite d’un remboursement par utilisateur. Écris à support@hellotmj.com avec les informations permettant de retrouver le paiement. Stripe gère le paiement ; tellmejoe. ne reçoit pas les données complètes de ta carte."
       }
     ]
+  },
+  "Legal": {
+    "back": "Retour",
+    "privacyTitle": "Politique de confidentialité",
+    "termsTitle": "Conditions d’utilisation",
+    "updated": "Dernière mise à jour : {date}",
+    "languageNotice": "Ce document est actuellement disponible en anglais."
   }
 }

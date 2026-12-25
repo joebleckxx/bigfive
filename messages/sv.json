@@ -13,12 +13,12 @@
       "headlineAccent": "på några minuter",
       "questions": "Testet är gratis. 25 enkla frågor. Inget konto behövs.",
       "profiles": "Big Five-drag förklarade genom en av 16 personlighetstyper.",
-      "insights": "Förstå dina styrkor och blinda fläckar. Sätt ord på dina mönster.",
+      "insights": "Upptäck dina styrkor och det du ibland missar. Sätt ord på hur du brukar tänka och reagera.",
       "cta": "Starta testet"
     },
     "brand": {
       "title": "tellmejoe.",
-      "subtitle": "no judgment • just patterns"
+      "subtitle": "utan att döma • lär känna dig själv"
     },
     "headline": {
       "line1": "Upptäck",
@@ -39,7 +39,7 @@
         "title": "Insikter för vardagen"
       },
       "item3": {
-        "title": "En rapport att behålla"
+        "title": "En rapport att spara"
       }
     },
     "editorial": {
@@ -60,14 +60,14 @@
         "eyebrow": "VISSTE DU ATT...",
         "title": "Även introverta kan vara festens mittpunkt.",
         "body": "Forskning visar att vårt beteende kan variera mycket beroende på situationen. Även personer som oftast är introverta kan vara mycket sociala.",
-        "question": "Vad kan din naturliga tendens vara?",
+        "question": "Hur brukar du själv vara tillsammans med andra?",
         "note": "Baserat på forskning om variation i beteende."
       },
       "13": {
         "eyebrow": "PSYKOLOGI I PRAKTIKEN",
         "title": "Samma egenskap kan vara en styrka och en svaghet.",
         "body": "Hög vänlighet hjälper oss att bygga goda relationer, men i situationer som kräver tuffa förhandlingar är den inte alltid till vår fördel.",
-        "question": "Vilka av dina styrkor har en annan sida?"
+        "question": "När kan dina styrkor också ställa till det för dig?"
       },
       "20": {
         "eyebrow": "DINA SVAR",
@@ -105,7 +105,7 @@
       "patterns": "Mönster i hur du agerar, hanterar press och relaterar till andra",
       "cta": "Starta testet"
     },
-    "tip": "Tar cirka 5 minuter. Lita på din intuition - det finns inga fel svar.",
+    "tip": "Tar cirka 4 minuter. Lita på din magkänsla — det finns inga fel svar.",
     "footer": "TMJ • tellmejoe."
   },
   "Scale": {
@@ -116,24 +116,24 @@
     "5": "Instämmer helt"
   },
   "Pay": {
-    "profilesTeaserTitle": "Vilken profil är du?",
+    "profilesTeaserTitle": "Vilken profil passar dig?",
     "profilesTeaserBody": "Dela ditt resultat med dina vänner. Jämför era profiler och avatarer. Se vad ni har gemensamt och vad som skiljer er åt.",
     "profilesTeaserCaption": "16 profiler. Olika perspektiv på personlighet.",
     "brandTitle": "tellmejoe.",
-    "brandSubtitle": "no judgment • just patterns",
+    "brandSubtitle": "utan att döma • lär känna dig själv",
     "headline": {
-      "before": "Lås upp din fulla",
-      "accent": "insikt",
+      "before": "Upptäck ditt",
+      "accent": "fullständiga resultat",
       "after": ""
     },
-    "description": "En tydlig och strukturerad bild av hur du fungerar. Djupare in i det som faktiskt ligger bakom dina reaktioner och beteenden.",
+    "description": "Förstå bättre vad som driver dig, vilka styrkor du har och hur du brukar reagera i vardagen.",
     "editorial": {
-      "line1": "Detaljerad poängsättning av egenskaper (0–100) samt mappning av dina mönster till 1 av 16 personlighetsprofiler.",
+      "line1": "Dina poäng från 0 till 100 och en av våra 16 personlighetsprofiler, vald utifrån dina svar.",
       "line2": "Förstå hur dina styrkor - och blinda fläckar - visar sig i sättet du agerar.",
       "line3": "Insikt i hur du reagerar under press och vad som hjälper dig att behålla balans i relationer.",
       "title1": "Din personliga profil",
-      "title2": "Avslöja dina blinda fläckar",
-      "title3": "Behärskning under press"
+      "title2": "Upptäck det du lätt missar",
+      "title3": "Så reagerar du under press"
     },
     "cta": "LÅS UPP HELA RESULTATET",
     "testReady": "Ditt testresultat är klart",
@@ -143,9 +143,9 @@
     "stripeNote": "Säker betalning via Stripe",
     "loading": "Skickar dig till säker betalning...",
     "footer": "TMJ • tellmejoe.",
-    "badge": "ANALYS KLAR 99%",
-    "primaryArchetype": "Din primära arketyp",
-    "socialProof": "Gå med bland 12 000+ andra som utforskar sin personlighet.",
+    "badge": "ANALYSEN ÄR KLAR TILL 99 %",
+    "primaryArchetype": "Din personlighetstyp",
+    "socialProof": "Utforska din personlighet tillsammans med över 12 000 andra.",
     "socialProofCount": "+12k",
     "onlyOneDollarPrefix": "Bara",
     "onlyOneDollarAmount": "$1",
@@ -153,21 +153,29 @@
     "quote": {
       "line1": "När du ser mönstret,",
       "line2": "blir det lättare att förstå dig själv."
+    },
+    "errors": {
+      "unlock": "Det gick inte att låsa upp ditt resultat. Försök igen.",
+      "checkout": "Det gick inte att öppna betalningssidan. Försök igen."
     }
   },
   "Result": {
-    "resetDialog": {"title": "Göra om testet?", "cancel": "Avbryt", "confirm": "Gör om testet"},
+    "resetDialog": {
+      "title": "Göra om testet?",
+      "cancel": "Avbryt",
+      "confirm": "Gör om testet"
+    },
     "brandTitle": "tellmejoe.",
-    "brandSubtitle": "no judgment • just patterns",
+    "brandSubtitle": "utan att döma • lär känna dig själv",
     "noData": {
-      "title": "Inga data",
-      "text": "Jag kan inte se sparade resultat. Gå tillbaka till testet och svara på frågorna.",
+      "title": "Inget resultat hittades",
+      "text": "Det finns inget sparat resultat i den här webbläsaren. Gå tillbaka till testet och svara på frågorna.",
       "backToTest": "Tillbaka till testet"
     },
     "hero": {
-      "before": "Dina",
-      "accent": "personlighetsmönster",
-      "sub": "En tydlig bild av hur du brukar tänka, agera och skapa kontakt - formad av vår hybridmodell."
+      "before": "Din",
+      "accent": "personlighetsprofil",
+      "sub": "Se hur du brukar tänka, agera och skapa relationer. Din profil kopplar dina Big Five-resultat till en av våra 16 personlighetstyper."
     },
     "menu": "Meny",
     "menuRetake": "Gör om",
@@ -175,12 +183,12 @@
       "download": "Ladda ner PDF",
       "downloading": "Skapar…",
       "generated": "Skapad",
-      "error": "Kunde inte skapa PDF. Kontrollera konsolen.",
+      "error": "Det gick inte att skapa PDF:en. Försök igen om en stund.",
       "disclaimer": "Denna rapport är endast avsedd för personlig insikt och är inte ett medicinskt eller diagnostiskt verktyg."
     },
     "share": "Dela",
     "shareTitle": "tellmejoe.",
-    "shareText": "Jag gjorde precis TMJ. Gör testet och se ditt resultat.",
+    "shareText": "Jag har fått mitt resultat på tellmejoe. Gör testet så kan vi jämföra våra profiler!",
     "shareCopied": "Länken kopierad",
     "sharePrompt": "Kopiera den här länken:",
     "shareError": "Det gick inte att dela just nu",
@@ -229,7 +237,7 @@
           "right": "Känslig"
         }
       },
-      "stabilityMeaning": "Emotionell stabilitet beskriver hur lugn och motståndskraftig du tenderar att vara under press."
+      "stabilityMeaning": "Emotionell stabilitet beskriver hur lugn du brukar vara under press."
     },
     "disclaimer": "Detta test bygger på etablerad personlighetsforskning och är endast av informativ karaktär - det är inte ett kliniskt test.",
     "traits": {
@@ -246,10 +254,10 @@
     },
     "footer": "TMJ • tellmejoe.",
     "profileSections": {
-      "core": "Din kärna",
+      "core": "Det som driver dig",
       "daily": "Hur du fungerar i vardagen",
       "strengths": "Styrkor",
-      "watchOut": "Vad du bör vara uppmärksam på",
+      "watchOut": "Det här kan vara bra att tänka på",
       "underPressure": "Hur du reagerar under press",
       "relationships": "Din relationsstil"
     }
@@ -273,7 +281,7 @@
     "A1": "Jag har lätt för att förstå andra personers perspektiv.",
     "A2": "Jag väljer mina ord med omsorg, även när jag inte håller med.",
     "A3": "I konflikter föredrar jag kompromiss framför att vinna.",
-    "A4": "Jag stöttar ofta andra, även när det inte är bekvämt för mig.",
+    "A4": "Jag stöttar ofta andra, även när det inte passar mig så bra.",
     "A5": "Ibland uttrycker jag mig rakt på sak, även om det kan kännas obehagligt för någon.",
     "N1": "Jag stressar lätt upp mig, även över småsaker.",
     "N2": "Jag har svårt att varva ner efter en obehaglig situation.",
@@ -284,7 +292,7 @@
   "Types": {
     "P01": {
       "name": "Tänkaren",
-      "desc": "Sorterar verkligheten i huvudet innan det blir handling."
+      "desc": "Sorterar sina tankar innan det är dags att agera."
     },
     "P02": {
       "name": "Utforskaren",
@@ -339,7 +347,7 @@
       "desc": "Uttrycker sig genom skapande och nya former."
     },
     "P15": {
-      "name": "Risktopparen",
+      "name": "Risktagaren",
       "desc": "Agerar modigt trots osäkerhet."
     },
     "P16": {
@@ -353,16 +361,16 @@
         "Ditt tänkande är intensivt och självständigt, ofta frikopplat från omgivningens förväntningar. Du följer dina egna impulser och en inre logik, även när den är svår att förklara för andra."
       ],
       "daily": [
-        "Du rör dig i vågor - du kan vara starkt engagerad och sedan plötsligt dra dig tillbaka. Du håller dig sällan till fasta mönster; du reagerar på det som fångar din uppmärksamhet just nu. Du fattar beslut utifrån stunden, sinnesläget eller en inre impuls."
+        "Ditt engagemang går i perioder: du kan gå helt upp i något och sedan plötsligt dra dig undan. Du följer det som fångar ditt intresse snarare än en fast plan. Humör och impulser påverkar ofta dina beslut."
       ],
       "strengths": [
-        "Du har modet att tänka och reagera annorlunda än de flesta. Du ser sådant som andra missar just för att du inte filtrerar världen genom normer och förväntningar. Din autenticitet kan vara rå, men den är äkta."
+        "Du vågar tänka och reagera annorlunda. Eftersom du inte tar normer och förväntningar för givna ser du sådant andra missar. Din ärlighet kan vara rättfram, men du försöker inte vara någon annan."
       ],
       "watchOut": [
         "Brist på struktur kan göra det svårt att avsluta saker eller hålla en riktning över tid. Starka känslor kan ta över innan du hinner sätta ord på dem."
       ],
       "underPressure": [
-        "Under press reagerar du intensivt och snabbt, ofta innan situationen hinner lugna sig. Det kan vara svårt att skapa emotionell distans eftersom spänningen slår direkt i kropp och tankar."
+        "Under press reagerar du snabbt och starkt, ofta innan läget har klarnat. Spänningen känns direkt i kroppen och tankarna. Då kan det vara svårt att få lite distans till det som händer."
       ],
       "relationships": [
         "I relationer kan du vara oförutsägbar men ärlig. Du kommunicerar mer genom reaktioner än genom deklarationer. Andra kan ha svårt att få grepp om dig, men känner tydligt att du är autentisk."
@@ -379,7 +387,7 @@
         "Du behåller ett fräscht perspektiv där andra redan har vant sig. Du kopplar ihop fakta utan att stressa och ser ofta samband som tidigare missats. Din nyfikenhet har en lugnande effekt på omgivningen."
       ],
       "watchOut": [
-        "Du kan skjuta upp beslut eftersom du alltid ser ytterligare en möjlighet att undersöka. Ibland är det svårt att dra en tydlig gräns mellan utforskande och att stanna."
+        "Du kan skjuta upp ett beslut eftersom det alltid finns en möjlighet till att undersöka. Ibland är det svårt att känna att du vet tillräckligt för att välja och gå vidare."
       ],
       "underPressure": [
         "Under press drar du dig tillbaka i observation snarare än att agera direkt. Du behöver en stund för att sortera allt i huvudet och få tillbaka klarhet."
@@ -390,10 +398,10 @@
     },
     "P03": {
       "core": [
-        "Du styrs av en stark inre känsla av mening och samstämmighet. Om något inte harmonierar med dina värderingar känner du det snabbt."
+        "Du vill att det du gör ska kännas meningsfullt och stämma med dina värderingar. När något går emot det du tror på märker du det snabbt."
       ],
       "daily": [
-        "Du engagerar dig djupt, men bara där du ser betydelse - inte bara ett mål. När en situation glider bort från det som är viktigt för dig drar du dig tillbaka utan stora ord. Du tappar hellre tempo än autenticitet."
+        "Du engagerar dig på djupet när något verkligen betyder något för dig. Ett mål i sig räcker inte. Om situationen för dig bort från dina värderingar drar du dig undan utan stora ord. Du går hellre långsammare fram än emot dig själv."
       ],
       "strengths": [
         "Du kan ge djup även åt enkla handlingar och samtal. Du bidrar med ett perspektiv som bygger på mening, inte bara effektivitet. För andra kan du vara en referenspunkt även om du inte säger det rakt ut."
@@ -419,7 +427,7 @@
         "Du kan hålla två motstridiga perspektiv utan att behöva avgöra vem som har rätt. Du ger andra en känsla av riktning även när du inte pekar ut en väg direkt. Det är lättare att lugna sig i din närhet."
       ],
       "watchOut": [
-        "Ibland tar du på dig mer ansvar än som egentligen är ditt. Du kan glömma att inte varje situation behöver bäras."
+        "Ibland tar du på dig mer ansvar än du behöver. Du kan glömma att du inte måste bära alla svåra situationer själv."
       ],
       "underPressure": [
         "Under press drar du dig inåt och börjar strukturera allt i huvudet. Spänningen byggs långsamt men kan bli djup."
@@ -433,13 +441,13 @@
         "Ditt tänkande går naturligt bortom det som händer här och nu. Du dras mer till det som kan bli till än till det som redan finns."
       ],
       "daily": [
-        "När något fångar dig kan du dyka ner i en riktning länge. Du kopplar bort vardagens intryck och fokuserar på en bild som långsamt klarnar. Din vision bär dig längre än omständigheterna."
+        "När en idé fångar dig kan du ägna den mycket tid. Du stänger ute distraktioner och utvecklar din bild av den steg för steg. Visionen hjälper dig att fortsätta även när omständigheterna är svåra."
       ],
       "strengths": [
         "Du kan se potential där andra ser begränsningar eller risk. Du tänker brett och med framförhållning, även utan full data. Dina idéer har tyngd och riktning."
       ],
       "watchOut": [
-        "Ibland tappar du kontakten med detaljerna och verklighetens tempo. När spänningen ökar kan visionen börja suddas ut."
+        "Ibland är du så upptagen av framtiden att du missar detaljer i vardagen. När pressen ökar kan det också bli svårare att hålla fast vid en tydlig bild av vad du vill göra."
       ],
       "underPressure": [
         "Under press flyr du in i framtidsscenarier och planering. Det hjälper dig att återfå en känsla av kontroll och påverkan."
@@ -456,7 +464,7 @@
         "Du agerar konsekvent och lutar dig mot struktur och tydliga regler. Du reagerar sällan impulsivt och föredrar att ha kontroll över hur saker utvecklas. Du fattar beslut medvetet även när de är obekväma."
       ],
       "strengths": [
-        "Du kan hålla ordning där andra börjar vackla. Du skapar stabilitet genom förutsägbarhet och tydliga ramar. Din fasthet bygger förtroende."
+        "Du behåller ordningen när andra börjar tveka. Din pålitlighet och dina tydliga gränser ger trygghet. Människor litar på dig eftersom de vet var de har dig."
       ],
       "watchOut": [
         "Du kan uppfattas som känslomässigt sval eller otillgänglig. Att släppa kontrollen kan vara svårt för dig."
@@ -470,7 +478,7 @@
     },
     "P07": {
       "core": [
-        "Din uppmärksamhet dras naturligt till människor och var de befinner sig i sin process. Du bryr dig mer om något som mognar än om snabba resultat."
+        "Du intresserar dig för människor och var de befinner sig i livet. Du värdesätter att se dem växa i sin egen takt mer än att få snabba resultat."
       ],
       "daily": [
         "Innan du reagerar observerar du noga tempo, spänning och behov runt dig. Du pressar inte fram saker med kraft, utan låter dem landa i rätt ögonblick. Ofta agerar du tystare än andra förväntar sig."
@@ -479,7 +487,7 @@
         "Du kan se potential där andra bara ser kaos eller brist på beredskap. Du ger människor utrymme för försök, misstag och egna insikter. I din närhet blir utveckling lättare."
       ],
       "watchOut": [
-        "Ibland tar du på dig fler av andras saker än du borde. Dina egna behov kan glida i bakgrunden utan att du märker det."
+        "Ibland tar du på dig för många av andras problem. Då kan dina egna behov hamna i skymundan utan att du märker det."
       ],
       "underPressure": [
         "Under press fokuserar du på att stabilisera situationen runt dig. Först senare inser du hur spänd du själv var."
@@ -496,7 +504,7 @@
         "Du reagerar ofta innan en situation hinner eskalera tydligt, eftersom du snabbt fångar subtila signaler. Du föredrar att förebygga problem framför att hantera följderna, så du gör mycket i det tysta. För dig är trygghet viktigare än tempo eller effekt."
       ],
       "strengths": [
-        "Du kan skapa en atmosfär där andra börjar andas lugnare. Du ser små detaljer som bygger komfort och tillit. Med dig är det lättare att återfå balans."
+        "Du skapar en stämning där andra kan andas ut. Du lägger märke till små saker som får människor att känna sig bekväma och trygga. Med dig blir det lättare att hitta balansen igen."
       ],
       "watchOut": [
         "Andras behov kan skjuta dina egna åt sidan. Med tiden kan det leda till trötthet som du länge inte sätter ord på."
@@ -516,7 +524,7 @@
         "När något händer reagerar du utan att fastna i möjliga scenarier. Du testar hellre situationen i praktiken än analyserar den på avstånd. Handling hjälper dig snabbt att orientera dig i det som är verkligt."
       ],
       "strengths": [
-        "Du kan behålla ett klart huvud även när det är kaos runt omkring. Du tillför tydlighet och konkretion där andra börjar tappa bort sig. Din direkthet kan ofta förkorta vägen till beslut."
+        "Du behåller lugnet och tänker klart även när det är rörigt omkring dig. Du hjälper andra att se vad som faktiskt behöver göras. Din raka stil gör det ofta lättare att fatta beslut."
       ],
       "watchOut": [
         "Din ärlighet kan uppfattas som hårdhet även när du inte menar det så. Känslor kan ibland komma snabbare än eftertanke."
@@ -533,7 +541,7 @@
         "Du trivs bäst när du har direkt kontakt med det som är verkligt och påtagligt. För dig finns tänkandet inte separat från görandet - det ena följer naturligt av det andra."
       ],
       "daily": [
-        "Du kliver in i situationer utan överdriven förberedelse och lär dig i rörelse. Du prövar saker i praktiken istället för att väga dem länge, eftersom erfarenhet ger dig mest information. Handling hjälper dig att sortera tankar."
+        "Du börjar utan långa förberedelser och lär dig medan du gör. Du provar hellre något i praktiken än diskuterar det länge. Erfarenheten hjälper dig att sortera tankarna."
       ],
       "strengths": [
         "Du kan snabbt omvandla idéer till konkreta steg utan onödiga dröjsmål. Du fungerar bra när förutsättningar förändras och inte allt är tydligt. I din närhet börjar saker hända."
@@ -545,7 +553,7 @@
         "Under press ökar du ofta tempot ännu mer och söker lösningen i rörelse. Handling hjälper dig att hantera spänning."
       ],
       "relationships": [
-        "I relationer är du konkret men inte kall. Du uppskattar samtal som leder till beslut eller förändring. Människor känner att saker får verklig form i din närhet."
+        "Du är rak och konkret utan att vara kall. Du uppskattar samtal som leder till ett beslut eller en förändring. Med dig känner andra att det blir lättare att gå från ord till handling."
       ]
     },
     "P11": {
@@ -553,7 +561,7 @@
         "Ditt tänkande går naturligt djupare än händelsernas yta. Innan du accepterar något som sant behöver du bryta ner det, testa det och förstå det på dina villkor."
       ],
       "daily": [
-        "Innan du bestämmer dig observerar du länge och samlar information, även om andra redan agerar. Analys ger dig trygghet eftersom du kan röra dig i världen utan förenklingar. Ofta vet du mer än du visar."
+        "Innan du bestämmer dig observerar du och samlar information, även om andra redan har börjat agera. Analysen ger dig trygghet eftersom du inte vill missa viktiga nyanser. Ofta vet du mer än du visar."
       ],
       "strengths": [
         "Du kan se samband som förblir osynliga för andra. Du kopplar ihop fakta till en helhet utan att tappa precision. Din uppmärksamhet skapar ordning i kaos."
@@ -573,16 +581,16 @@
         "Du har ett starkt behov av att driva saker till den punkt där de verkligen börjar fungera. Det som ger dig tillfredsställelse är inte idén, utan ögonblicket när den slutar vara teori."
       ],
       "daily": [
-        "Du kopplar ihop människor och handlingar till en sammanhängande rörelse även när villkoren inte är perfekta. När du ser riktningen kan du dra andra med dig utan att vänta på full enighet. Framsteg är viktigare för dig än perfekt förberedelse."
+        "Du samordnar människor och uppgifter även när förutsättningarna inte är perfekta. När du vet vart du vill kan du få andra med dig utan att vänta på att alla ska vara överens. Du vill hellre komma framåt än förbereda allt in i minsta detalj."
       ],
       "strengths": [
-        "Du kan få saker till den punkt där de slutar vara löften och börjar fungera. Du ser var en process fastnar och trycker den framåt utan drama tills den rör sig. I din närhet hänger idéer inte i luften - de landar på marken."
+        "Du får idéer att bli verklighet. Du ser var arbetet har fastnat och hittar sätt att komma vidare utan onödigt krångel. Med dig stannar det inte vid goda avsikter."
       ],
       "watchOut": [
         "Ibland driver du framåt snabbare än andra hinner med. Först i efterhand märker du att tempot kostade mer än du trodde."
       ],
       "underPressure": [
-        "Under press fokuserar du ännu mer på genomförande och smalnar av ditt synfält. Effektivitet hjälper dig att hantera spänning, men kan koppla bort dig från varningssignaler."
+        "Under press fokuserar du ännu mer på att få uppgiften klar. Det hjälper dig att hantera spänningen, men du kan samtidigt missa signaler om att något behöver ändras."
       ],
       "relationships": [
         "I relationer är du någon man kan räkna med när något måste levereras hela vägen. Människor känner att saker går framåt med dig, även om det kan vara intensivt. Du tar ofta ansvar innan andra ens sätter ord på det."
@@ -602,24 +610,24 @@
         "Ibland blir distans en trygg plats snarare än ett medvetet val. Du kan inse för sent att observation har ersatt handling."
       ],
       "underPressure": [
-        "Under press stänger du ner ännu mer i analys och söker mening istället för rörelse. Spänningen exploderar inte, men kan cirkulera under ytan länge."
+        "Under press fastnar du lättare i analys och försöker förstå innan du agerar. Du visar sällan spänningen öppet, men kan bära på den länge."
       ],
       "relationships": [
-        "I relationer kan du vara närvarande mer inåt än utåt. Människor kan känna att det är svårt att komma nära, även när du är där. Tillit byggs långsamt, men kan bli djup."
+        "Du känner ofta mer än du visar. Andra kan ha svårt att komma dig nära, även när ni tillbringar tid tillsammans. Tillit växer långsamt för dig, men kan leda till djupa relationer."
       ]
     },
     "P14": {
       "core": [
-        "Du har ett starkt behov av att ge saker din egen mening istället för att ta över färdiga former. Det du gör måste kännas i linje med dig, annars tappar det snabbt betydelse."
+        "Du vill göra saker på ditt eget sätt och ge dem en personlig betydelse. Färdiga mallar räcker inte alltid. Om det du gör inte känns rätt för dig tappar det snabbt sin mening."
       ],
       "daily": [
-        "Du går djupt in i det som just nu absorberar dig och stänger ute resten av världen. När något resonerar kan du arbeta intensivt länge utan att räkna timmar. När meningen försvinner kan energin falla nästan direkt."
+        "När något engagerar dig går du helt upp i det och glömmer omvärlden. Du kan arbeta länge utan att tänka på tiden. Men om det slutar kännas meningsfullt försvinner energin snabbt."
       ],
       "strengths": [
         "Du kan plocka fram mening ur kaos och ge den form. Du tillför ett nytt perspektiv där allt börjar upprepa sig och stelna. Din känslighet gör att du ser det andra ännu inte satt ord på."
       ],
       "watchOut": [
-        "Brist på mening kan bryta din kontinuitet och riktning. När inspirationen sviktar är det lätt att hamna i spänning istället för att hitta enkel struktur som hjälper dig tillbaka i rörelse."
+        "När du inte längre ser meningen med det du gör kan du tappa både riktning och arbetslust. Brist på inspiration kan göra dig frustrerad. Då kan en enkel rutin hjälpa dig att komma igång igen."
       ],
       "underPressure": [
         "Under press drar du dig tillbaka inåt för att återfå sammanhang och mening. Ju starkare yttre krav, desto svårare är det att röra sig i ett påtvingat tempo."
@@ -630,7 +638,7 @@
     },
     "P15": {
       "core": [
-        "Du har ett starkt behov av att testa gränser - dina egna och de som andra sätter. Livet känns verkligt när osäkerhet och insats finns."
+        "Du vill testa dina gränser och de gränser andra sätter. Du känner dig särskilt levande när utgången är oviss och något står på spel."
       ],
       "daily": [
         "Du går in i situationer utan fulla garantier för trygghet, eftersom brist på kontroll ger dig energi. Du agerar snabbare än du hinner analysera allt och litar på din instinkt. Rörelse och beslut är ditt sätt att hantera rädsla."
@@ -639,7 +647,7 @@
         "Du kan vara modig där andra backar eller stannar. Du fungerar bra i brytpunkter när ett steg in i det okända krävs. Din vilja att ta risker öppnar ofta nya vägar."
       ],
       "watchOut": [
-        "Ibland skymmer intensiteten konsekvenser som kommer senare. Du kan förväxla spänning med riktning."
+        "Spänningen i stunden kan göra att du missar följder som visar sig senare. Ibland känns något rätt just för att det är spännande, även om det inte behöver vara rätt väg."
       ],
       "underPressure": [
         "Under press trycker du framåt ännu mer istället för att sakta ner. Adrenalin hjälper dig att agera, men kan dränka varningssignaler."
@@ -653,10 +661,10 @@
         "Du har ett starkt behov av att sätta människor och situationer i rörelse istället för att observera passivt. Livet känns meningsfullt när saker börjar reagera och förändras i din närvaro."
       ],
       "daily": [
-        "Du tillför naturligt energi där det tidigare fanns stagnation eller paus. Du reagerar på människor, känslor och stundens dynamik snabbare än du hinner sätta ord på det. Ofta initierar du rörelse innan andra ens förstår att något saknades."
+        "Du kommer med energi när det har blivit stillastående. Du fångar snabbt upp andras känslor och reagerar på det som händer. Ofta tar du initiativ innan någon ens har märkt att det behövdes en knuff framåt."
       ],
       "strengths": [
-        "Du kan liva upp stämningen och aktivera potential som varit sovande. Du samlar människor kring en impuls, en känsla eller ett gemensamt ögonblick - även om det är kort. Din närvaro gör att saker börjar hända."
+        "Du kan lätta upp stämningen och få människor att vilja delta. Du samlar dem kring en idé, en känsla eller en gemensam stund. Med dig börjar saker hända."
       ],
       "watchOut": [
         "Ibland kan ständig rörelse dölja behovet av att stanna upp och avsluta saker. När energin sjunker kan du känna tomhet eller otålighet."
@@ -682,7 +690,7 @@
       "refund": "Inte vad du förväntade dig? Begär återbetalning inom 7 dagar, utan att ange skäl. En återbetalning per användare.",
       "refundTerms": "Återbetalningsvillkor",
       "detailsTitle": "Vad får du för 1 USD?",
-      "detailsBody": "Din personlighetstyp och avatar, egenskapspoäng och sex avsnitt om din kärna, vardagsmönster, styrkor, blinda fläckar, press och relationer. Ladda ner PDF:en och spara den.",
+      "detailsBody": "Din personlighetstyp, din avatar och dina poäng. Sex avsnitt om vad som driver dig, dina vanor, styrkor, det du lätt missar, press och relationer. Rapporten finns också som PDF att spara.",
       "detailsFree": "Det är gratis att svara. Det fullständiga resultatet kostar 1 USD. Inget konto behövs.",
       "moreTitle": "Vill du veta mer innan du börjar?",
       "moreHow": "Läs hur de 25 frågorna fungerar",
@@ -701,14 +709,16 @@
       "about": "Om oss",
       "compare16": "Jämför med 16Personalities",
       "compareMind": "Jämför med MindTypo",
-      "footer": "Sidfot"
+      "footer": "Sidfot",
+      "language": "Välj språk"
     },
     "preview": {
       "label": "Utvalda skärmbilder av personlighetsresultatet",
-      "profileAlt": "Animator-resultat: avatar, din kärna och hur du fungerar i vardagen",
+      "profileAlt": "Exempelrapport på engelska: avatar, drivkrafter och vardagsvanor",
       "detailAlt": "Delvis dolda avsnitt om styrkor, blinda fläckar, press och relationer",
       "traitsAlt": "Personlighetsdiagram med cirkulära poäng och fem färgade staplar",
-      "caption": "En glimt av resultatet. Dina svar formar din egen profil."
+      "caption": "En glimt av resultatet. Dina svar formar din egen profil.",
+      "languageNote": "Exempel på engelska. Din rapport blir på det språk du väljer."
     },
     "titles": {
       "pricing": "Gratis personlighetstest. Full rapport för 1 USD.",
@@ -727,7 +737,7 @@
       "compareMind": "Jämför tellmejoe.s 25 frågor och rapport för 1 USD med MindTypos 93 frågor, gratis grundresultat och fullständiga rapport för 9,90 USD."
     },
     "common": {
-      "start": "Starta det gratis testet",
+      "start": "Starta testet gratis",
       "updated": "Uppdaterad {date}",
       "privacy": "Läs integritetspolicyn",
       "refundTerms": "Läs alla återbetalningsvillkor",
@@ -747,7 +757,7 @@
       "features": [
         "Din personlighetstyp och avatar",
         "Fem egenskapspoäng samt emotionell stabilitet",
-        "Sex avsnitt: din kärna, vardagsmönster, styrkor, blinda fläckar, press och relationer",
+        "Sex avsnitt: drivkrafter, vardagsvanor, styrkor, det du lätt missar, press och relationer",
         "En PDF att ladda ner och spara"
       ],
       "buyTitle": "Se vad du köper",
@@ -763,10 +773,10 @@
     "sample": {
       "title": "En liten förhandstitt. Ditt eget resultat väntar.",
       "body": "De här utvalda detaljerna visar hur resultatet ser ut. Din profil, avatar och dina egenskapspoäng beror på dina svar.",
-      "included": "Det fullständiga resultatet för 1 USD omfattar din kärna, vardagsmönster, styrkor, blinda fläckar, reaktioner under press och relationer samt en PDF att spara."
+      "included": "För 1 USD får du läsa om dina drivkrafter, vanor, styrkor, det du lätt missar, hur du reagerar under press och dina relationer. Du får också en PDF att spara."
     },
     "about": {
-      "title": "Ett kort sätt att utforska dina mönster",
+      "title": "Några minuter för att lära känna dig själv bättre",
       "body": "tellmejoe. erbjuder ett personlighetstest med 25 frågor och en rapport för 1 USD. Det är gjort för personlig reflektion och samtal med vänner.",
       "operatorTitle": "Vem driver tjänsten?",
       "operatorBody": "Som det står i våra användarvillkor drivs tellmejoe. av en enskild näringsidkare i Sverige.",
@@ -807,19 +817,19 @@
     "faq": [
       {
         "question": "Vad mäter de 25 frågorna?",
-        "answer": "Fem frågor vardera undersöker extraversion, öppenhet, samvetsgrannhet, vänlighet och neuroticism: Big Five-egenskaperna. Du svarar på en femgradig skala. Poängen går från 0 till 100 och beskriver dina svar, inte din percentil jämfört med andra."
+        "answer": "Fem frågor handlar om var och en av de fem egenskaperna: extraversion, öppenhet, samvetsgrannhet, vänlighet och neuroticism. Du väljer ett av fem svar på varje påstående. Poängen från 0 till 100 beskriver dina svar, inte hur stor andel andra personer du ligger över."
       },
       {
         "question": "Hur blir fem egenskaper 16 personlighetstyper?",
-        "answer": "tellmejoe. använder en egen omvandling: social energi från extraversion, struktur från samvetsgrannhet, en inriktning som kombinerar vänlighet och öppenhet samt lugn från omvänd neuroticism. Varje axel delas runt mittpunkten för att välja en av 16 profiler. Det är tellmejoe.-profiler, inte officiella MBTI-typer med fyra bokstäver."
+        "answer": "Vi kombinerar resultaten på vårt eget sätt. Extraversion beskriver social energi och samvetsgrannhet behovet av struktur. Vänlighet och öppenhet bildar tillsammans en tredje dimension, medan lugn beräknas som motsatsen till neuroticism. Beroende på vilken sida om mitten resultatet hamnar på i var och en av dessa fyra skalor väljs en av 16 profiler. Det är tellmejoe.-profiler, inte officiella MBTI-typer med fyra bokstäver."
       },
       {
         "question": "Hur träffsäkert är det? Är det en klinisk bedömning?",
-        "answer": "Frågorna bygger på Big Five, men det validerar inte just detta test med 25 frågor eller dess 16 profiler. Vi publicerar ingen oberoende uppmätt träffsäkerhet. Använd rapporten för reflektion och samtal med vänner, inte för diagnoser, rekrytering eller kliniska beslut."
+        "answer": "Frågorna bygger på Big Five-modellen. Det betyder inte att träffsäkerheten i just det här testet och dess 16 profiler har bekräftats oberoende. Vi anger ingen träffsäkerhet i procent. Använd rapporten för att fundera över dig själv och prata med vänner, inte för diagnoser, rekrytering eller medicinska beslut."
       },
       {
         "question": "Vad är gratis och vad kostar 1 USD?",
-        "answer": "Att svara på alla 25 frågor är gratis och kräver inget konto. Ditt fullständiga resultat, personlighetstyp, avatar och nedladdningsbara PDF kostar 1 USD, betalat en gång för just det resultatet. Det finns inget abonnemang. Det gratis testet omfattar inte det fullständiga resultatet."
+        "answer": "Det är gratis att svara på alla 25 frågor, och inget konto behövs. Ditt fullständiga resultat, din personlighetstyp, din avatar och PDF-rapporten kostar 1 USD som engångsbetalning för just det resultatet. Det finns inget abonnemang. Hela resultatet ingår inte i det kostnadsfria testet."
       },
       {
         "question": "Kan jag göra om testet?",
@@ -830,5 +840,12 @@
         "answer": "Våra villkor tillåter en återbetalningsbegäran inom 7 dagar utan att ange skäl, begränsat till en återbetalning per användare. Mejla support@hellotmj.com med uppgifter så att vi kan hitta betalningen. Betalningen hanteras av Stripe; tellmejoe. får inte dina fullständiga kortuppgifter."
       }
     ]
+  },
+  "Legal": {
+    "back": "Tillbaka",
+    "privacyTitle": "Integritetspolicy",
+    "termsTitle": "Användarvillkor",
+    "updated": "Senast uppdaterad: {date}",
+    "languageNotice": "Det här dokumentet finns för närvarande på engelska."
   }
 }

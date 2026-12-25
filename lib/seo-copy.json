@@ -14,8 +14,7 @@
   },
   "pl": {
     "about": {
-      "title": "O tellmejoe. | Test osobowości i kontakt",
-      "description": "Poznaj tellmejoe., test osobowości prowadzony przez jednoosobową firmę w Szwecji. Znajdź kontakt w sprawie raportu, płatności i zwrotów."
+      "title": "O tellmejoe. | Test osobowości i kontakt"
     },
     "sample": {
       "description": "Zobacz fragment swojego wyniku: awatar osobowości i wykresy cech. Poznaj wygląd raportu oraz to, co zawiera pełny wynik za 1 USD."
@@ -89,9 +88,7 @@
     "pricing": {
       "title": "Persönlichkeitsbericht für 1 USD | tellmejoe."
     },
-    "how": {
-      "description": "Erfahre, was die 25 Fragen messen, wie Big Five zu 16 Profilen wird und wo die Grenzen liegen. Mit Antworten zu Wiederholung und Erstattung."
-    },
+    "how": {},
     "compare16": {
       "description": "Vergleiche tellmejoe. und 16Personalities: Dauer, kostenlose Ergebnisse, bezahlte Berichte und Persönlichkeitsmodelle. Mit Quellen."
     },

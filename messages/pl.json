@@ -1,8 +1,8 @@
 {
   "Home": {
     "avatarTeaser": {
-      "title": "Który typ osobowości jest Twój?",
-      "body": "Odblokuj swój avatar i podziel się wynikiem ze znajomymi. Porównajcie profile i awatary. Sprawdźcie, co Was łączy, a co różni."
+      "title": "Który typ osobowości do Ciebie pasuje?",
+      "body": "Poznaj swój awatar i podziel się wynikiem ze znajomymi. Porównajcie swoje profile i sprawdźcie, co Was łączy, a co różni."
     },
     "reportOffer": {
       "title": "Twój pełny raport osobowości",
@@ -12,13 +12,13 @@
       "headline": "Odkryj swój typ osobowości",
       "headlineAccent": "w kilka minut",
       "questions": "Test jest darmowy. 25 prostych pytań. Bez zakładania konta.",
-      "profiles": "Cechy Big Five wyjaśnione przez jeden z 16 typów osobowości.",
-      "insights": "Poznaj swoje mocne strony i słabe punkty. Nazwij swoje schematy.",
+      "profiles": "Poznaj swoje cechy Wielkiej Piątki i zobacz, który z 16 typów osobowości do Ciebie pasuje.",
+      "insights": "Poznaj swoje mocne strony i to, czego czasem nie dostrzegasz. Lepiej zrozum swoje codzienne reakcje.",
       "cta": "Rozpocznij test"
     },
     "brand": {
       "title": "tellmejoe.",
-      "subtitle": "no judgment • just patterns"
+      "subtitle": "bez oceniania • poznaj siebie"
     },
     "headline": {
       "line2Accent": "Prawdziwe",
@@ -43,13 +43,13 @@
       }
     },
     "editorial": {
-      "line1": "Jasny opis Twojej osobowości w sześciu sekcjach: od mocnych stron i nawyków po reakcje pod presją i relacje.",
-      "line2": "Sprawdź, jak Twoje schematy wpływają na decyzje, działanie i kontakty z innymi.",
+      "line1": "Poznaj swoją osobowość w sześciu krótkich częściach: od tego, co Cię napędza, po mocne strony, codzienne nawyki, reakcje na stres i relacje.",
+      "line2": "Zobacz, co powtarza się w Twoich decyzjach, zachowaniu i kontaktach z innymi.",
       "line3": "Po teście odblokuj pełny wynik i pobierz raport PDF, aby wrócić do niego w dowolnej chwili."
     },
     "footer": "tellmejoe. · TMJ",
     "heroTitle": "Zrozum siebie.",
-    "heroAccent": "Poznaj swoje schematy.",
+    "heroAccent": "Zobacz, co Cię wyróżnia.",
     "paymentNote": "Najpierw odpowiedz. Pełny wynik odblokujesz za 1 USD.",
     "benefitsTitle": "Co otrzymasz"
   },
@@ -60,18 +60,18 @@
         "eyebrow": "CZY WIESZ, ŻE...",
         "title": "Introwertyk też potrafi być duszą towarzystwa.",
         "body": "Badania pokazują, że nasze zachowanie potrafi mocno zmieniać się w zależności od sytuacji. Nawet osoby raczej introwertyczne bywają bardzo towarzyskie.",
-        "question": "Ciekawe, co jest Twoją naturalną tendencją?",
-        "note": "Fakt oparty na badaniach nad zmiennością zachowań."
+        "question": "A jak Ty najczęściej czujesz się wśród ludzi?",
+        "note": "Na podstawie badań nad tym, jak zachowanie zmienia się zależnie od sytuacji."
       },
       "13": {
         "eyebrow": "PSYCHOLOGIA W PRAKTYCE",
         "title": "Ta sama cecha może być Twoją zaletą i słabością.",
         "body": "Wysoka ugodowość pomaga budować dobre relacje, ale w sytuacjach wymagających twardych negocjacji nie zawsze działa na naszą korzyść.",
-        "question": "Które z Twoich mocnych stron mają drugą stronę?"
+        "question": "Kiedy Twoje mocne strony mogą Ci utrudniać życie?"
       },
       "20": {
         "eyebrow": "TWOJE ODPOWIEDZI",
-        "title": "Pierwsza obserwacja o Tobie",
+        "title": "Co już mówią o Tobie odpowiedzi?",
         "note": "To wstępna obserwacja na podstawie Twoich odpowiedzi, nie pełny profil. Jeszcze 5 pytań.",
         "fallbackTitle": "Jeszcze 5 pytań.",
         "fallbackBody": "Na razie nie ma wystarczająco wyraźnej tendencji, by wskazać jedną cechę. Dokończ test, aby zobaczyć pełny wynik."
@@ -98,42 +98,42 @@
     "start": "Start",
     "intro": {
       "questions": "25 pytań",
-      "headline": "Zobacz, co kryje się za Twoimi wzorcami",
-      "subheadline": "Krótki wgląd w to, jak działasz, reagujesz i budujesz relacje.",
+      "headline": "Poznaj lepiej swój sposób bycia",
+      "subheadline": "Zobacz, jak zwykle działasz, reagujesz i budujesz relacje.",
       "duration": "Około 4 minut",
       "privacy": "W pełni prywatne",
-      "patterns": "Wzorce w Twoim działaniu, relacjach i pod presją",
+      "patterns": "Dowiedz się więcej o swoich nawykach, reakcjach na stres i relacjach.",
       "cta": "Rozpocznij test"
     },
-    "tip": "Zajmuje około 5 minut. Zaufaj swojej intuicji - nie ma złych odpowiedzi.",
+    "tip": "Test zajmuje około 4 minut. Zaufaj intuicji — nie ma złych odpowiedzi.",
     "footer": "TMJ • tellmejoe."
   },
   "Scale": {
     "1": "Zdecydowanie się nie zgadzam",
     "2": "Nie zgadzam się",
-    "3": "Neutralnie",
+    "3": "Ani się zgadzam, ani nie zgadzam",
     "4": "Zgadzam się",
     "5": "Zdecydowanie się zgadzam"
   },
   "Pay": {
-    "profilesTeaserTitle": "Który profil jest Twój?",
+    "profilesTeaserTitle": "Który profil do Ciebie pasuje?",
     "profilesTeaserBody": "Podziel się swoim wynikiem ze znajomymi. Porównajcie profile i awatary. Sprawdźcie, co Was łączy, a co różni.",
     "profilesTeaserCaption": "16 profili. Różne spojrzenia na osobowość.",
     "brandTitle": "tellmejoe.",
-    "brandSubtitle": "no judgment • just patterns",
+    "brandSubtitle": "bez oceniania • poznaj siebie",
     "headline": {
-      "before": "Odblokuj pełne",
-      "accent": "wyniki",
+      "before": "Poznaj swój pełny",
+      "accent": "wynik",
       "after": ""
     },
-    "description": "Jasne, uporządkowane spojrzenie na to, jak działasz. Głębiej w to, co naprawdę stoi za Twoimi reakcjami i zachowaniem.",
+    "description": "Zobacz, co mówią o Tobie Twoje odpowiedzi. Poznaj swoje mocne strony, codzienne nawyki i reakcje w trudnych sytuacjach.",
     "editorial": {
-      "line1": "Szczegółowa punktacja cech (0–100) oraz mapowanie Twoich wzorców do 1 z 16 profili osobowości.",
-      "line2": "Zrozum, jak Twoje mocne i słabe strony wpływają na Twoje codzienne decyzje i zachowania.",
-      "line3": "Wgląd w to, jak reagujesz pod presją i co pomaga Ci zachować równowagę w relacjach.",
-      "title1": "Twój osobisty profil",
-      "title2": "Odkryj swoje ślepe punkty",
-      "title3": "Opanowanie pod presją"
+      "line1": "Wyniki cech w skali od 0 do 100 i jeden z 16 profili osobowości dopasowany do Twoich odpowiedzi.",
+      "line2": "Sprawdź, kiedy Twoje mocne strony Ci pomagają, a kiedy coś może Ci umykać.",
+      "line3": "Dowiedz się, jak reagujesz pod presją i co pomaga Ci zachować równowagę w relacjach.",
+      "title1": "Twój profil osobowości",
+      "title2": "Zobacz to, co łatwo przeoczyć",
+      "title3": "Jak radzisz sobie z presją"
     },
     "cta": "ODBLOKUJ PEŁNY WYNIK",
     "testReady": "Twój wynik jest gotowy",
@@ -143,31 +143,39 @@
     "stripeNote": "Bezpieczna płatność przez Stripe",
     "loading": "Przekierowuję do bezpiecznej płatności...",
     "footer": "TMJ • tellmejoe.",
-    "badge": "ANALIZA ZAKOŃCZONA 99%",
-    "primaryArchetype": "Twój główny archetyp",
+    "badge": "ANALIZA GOTOWA W 99%",
+    "primaryArchetype": "Twój typ osobowości",
     "socialProof": "Dołącz do ponad 12 000 osób, które odkryły swoją osobowość.",
     "socialProofCount": "+12k",
     "onlyOneDollarPrefix": "Tylko",
     "onlyOneDollarAmount": "$1",
     "stripeLabel": "Stripe",
     "quote": {
-      "line1": "Gdy widzisz wzorzec,",
-      "line2": "łatwiej zrozumieć samego siebie."
+      "line1": "Gdy lepiej rozumiesz swoje reakcje,",
+      "line2": "mniej musisz zgadywać."
+    },
+    "errors": {
+      "unlock": "Nie udało się odblokować wyniku. Spróbuj ponownie.",
+      "checkout": "Nie udało się otworzyć strony płatności. Spróbuj ponownie."
     }
   },
   "Result": {
-    "resetDialog": {"title": "Powtórzyć test?", "cancel": "Anuluj", "confirm": "Powtórz test"},
+    "resetDialog": {
+      "title": "Powtórzyć test?",
+      "cancel": "Anuluj",
+      "confirm": "Powtórz test"
+    },
     "brandTitle": "tellmejoe.",
-    "brandSubtitle": "no judgment • just patterns",
+    "brandSubtitle": "bez oceniania • poznaj siebie",
     "noData": {
-      "title": "Brak danych",
-      "text": "Nie widzę zapisanych wyników. Wróć do testu i odpowiedz na pytania.",
+      "title": "Nie znaleźliśmy wyniku",
+      "text": "W tej przeglądarce nie ma zapisanego wyniku. Wróć do testu i odpowiedz na pytania.",
       "backToTest": "Wróć do testu"
     },
     "hero": {
-      "before": "Twoje",
-      "accent": "wzorce osobowości",
-      "sub": "Jasny obraz tego, jak zwykle myślisz, działasz i budujesz relacje - ukształtowany przez nasz hybrydowy model."
+      "before": "Twój",
+      "accent": "profil osobowości",
+      "sub": "Zobacz, jak zwykle myślisz, działasz i budujesz relacje. Twój profil łączy wyniki Wielkiej Piątki z opisem jednego z 16 typów."
     },
     "menu": "Menu",
     "menuRetake": "Powtórz",
@@ -175,17 +183,17 @@
       "download": "Pobierz PDF",
       "downloading": "Generowanie…",
       "generated": "Wygenerowano",
-      "error": "Nie udało się wygenerować PDF. Sprawdź konsolę.",
+      "error": "Nie udało się przygotować PDF. Spróbuj ponownie za chwilę.",
       "disclaimer": "Ten raport służy wyłącznie do celów informacyjnych. Nie jest narzędziem medycznym ani diagnostycznym."
     },
     "share": "Udostępnij",
     "shareTitle": "tellmejoe.",
-    "shareText": "Właśnie zrobiłem TMJ. Zrób test i zobacz swój wynik.",
+    "shareText": "Mam już swój wynik w tellmejoe. Zrób test i porównajmy nasze profile!",
     "shareCopied": "Link skopiowany",
     "sharePrompt": "Skopiuj ten link:",
     "shareError": "Nie udało się udostępnić",
     "retake": "Powtórz",
-    "retakeConfirm": "Powtórzenie zresetuje ten wynik. Kolejny wynik wymaga płatności. Kontynuować?",
+    "retakeConfirm": "Ponowne rozpoczęcie testu usunie obecny wynik. Odblokowanie nowego kosztuje kolejne 1 USD. Chcesz kontynuować?",
     "yourTypeLabel": "Twój profil",
     "bigFive": {
       "title": "Cechy osobowości",
@@ -223,7 +231,8 @@
           "left": "Stabilny",
           "right": "Wrażliwy"
         }
-      }
+      },
+      "stabilityMeaning": "Stabilność emocjonalna opisuje, na ile udaje Ci się zachować spokój pod presją."
     },
     "disclaimer": "Ten test opiera się na uznanych badaniach osobowości i ma charakter informacyjny - nie jest testem klinicznym.",
     "traits": {
@@ -235,39 +244,44 @@
       "S": "Stabilność emocjonalna"
     },
     "traitsNotes": {
-      "N": "wyżej = większa reaktywność emocjonalna",
-      "S": "wyżej = większy spokój pod presją"
+      "N": "wyższy wynik oznacza silniejsze reakcje emocjonalne",
+      "S": "wyższy wynik oznacza większy spokój pod presją"
     },
     "footer": "TMJ • tellmejoe.",
     "profileSections": {
-      "core": "Twój rdzeń",
+      "core": "Co Cię napędza",
       "daily": "Jak działasz na co dzień",
       "strengths": "Mocne strony",
       "watchOut": "Na co warto uważać",
       "underPressure": "Jak reagujesz pod presją",
-      "relationships": "Twój styl w relacjach"
+      "relationships": "Jak budujesz relacje"
+    },
+    "stability": {
+      "high": "Wysoka",
+      "medium": "Średnia",
+      "low": "Niska"
     }
   },
   "Questions": {
     "E1": "Łatwo mi zaczynać rozmowy z nowymi osobami.",
     "E2": "Po długim dniu wolę być z innymi niż w samotności.",
-    "E3": "Często przejmuję inicjatywę w sytuacjach grupowych.",
+    "E3": "Często przejmuję inicjatywę, gdy działam w grupie.",
     "E4": "Czuję się swobodnie, gdy jestem w centrum uwagi.",
     "E5": "Zwykle wolę słuchać niż mówić.",
     "O1": "Lubię odkrywać nowe pomysły, nawet jeśli są niekonwencjonalne.",
     "O2": "Pociągają mnie abstrakcyjne tematy, takie jak idee, filozofia czy przyszłość.",
     "O3": "Rutyna mnie nudzi i szukam czegoś nowego.",
-    "O4": "Lubię kwestionować utarte sposoby.",
+    "O4": "Lubię podważać utarte sposoby działania.",
     "O5": "Czuję się pewniej przy sprawdzonych metodach niż przy próbowaniu nowych rozwiązań.",
     "C1": "Zwykle planuję zadania z wyprzedzeniem i doprowadzam je do końca.",
-    "C2": "Terminy są dla mnie ważne i aktywnie ich pilnuję.",
-    "C3": "Lubię, gdy rzeczy są uporządkowane i mają strukturę.",
+    "C2": "Terminy są dla mnie ważne i na bieżąco ich pilnuję.",
+    "C3": "Lubię porządek i jasno ustalony sposób działania.",
     "C4": "Kończę to, co zaczynam, nawet gdy spada motywacja.",
     "C5": "Często odkładam sprawy na ostatnią chwilę.",
     "A1": "Łatwo mi zrozumieć punkt widzenia innych osób.",
-    "A2": "Dobieram słowa ostrożnie, nawet jeśli mam inne zdanie",
+    "A2": "Uważnie dobieram słowa, nawet gdy się z kimś nie zgadzam.",
     "A3": "W sytuacjach konfliktowych wolę kompromis niż wygraną.",
-    "A4": "Często wspieram innych, nawet gdy nie jest to dla mnie wygodne.",
+    "A4": "Często wspieram innych, nawet gdy wymaga to ode mnie wysiłku lub zmiany planów.",
     "A5": "Zdarza mi się mówić wprost, nawet jeśli komuś jest to nieprzyjemne.",
     "N1": "Łatwo się stresuję, nawet drobnymi sprawami.",
     "N2": "Trudno mi się uspokoić po nieprzyjemnej sytuacji.",
@@ -278,11 +292,11 @@
   "Types": {
     "P01": {
       "name": "Myśliciel",
-      "desc": "Myśli intensywnie i po swojemu - działa falami, pod wpływem wewnętrznego impulsu."
+      "desc": "Zanim zacznie działać, układa sobie wszystko w głowie."
     },
     "P02": {
       "name": "Odkrywca",
-      "desc": "Napędzany ciekawością i potrzebą zrozumienia świata."
+      "desc": "Ciekawość zachęca go do odkrywania i rozumienia świata."
     },
     "P03": {
       "name": "Idealista",
@@ -294,7 +308,7 @@
     },
     "P05": {
       "name": "Wizjoner",
-      "desc": "Widzący dalej niż tu i teraz, myślący przyszłością."
+      "desc": "Dostrzega nowe możliwości i myśli o tym, co będzie dalej."
     },
     "P06": {
       "name": "Lider",
@@ -306,7 +320,7 @@
     },
     "P08": {
       "name": "Opiekun",
-      "desc": "Uważny na ludzi i ich potrzeby, budujący poczucie bezpieczeństwa."
+      "desc": "Dostrzega potrzeby innych i daje im poczucie bezpieczeństwa."
     },
     "P09": {
       "name": "Realista",
@@ -314,7 +328,7 @@
     },
     "P10": {
       "name": "Praktyk",
-      "desc": "Myśli przez działanie - najlepiej czuje się w konkretach."
+      "desc": "Najlepiej czuje się w działaniu i przy konkretnych zadaniach."
     },
     "P11": {
       "name": "Analityk",
@@ -330,7 +344,7 @@
     },
     "P14": {
       "name": "Twórca",
-      "desc": "Wyraża siebie poprzez tworzenie i nowe formy."
+      "desc": "Wyraża siebie, tworząc i szukając nowych sposobów wyrazu."
     },
     "P15": {
       "name": "Ryzykant",
@@ -338,328 +352,328 @@
     },
     "P16": {
       "name": "Animator",
-      "desc": "Wnosi energię i uruchamia ruch wokół siebie."
+      "desc": "Wnosi energię i zachęca innych do działania."
     }
   },
   "Profiles": {
     "P01": {
       "core": [
-        "Twoje myślenie jest intensywne i autonomiczne, często oderwane od oczekiwań otoczenia. Kierujesz się własnymi impulsami i wewnętrzną logiką, nawet jeśli trudno ją komuś wytłumaczyć."
+        "Myślisz intensywnie i po swojemu, niezależnie od tego, czego oczekują inni. Kierujesz się własnym wyczuciem i sposobem rozumowania, nawet gdy trudno Ci je komuś wyjaśnić."
       ],
       "daily": [
-        "Działasz falami - potrafisz być bardzo zaangażowany, a potem nagle się wycofać. Nie trzymasz się stałych schematów, raczej reagujesz na to, co aktualnie przyciąga Twoją uwagę. Decyzje podejmujesz pod wpływem momentu, nastroju lub wewnętrznego impulsu."
+        "Zdarza Ci się mocno w coś zaangażować, a potem nagle się wycofać. Wolisz podążać za tym, co właśnie przyciąga Twoją uwagę, niż trzymać się stałego planu. Na Twoje decyzje często wpływa chwila, nastrój albo impuls."
       ],
       "strengths": [
-        "Masz odwagę myśleć i reagować inaczej niż większość. Potrafisz zauważyć rzeczy, które innym umykają, właśnie dlatego, że nie filtrujesz świata przez normy i oczekiwania. Twoja autentyczność bywa surowa, ale jest prawdziwa."
+        "Masz odwagę myśleć i reagować inaczej niż większość. Nie przyjmujesz bez zastanowienia tego, co inni uznają za oczywiste, dlatego dostrzegasz rzeczy, które im umykają. Nie zawsze łagodzisz swój przekaz, ale nie udajesz kogoś innego."
       ],
       "watchOut": [
-        "Brak struktury może sprawić, że trudno Ci domykać sprawy lub utrzymać kierunek na dłużej. Silne emocje potrafią przejmować ster, zanim zdążysz je nazwać."
+        "Bez odrobiny porządku może Ci być trudno kończyć zadania i trzymać się jednego celu. Silne emocje potrafią wpłynąć na Twoje decyzje, zanim zdążysz zrozumieć, co właściwie czujesz."
       ],
       "underPressure": [
-        "Pod presją reagujesz intensywnie i szybko, często zanim sytuacja się uspokoi. Trudno Ci wtedy zdystansować się emocjonalnie, bo napięcie natychmiast wchodzi w ciało i myśli."
+        "Pod presją reagujesz szybko i mocno, często zanim sytuacja zdąży się wyjaśnić. Napięcie od razu odczuwasz w ciele i myślach, dlatego trudno Ci wtedy spojrzeć na sprawę z dystansu."
       ],
       "relationships": [
-        "W relacjach bywasz nieprzewidywalny, ale szczery. Komunikujesz się bardziej przez reakcje niż przez deklaracje. Inni mogą odbierać Cię jako osobę trudną do uchwycenia, ale wyczuwalnie autentyczną."
+        "Twoje reakcje bywają trudne do przewidzenia, ale są szczere. Częściej pokazujesz, co czujesz, niż o tym opowiadasz. Inni nie zawsze potrafią Cię rozgryźć, lecz widzą, że niczego nie udajesz."
       ]
     },
     "P02": {
       "core": [
-        "Napędza Cię ciekawość świata i potrzeba zrozumienia rzeczy po swojemu. Czujesz się najlepiej wtedy, gdy możesz patrzeć, słuchać i sprawdzać bez presji natychmiastowych odpowiedzi."
+        "Ciekawi Cię świat i chcesz rozumieć go po swojemu. Najlepiej czujesz się wtedy, gdy możesz obserwować, słuchać i próbować bez nacisku, żeby od razu znać odpowiedź."
       ],
       "daily": [
-        "Poruszasz się spokojnie, dając sobie czas na obserwację i eksperymentowanie. Rzadko przywiązujesz się do jednego kierunku, bo sam proces odkrywania jest dla Ciebie ważniejszy niż cel. Zmienność traktujesz jak naturalny stan."
+        "Dajesz sobie czas na obserwację i próbowanie nowych rzeczy. Rzadko trzymasz się tylko jednej drogi, bo samo odkrywanie jest dla Ciebie ważniejsze niż dojście do celu. Zmiany traktujesz jako naturalną część życia."
       ],
       "strengths": [
-        "Potrafisz zachować świeże spojrzenie tam, gdzie inni już dawno się przyzwyczaili. Łączysz fakty bez pośpiechu, często dostrzegając zależności, które wcześniej umykały. Twoja ciekawość działa na otoczenie uspokajająco."
+        "Potrafisz spojrzeć świeżym okiem na coś, do czego inni już przywykli. Spokojnie łączysz fakty i dostrzegasz nieoczywiste zależności. Twoja ciekawość i brak pośpiechu pomagają też innym się uspokoić."
       ],
       "watchOut": [
-        "Możesz odkładać decyzje, bo zawsze widzisz jeszcze jedną możliwość do sprawdzenia. Czasem trudno Ci postawić wyraźną granicę między eksploracją a zatrzymaniem się."
+        "Możesz odwlekać decyzję, bo zawsze pojawia się jeszcze coś wartego sprawdzenia. Czasem trudno Ci uznać, że wiesz już wystarczająco dużo, by wybrać i ruszyć dalej."
       ],
       "underPressure": [
-        "Pod presją wycofujesz się w obserwację zamiast natychmiastowego działania. Potrzebujesz chwili, żeby poukładać wszystko w głowie i odzyskać klarowność."
+        "Pod presją wolisz najpierw się przyjrzeć, zamiast od razu działać. Potrzebujesz chwili, żeby poukładać myśli i zobaczyć, co naprawdę jest ważne."
       ],
       "relationships": [
-        "W relacjach jesteś uważny i nienarzucający się. Bardziej słuchasz niż prowadzisz rozmowę. Dla innych bywasz spokojną, bezpieczną obecnością."
+        "Uważnie słuchasz i nie narzucasz swojego zdania. Częściej dajesz innym się wypowiedzieć, niż przejmujesz rozmowę. Przy Tobie można poczuć spokój i bezpieczeństwo."
       ]
     },
     "P03": {
       "core": [
-        "Kierujesz się silnym wewnętrznym poczuciem sensu i spójności. Jeśli coś nie rezonuje z Twoimi wartościami, bardzo szybko to czujesz."
+        "Ważne jest dla Ciebie, żeby to, co robisz, miało sens i zgadzało się z Twoimi wartościami. Szybko czujesz, gdy coś jest z nimi sprzeczne."
       ],
       "daily": [
-        "Angażujesz się głęboko, ale tylko tam, gdzie widzisz znaczenie, nie tylko cel. Gdy sytuacja zaczyna rozmijać się z tym, co dla Ciebie ważne, wycofujesz się bez wielkich deklaracji. Wolisz stracić tempo niż autentyczność."
+        "Angażujesz się mocno, gdy naprawdę widzisz w czymś sens. Samo osiągnięcie celu to dla Ciebie za mało. Jeśli sytuacja oddala Cię od tego, co ważne, wycofujesz się bez wielkich słów. Wolisz zwolnić niż działać wbrew sobie."
       ],
       "strengths": [
-        "Potrafisz nadawać głębię nawet prostym działaniom i rozmowom. Wnosisz perspektywę opartą na sensie, a nie wyłącznie skuteczności. Dla innych bywasz punktem odniesienia, nawet jeśli nie mówisz tego wprost."
+        "Nawet w zwykłej rozmowie potrafisz dotrzeć do tego, co naprawdę ważne. Przypominasz innym, że liczy się nie tylko skuteczność, ale też sens działania. Twoje podejście może być dla nich wskazówką, choć nie musisz o tym mówić."
       ],
       "watchOut": [
-        "Rozczarowanie potrafi uderzać mocniej, niż pokazujesz na zewnątrz. Gdy rzeczywistość zbyt mocno rozmija się z ideałami, napięcie szybko narasta."
+        "Rozczarowania przeżywasz mocniej, niż pokazujesz. Gdy rzeczywistość bardzo odbiega od Twoich ideałów, szybko narasta w Tobie napięcie."
       ],
       "underPressure": [
-        "Pod presją reagujesz emocjonalnie i intensywnie wewnętrznie. Potrzebujesz czasu, żeby oddzielić to, co czujesz, od tego, co faktycznie się dzieje."
+        "Pod presją wiele dzieje się w Tobie, nawet jeśli nie widać tego na zewnątrz. Potrzebujesz czasu, żeby oddzielić emocje od faktów i spokojnie ocenić sytuację."
       ],
       "relationships": [
-        "W relacjach szukasz prawdziwego kontaktu, nie wymiany uprzejmości. Unikasz powierzchownych rozmów, nawet jeśli to komplikuje relacje. Dla jednych jesteś wymagający, dla innych bardzo prawdziwy."
+        "Szukasz szczerej więzi, a nie tylko uprzejmej rozmowy. Nie zadowalają Cię powierzchowne kontakty, co czasem utrudnia zbliżenie się do innych. Jedni odbierają to jako wysokie wymagania, inni cenią Twoją szczerość."
       ]
     },
     "P04": {
       "core": [
-        "Masz naturalną potrzebę rozumienia, co dzieje się pod powierzchnią sytuacji. Spokój, który w sobie nosisz, pozwala Ci widzieć sens tam, gdzie inni widzą tylko chaos."
+        "Chcesz rozumieć, co kryje się za tym, co ludzie mówią i robią. Twój spokój pomaga Ci dostrzec porządek nawet tam, gdzie inni widzą tylko chaos."
       ],
       "daily": [
-        "Zanim zareagujesz, zatrzymujesz się i obserwujesz ludzi oraz napięcia między nimi. Nie prowadzisz przez nacisk, raczej przez obecność i pytania. Często to wystarcza, żeby sprawy same zaczęły się porządkować."
+        "Zanim zareagujesz, przyglądasz się ludziom i temu, co dzieje się między nimi. Zamiast naciskać, słuchasz i zadajesz pytania. Często to wystarcza, żeby sytuacja zaczęła się wyjaśniać."
       ],
       "strengths": [
-        "Potrafisz łączyć sprzeczne perspektywy bez potrzeby rozstrzygania, kto ma rację. Dajesz innym poczucie kierunku, nawet jeśli nie wskazujesz drogi wprost. Przy Tobie łatwiej się uspokoić."
+        "Potrafisz zrozumieć różne punkty widzenia bez natychmiastowego rozstrzygania, kto ma rację. Pomagasz innym znaleźć kierunek, nawet gdy nie dajesz gotowej odpowiedzi. Przy Tobie łatwiej ochłonąć."
       ],
       "watchOut": [
-        "Zdarza się, że bierzesz odpowiedzialność za więcej, niż naprawdę należy do Ciebie. Czasem zapominasz, że nie każdą sytuację trzeba dźwigać."
+        "Zdarza Ci się brać na siebie więcej odpowiedzialności, niż do Ciebie należy. Warto pamiętać, że nie każdą trudną sytuację musisz rozwiązać osobiście."
       ],
       "underPressure": [
-        "Pod presją wycofujesz się do środka i zaczynasz porządkować wszystko w głowie. Napięcie narasta powoli, ale bywa głębokie."
+        "Pod presją wycofujesz się i próbujesz wszystko poukładać w głowie. Napięcie narasta powoli, ale potrafi długo się utrzymywać i mocno Cię obciążać."
       ],
       "relationships": [
-        "W relacjach jesteś kimś, przy kim ludzie szukają spokoju. Często trafiają do Ciebie z pytaniami, których nie zadają innym. Bywasz przewodnikiem, nawet nie planując tej roli."
+        "Inni szukają u Ciebie spokoju i zrozumienia. Często zwierzają Ci się z rzeczy, o których nie rozmawiają z nikim innym. Stajesz się dla nich przewodnikiem, nawet jeśli nie planujesz tej roli."
       ]
     },
     "P05": {
       "core": [
-        "Twoje myślenie naturalnie wykracza poza to, co dzieje się tu i teraz. Bardziej pociąga Cię to, co dopiero może powstać, niż to, co już istnieje."
+        "Myślami często wybiegasz poza to, co dzieje się teraz. Bardziej ciekawi Cię to, co dopiero można stworzyć, niż to, co już istnieje."
       ],
       "daily": [
-        "Gdy coś Cię pochłonie, potrafisz zanurzyć się w jednym kierunku na długo. Odrywasz się od codziennych bodźców, skupiając się na obrazie, który powoli się klaruje. Wizja prowadzi Cię dalej niż okoliczności."
+        "Kiedy coś Cię pochłonie, potrafisz długo skupiać się na jednym pomyśle. Odsuwasz codzienne rozpraszacze i stopniowo dopracowujesz swoją wizję. To ona motywuje Cię do działania, nawet gdy okoliczności nie sprzyjają."
       ],
       "strengths": [
-        "Potrafisz zobaczyć potencjał tam, gdzie inni widzą ograniczenia albo ryzyko. Myślisz szeroko i z wyprzedzeniem, nawet bez pełnych danych. Twoje pomysły mają ciężar i kierunek."
+        "Dostrzegasz możliwości tam, gdzie inni widzą głównie ograniczenia lub ryzyko. Myślisz szeroko i z wyprzedzeniem, nawet gdy nie znasz jeszcze wszystkich szczegółów. Twoje pomysły potrafią nadać działaniu wyraźny kierunek."
       ],
       "watchOut": [
-        "Czasem tracisz kontakt z bieżącymi detalami i tempem rzeczywistości. Gdy napięcie rośnie, wizja potrafi się rozmywać."
+        "Czasem tak skupiasz się na przyszłości, że umykają Ci codzienne szczegóły i realne tempo pracy. Gdy rośnie napięcie, trudniej Ci jasno zobaczyć dalszą drogę."
       ],
       "underPressure": [
-        "Pod presją uciekasz w przyszłe scenariusze i planowanie. To pomaga Ci odzyskać poczucie wpływu."
+        "Pod presją zaczynasz planować i rozważać różne scenariusze. Pomaga Ci to odzyskać poczucie, że masz wpływ na to, co będzie dalej."
       ],
       "relationships": [
-        "W relacjach mówisz językiem idei i możliwości. Nie każdy nadąża za Twoim sposobem myślenia. Dla jednych jesteś inspirujący, dla innych odległy."
+        "Chętnie rozmawiasz o pomysłach i możliwościach. Nie każdy nadąża za Twoim tokiem myślenia. Dla jednych jest on inspirujący, innym może utrudniać poczucie bliskości."
       ]
     },
     "P06": {
       "core": [
-        "Masz silne poczucie odpowiedzialności za kierunek, który obierasz. Spokój wewnętrzny daje Ci oparcie w decyzjach, nawet gdy sytuacja jest niejednoznaczna."
+        "Czujesz odpowiedzialność za obrany kierunek. Wewnętrzny spokój pomaga Ci podejmować decyzje również wtedy, gdy sytuacja nie jest do końca jasna."
       ],
       "daily": [
-        "Działasz konsekwentnie, opierając się na strukturze i jasno wyznaczonych zasadach. Rzadko reagujesz impulsywnie, wolisz kontrolować przebieg sytuacji. Decyzje podejmujesz świadomie, nawet gdy są niewygodne."
+        "Działasz konsekwentnie i lubisz jasno ustalone zasady. Rzadko kierujesz się impulsem — wolisz mieć wpływ na przebieg wydarzeń. Podejmujesz przemyślane decyzje, także te niewygodne."
       ],
       "strengths": [
-        "Potrafisz utrzymać porządek tam, gdzie inni zaczynają się chwiać. Dajesz poczucie stabilności poprzez przewidywalność i jasne ramy. Twoja stanowczość buduje zaufanie."
+        "Potrafisz utrzymać porządek, gdy inni tracą pewność. Jasno stawiasz granice i działasz w sposób, na którym można polegać. Twoja stanowczość daje innym oparcie."
       ],
       "watchOut": [
-        "Możesz sprawiać wrażenie chłodnego lub niedostępnego emocjonalnie. Oddawanie kontroli bywa dla Ciebie trudne."
+        "Możesz sprawiać wrażenie osoby chłodnej lub trudno dostępnej emocjonalnie. Nie zawsze łatwo Ci oddać część kontroli innym."
       ],
       "underPressure": [
-        "Pod presją skupiasz się na działaniu, a nie na napięciu. Emocje odkładasz na później, koncentrując się na rozwiązaniach."
+        "Pod presją skupiasz się na tym, co trzeba zrobić. Odkładasz emocje na później i szukasz konkretnych rozwiązań."
       ],
       "relationships": [
-        "W relacjach jesteś konkretny i klarowny, nie zostawiasz wiele miejsca na domysły. Ludzie szybko wiedzą, na czym stoją i czego mogą się spodziewać. Dajesz stabilność i poczucie porządku, zamiast emocjonalnego chaosu."
+        "Mówisz jasno, więc inni nie muszą zgadywać, na czym stoją. Szybko wiedzą, czego mogą się po Tobie spodziewać. Wnosisz do relacji stabilność i porządek."
       ]
     },
     "P07": {
       "core": [
-        "Twoją uwagę naturalnie przyciągają ludzie i to, w jakim są miejscu. Bardziej niż szybkie efekty interesuje Cię proces, w którym coś powoli dojrzewa."
+        "Zwracasz uwagę na ludzi i na to, na jakim etapie życia lub rozwoju się znajdują. Bardziej niż szybkie efekty interesuje Cię stopniowa, trwała zmiana."
       ],
       "daily": [
-        "Zanim zareagujesz, uważnie obserwujesz tempo, napięcia i potrzeby wokół siebie. Nie pchasz spraw do przodu na siłę, raczej pozwalasz im ułożyć się we właściwym momencie. Często działasz ciszej, niż inni się spodziewają."
+        "Zanim zareagujesz, przyglądasz się potrzebom i nastrojom ludzi wokół. Nie przyspieszasz niczego na siłę — czekasz na właściwy moment. Często działasz dyskretniej, niż inni się spodziewają."
       ],
       "strengths": [
-        "Potrafisz zobaczyć potencjał tam, gdzie inni widzą tylko chaos lub brak gotowości. Dajesz ludziom przestrzeń na próby, błędy i własne wnioski. Dzięki temu przy Tobie łatwiej się rozwijać."
+        "Dostrzegasz możliwości rozwoju tam, gdzie inni widzą chaos albo brak przygotowania. Dajesz ludziom przestrzeń na próby, błędy i własne wnioski. Przy Tobie łatwiej się uczyć i rozwijać."
       ],
       "watchOut": [
-        "Zdarza się, że bierzesz na siebie więcej cudzych spraw, niż powinieneś. Własne potrzeby potrafią zejść na dalszy plan, niezauważenie."
+        "Czasem bierzesz na siebie zbyt wiele cudzych spraw. Własne potrzeby mogą wtedy zejść na dalszy plan, zanim to zauważysz."
       ],
       "underPressure": [
-        "Pod presją skupiasz się na stabilizowaniu sytuacji wokół siebie. Dopiero później dociera do Ciebie, jak bardzo sam byłeś napięty."
+        "Pod presją próbujesz przede wszystkim uspokoić sytuację wokół siebie. Dopiero później dociera do Ciebie, ile napięcia kosztowało Cię to osobiście."
       ],
       "relationships": [
-        "W relacjach jesteś obecny i uważny, nawet gdy niewiele mówisz. Ludzie czują, że mogą przy Tobie zwolnić i pomyśleć. Często stajesz się kimś ważnym, zanim ktokolwiek to nazwie."
+        "Nawet gdy niewiele mówisz, okazujesz uwagę i zainteresowanie. Przy Tobie inni mogą zwolnić i spokojnie pomyśleć. Często stajesz się dla nich ważną osobą, zanim ktokolwiek powie to wprost."
       ]
     },
     "P08": {
       "core": [
-        "Twoją uwagę naturalnie przyciąga to, co wymaga ochrony i stabilizacji. Czujesz się najlepiej wtedy, gdy wokół panuje spokój, a napięcia są pod kontrolą."
+        "Szybko zauważasz, kto potrzebuje wsparcia i co wymaga uporządkowania. Najlepiej czujesz się wtedy, gdy wokół jest spokojnie, a napięcia nie wymykają się spod kontroli."
       ],
       "daily": [
-        "Często reagujesz zanim sytuacja zdąży się wyraźnie zaostrzyć, bo szybko wyczuwasz subtelne sygnały. Wolisz zapobiegać problemom, niż później gasić skutki, dlatego wiele rzeczy robisz po cichu. Dla Ciebie ważniejsze jest poczucie bezpieczeństwa niż tempo czy efekt."
+        "Często reagujesz, zanim problem zdąży się nasilić, bo dostrzegasz drobne sygnały. Wolisz zapobiegać trudnościom niż usuwać ich skutki, dlatego wiele robisz po cichu. Bezpieczeństwo jest dla Ciebie ważniejsze niż tempo czy efektowne działanie."
       ],
       "strengths": [
-        "Potrafisz stworzyć atmosferę, w której inni zaczynają oddychać spokojniej. Zauważasz drobne rzeczy, które decydują o komforcie i zaufaniu. Przy Tobie łatwiej wrócić do równowagi."
+        "Tworzysz atmosferę, w której inni mogą odetchnąć. Dostrzegasz drobiazgi wpływające na czyjeś samopoczucie i zaufanie. Przy Tobie łatwiej odzyskać równowagę."
       ],
       "watchOut": [
-        "Zdarza się, że cudze potrzeby przesuwają Twoje własne na dalszy plan. Z czasem może to prowadzić do zmęczenia, którego długo nie nazywasz."
+        "Potrzeby innych potrafią przesłonić Twoje własne. Z czasem możesz poczuć zmęczenie, którego źródło dopiero po dłuższej chwili zrozumiesz."
       ],
       "underPressure": [
-        "Pod presją skupiasz się na utrzymaniu porządku i spokoju wokół siebie. Dopiero później dociera do Ciebie, jak bardzo sam byłeś napięty."
+        "Pod presją dbasz przede wszystkim o spokój i porządek wokół. Dopiero później zauważasz, jak wiele napięcia było w Tobie."
       ],
       "relationships": [
-        "W relacjach jesteś przewidywalny i ciepły, bez potrzeby wielkich deklaracji. Ludzie czują, że mogą na Tobie polegać, nawet w trudnych momentach. Często stajesz się dla kogoś bezpiecznym punktem odniesienia."
+        "Okazujesz ciepło i troskę bez wielkich deklaracji. Inni wiedzą, że mogą na Tobie polegać także w trudnych chwilach. Często jesteś osobą, przy której czują się bezpiecznie."
       ]
     },
     "P09": {
       "core": [
-        "Patrzysz na świat bez upiększeń i zbędnych założeń. Interesuje Cię to, co faktycznie działa, a nie to, co dobrze brzmi w teorii."
+        "Patrzysz na świat bez upiększania i zbędnych założeń. Liczy się dla Ciebie to, co działa w praktyce, a nie tylko dobrze brzmi."
       ],
       "daily": [
-        "Gdy coś się dzieje, reagujesz bez długiego zastanawiania się nad możliwymi scenariuszami. Wolisz sprawdzić sytuację w praktyce, niż analizować ją z dystansu. Działanie pomaga Ci szybko zorientować się, gdzie naprawdę jesteś."
+        "Gdy coś się dzieje, reagujesz bez długiego rozważania wszystkich scenariuszy. Wolisz sprawdzić coś w działaniu niż analizować z daleka. W ten sposób szybko orientujesz się w sytuacji."
       ],
       "strengths": [
-        "Potrafisz zachować trzeźwość myślenia nawet wtedy, gdy wokół panuje chaos. Wnosisz jasność i konkret tam, gdzie inni zaczynają się gubić. Twoja bezpośredniość często skraca drogę do decyzji."
+        "Zachowujesz trzeźwe spojrzenie nawet w zamieszaniu. Pomagasz przejść do konkretów, gdy inni zaczynają się gubić. Twoja bezpośredniość często ułatwia podjęcie decyzji."
       ],
       "watchOut": [
-        "Twoja szczerość bywa odbierana jako szorstkość, nawet gdy nie masz takiej intencji. Emocje czasem pojawiają się szybciej niż refleksja."
+        "Twoja szczerość może zabrzmieć ostro, nawet jeśli nie masz takiego zamiaru. Zdarza Ci się zareagować pod wpływem emocji, zanim pomyślisz o skutkach."
       ],
       "underPressure": [
-        "Pod presją reagujesz impulsywnie, skupiając się na natychmiastowym rozwiązaniu. Dopiero po czasie przychodzi moment zatrzymania i oceny."
+        "Pod presją działasz impulsywnie i szukasz szybkiego rozwiązania. Dopiero potem zatrzymujesz się, żeby ocenić, co się wydarzyło."
       ],
       "relationships": [
-        "W relacjach mówisz wprost i bez owijania w słowa. Ludzie wiedzą, czego się po Tobie spodziewać, co bywa ulgą albo wyzwaniem. Rzadko zostawiasz sprawy niedopowiedziane."
+        "Mówisz wprost i rzadko zostawiasz coś niedopowiedziane. Inni wiedzą, czego mogą się spodziewać — dla jednych to ulga, dla innych wyzwanie."
       ]
     },
     "P10": {
       "core": [
-        "Najlepiej czujesz się wtedy, gdy masz bezpośredni kontakt z tym, co realne i namacalne. Myślenie nie istnieje u Ciebie osobno od działania, jedno naturalnie wynika z drugiego."
+        "Najlepiej odnajdujesz się w konkretnych zadaniach. Myślenie i działanie idą u Ciebie w parze: robiąc coś, od razu lepiej to rozumiesz."
       ],
       "daily": [
-        "Wchodzisz w sytuacje bez nadmiernego przygotowania, ucząc się w trakcie ruchu. Sprawdzasz rzeczy w praktyce, zamiast długo je rozważać, bo doświadczenie daje Ci najwięcej informacji. Działanie porządkuje Ci myśli."
+        "Nie potrzebujesz długich przygotowań, żeby zacząć. Uczysz się po drodze i wolisz sprawdzić pomysł w praktyce niż długo o nim dyskutować. Działanie pomaga Ci uporządkować myśli."
       ],
       "strengths": [
-        "Potrafisz szybko zamieniać pomysły w konkretne kroki, bez zbędnych opóźnień. Dobrze odnajdujesz się tam, gdzie warunki się zmieniają i nie wszystko jest jasne. Przy Tobie rzeczy zaczynają się dziać."
+        "Szybko przekładasz pomysły na konkretne kroki. Dobrze radzisz sobie, gdy warunki się zmieniają i nie wszystko jest jeszcze jasne. Przy Tobie sprawy nabierają tempa."
       ],
       "watchOut": [
-        "Zdarza się, że idziesz dalej, zanim sprawdzisz, dokąd to prowadzi. Zatrzymanie i refleksja nie zawsze pojawiają się w odpowiednim momencie."
+        "Czasem ruszasz naprzód, zanim sprawdzisz, dokąd to prowadzi. Chwila na zastanowienie przychodzi dopiero po fakcie."
       ],
       "underPressure": [
-        "Pod presją jeszcze bardziej przyspieszasz, szukając rozwiązania w ruchu. Działanie pomaga Ci poradzić sobie z napięciem."
+        "Pod presją działasz jeszcze szybciej i szukasz rozwiązania metodą prób. Samo zajęcie się problemem pomaga Ci rozładować napięcie."
       ],
       "relationships": [
-        "W relacjach jesteś konkretny, ale nie chłodny. Cenisz rozmowy, które prowadzą do decyzji albo zmiany. Ludzie czują, że przy Tobie sprawy nabierają realnego kształtu."
+        "Lubisz konkretne rozmowy, ale potrafisz też okazać ciepło. Cenisz wymianę zdań, która prowadzi do decyzji lub zmiany. Inni czują, że przy Tobie łatwiej przejść od słów do czynów."
       ]
     },
     "P11": {
       "core": [
-        "Twoje myślenie naturalnie schodzi głębiej niż powierzchnia zdarzeń. Zanim coś uznasz za prawdziwe, musisz to rozłożyć, sprawdzić i zrozumieć na własnych zasadach."
+        "Nie zadowalasz się pierwszym wyjaśnieniem. Zanim uznasz coś za prawdę, chcesz przyjrzeć się szczegółom, sprawdzić je i zrozumieć po swojemu."
       ],
       "daily": [
-        "Zanim podejmiesz decyzję, długo obserwujesz i zbierasz informacje, nawet jeśli inni już działają. Analiza daje Ci poczucie bezpieczeństwa, bo pozwala poruszać się w świecie bez uproszczeń. Często wiesz więcej, niż pokazujesz."
+        "Przed decyzją długo obserwujesz i zbierasz informacje, nawet gdy inni już działają. Analiza daje Ci pewność, że nie pomijasz ważnych szczegółów. Często wiesz więcej, niż zdradzasz."
       ],
       "strengths": [
-        "Potrafisz dostrzegać zależności, które dla innych pozostają niewidoczne. Łączysz fakty w spójną całość, nie tracąc przy tym precyzji. Twoja uważność porządkuje chaos."
+        "Dostrzegasz zależności, które innym umykają. Łączysz fakty w spójną całość i nie tracisz z oczu szczegółów. Twoja uważność pomaga uporządkować nawet skomplikowaną sytuację."
       ],
       "watchOut": [
-        "Zdarza się, że zostajesz w analizie dłużej, niż sytuacja tego wymaga. Decyzja potrafi przesunąć się w czasie, nawet gdy odpowiedź jest już blisko."
+        "Zdarza Ci się analizować dłużej, niż to potrzebne. Decyzja odwleka się, choć masz już dość informacji, by ją podjąć."
       ],
       "underPressure": [
-        "Pod presją Twoje myślenie staje się jeszcze bardziej intensywne i szczegółowe. Trudniej wtedy odpuścić i zaufać prostszym rozwiązaniom."
+        "Pod presją jeszcze mocniej skupiasz się na analizie i szczegółach. Trudniej Ci odpuścić i zaufać prostszemu rozwiązaniu."
       ],
       "relationships": [
-        "W relacjach komunikujesz się rzeczowo i z dystansem, nie odsłaniając wszystkiego od razu. Ludzie mogą mieć wrażenie, że trudno Cię odczytać. Z czasem jednak doceniają Twoją klarowność i konsekwencję."
+        "Mówisz rzeczowo i otwierasz się stopniowo. Inni mogą początkowo mieć trudność z odczytaniem Twoich emocji. Z czasem doceniają jednak Twoją jasność i konsekwencję."
       ]
     },
     "P12": {
       "core": [
-        "Masz silną potrzebę doprowadzania spraw do momentu, w którym naprawdę zaczynają działać. Satysfakcję daje Ci nie sam pomysł, ale chwila, w której coś przestaje być teorią."
+        "Chcesz doprowadzać pomysły do momentu, w którym naprawdę działają. Największą satysfakcję daje Ci przejście od planu do konkretnego efektu."
       ],
       "daily": [
-        "Łączysz ludzi i działania w jeden spójny ruch, nawet gdy warunki nie są idealne. Gdy widzisz kierunek, potrafisz pociągnąć innych za sobą, nie czekając na pełną zgodę. Liczy się dla Ciebie postęp, a nie perfekcyjne przygotowanie."
+        "Potrafisz zorganizować ludzi i zadania, nawet gdy warunki nie są idealne. Gdy wiesz, dokąd zmierzasz, zachęcasz innych do działania, nie czekając na pełną zgodę. Postęp jest dla Ciebie ważniejszy niż idealne przygotowanie."
       ],
       "strengths": [
-        "Potrafisz doprowadzić sprawy do momentu, w którym przestają być obietnicą, a zaczynają działać. Widzisz, gdzie proces się zacina, i bez dramatów pchasz go dalej, aż ruszy. Przy Tobie pomysły nie wiszą w powietrzu, tylko lądują na ziemi."
+        "Pomagasz zamieniać obietnice w rezultaty. Widzisz, gdzie praca utknęła, i spokojnie szukasz sposobu, żeby ruszyć dalej. Dzięki Tobie pomysły nie kończą się na rozmowach."
       ],
       "watchOut": [
-        "Zdarza się, że pchasz sprawy do przodu szybciej, niż inni są w stanie nadążyć. Czasem dopiero po fakcie zauważasz, że tempo kosztowało więcej, niż zakładałeś."
+        "Czasem narzucasz tempo, za którym inni nie nadążają. Dopiero później zauważasz, że kosztowało ono więcej sił, niż się wydawało."
       ],
       "underPressure": [
-        "Pod presją jeszcze mocniej skupiasz się na działaniu, zawężając pole widzenia. Skuteczność pomaga Ci przetrwać napięcie, ale potrafi odciąć Cię od sygnałów ostrzegawczych."
+        "Pod presją jeszcze mocniej skupiasz się na wykonaniu zadania. To pomaga Ci radzić sobie z napięciem, ale możesz wtedy przeoczyć sygnały, że coś wymaga zmiany lub odpoczynku."
       ],
       "relationships": [
-        "W relacjach jesteś osobą, na którą można liczyć, gdy trzeba coś dowieźć do końca. Ludzie czują, że przy Tobie sprawy idą do przodu, nawet jeśli bywa intensywnie. Często bierzesz odpowiedzialność szybciej, niż inni zdążą ją nazwać."
+        "Można na Ciebie liczyć, gdy trzeba doprowadzić sprawę do końca. Przy Tobie inni czują, że coś się zmienia, choć czasem trudno im dotrzymać tempa. Często bierzesz odpowiedzialność, zanim ktoś Cię o to poprosi."
       ]
     },
     "P13": {
       "core": [
-        "Masz naturalną potrzebę patrzenia z dystansu, zanim wejdziesz w środek zdarzeń. Zrozumienie sytuacji jest dla Ciebie ważniejsze niż szybka reakcja."
+        "Zanim włączysz się w wydarzenia, wolisz się im przyjrzeć. Zrozumienie sytuacji jest dla Ciebie ważniejsze niż szybka reakcja."
       ],
       "daily": [
-        "Zatrzymujesz się tam, gdzie inni przyspieszają, bo wiesz, że pośpiech zniekształca obraz. Uważnie śledzisz ludzi, napięcia i drobne zmiany, zanim zdecydujesz się ruszyć. Często widzisz więcej, gdy inni już są w ruchu."
+        "Zwalniasz tam, gdzie inni przyspieszają, bo wiesz, jak łatwo coś przeoczyć w pośpiechu. Zauważasz nastroje, napięcia i drobne zmiany. Dzięki temu często widzisz więcej niż osoby, które od razu ruszają do działania."
       ],
       "strengths": [
-        "Masz rzadką zdolność wychwytywania sygnałów, które giną w hałasie i tempie. Łączysz drobne obserwacje w całość, zanim sytuacja stanie się oczywista. Twoja uważność daje przewagę, zanim inni ją zauważą."
+        "Dostrzegasz sygnały, które giną w codziennym zamieszaniu. Łączysz drobne obserwacje i orientujesz się, co się dzieje, zanim stanie się to oczywiste dla innych."
       ],
       "watchOut": [
-        "Zdarza się, że dystans staje się bezpiecznym schronieniem, a nie świadomym wyborem. Możesz zorientować się za późno, że obserwacja zastąpiła działanie."
+        "Czasem zachowywanie dystansu staje się sposobem na unikanie zaangażowania. Możesz zbyt późno zauważyć, że samo obserwowanie zastąpiło działanie."
       ],
       "underPressure": [
-        "Pod presją zamykasz się jeszcze mocniej w analizie, szukając sensu zamiast ruchu. Napięcie nie wybucha, ale potrafi długo krążyć pod powierzchnią."
+        "Pod presją jeszcze mocniej skupiasz się na analizie. Próbujesz zrozumieć sytuację, zamiast od razu coś zrobić. Nie okazujesz napięcia gwałtownie, ale może ono długo pozostawać w Tobie."
       ],
       "relationships": [
-        "W relacjach często jesteś obecny bardziej wewnętrznie niż na zewnątrz. Ludzie mogą czuć, że trudno się do Ciebie zbliżyć, nawet gdy jesteś obok. Zaufanie buduje się powoli, ale bywa głębokie."
+        "Nieraz przeżywasz więcej, niż pokazujesz. Innym może być trudno zbliżyć się do Ciebie, nawet gdy spędzacie razem czas. Budujesz zaufanie powoli, za to potrafisz tworzyć głębokie więzi."
       ]
     },
     "P14": {
       "core": [
-        "Masz silną potrzebę nadawania rzeczom własnego sensu, zamiast przyjmowania gotowych form. To, co robisz, musi być zgodne z Tobą, inaczej szybko traci znaczenie."
+        "Chcesz robić rzeczy po swojemu i nadawać im osobiste znaczenie. Gotowe rozwiązania nie zawsze Ci wystarczają. Jeśli coś nie jest zgodne z Tobą, szybko tracisz do tego przekonanie."
       ],
       "daily": [
-        "Wchodzisz głęboko w to, co Cię aktualnie pochłania, odcinając się od reszty świata. Gdy coś rezonuje, potrafisz pracować intensywnie i długo, nie licząc czasu. Kiedy sens znika, energia odpływa niemal natychmiast."
+        "Gdy coś Cię naprawdę pochłonie, zapominasz o reszcie świata. Potrafisz pracować długo i intensywnie, nie patrząc na zegarek. Kiedy jednak przestajesz widzieć w tym sens, motywacja szybko spada."
       ],
       "strengths": [
-        "Potrafisz wydobywać znaczenie z chaosu i nadawać mu formę. Wnosisz świeże spojrzenie tam, gdzie wszystko zaczyna się powtarzać i sztywnieć. Twoja wrażliwość pozwala zobaczyć to, czego inni jeszcze nie nazwali."
+        "Potrafisz uporządkować luźne pomysły i nadać im własny kształt. Wnosisz świeże spojrzenie tam, gdzie inni powtarzają znane rozwiązania. Twoja wrażliwość pomaga dostrzec to, czego jeszcze nikt nie ujął w słowa."
       ],
       "watchOut": [
-        "Zdarza się, że brak sensu odbiera Ci ciągłość i kierunek działania. Gdy inspiracja słabnie, łatwo wpadasz w napięcie, zamiast szukać prostych ram, które pomogłyby Ci wrócić do ruchu."
+        "Gdy tracisz poczucie sensu, trudno Ci utrzymać rytm pracy. Brak inspiracji może wywoływać napięcie. Prosty plan bywa wtedy pomocniejszy niż czekanie, aż wróci zapał."
       ],
       "underPressure": [
-        "Pod presją wycofujesz się do świata wewnętrznego, próbując odzyskać spójność i znaczenie. Im silniejsze zewnętrzne oczekiwania, tym trudniej Ci działać w narzuconym tempie."
+        "Pod presją wycofujesz się, żeby odzyskać kontakt z tym, co jest dla Ciebie ważne. Im silniejsze oczekiwania innych, tym trudniej Ci działać w narzuconym tempie."
       ],
       "relationships": [
-        "W relacjach jesteś intensywny i autentyczny, ale nie zawsze przewidywalny. Ludzie czują Twoją głębię i wrażliwość, nawet gdy niewiele tłumaczysz. Bliskość pojawia się wtedy, gdy masz przestrzeń na bycie sobą, bez presji dopasowania."
+        "Mocno przeżywasz relacje i nie udajesz kogoś innego, choć Twoje reakcje bywają zmienne. Inni dostrzegają Twoją wrażliwość nawet bez wielu wyjaśnień. Łatwiej Ci budować bliskość, gdy możesz pozostać sobą."
       ]
     },
     "P15": {
       "core": [
-        "Masz silną potrzebę sprawdzania granic, zarówno własnych, jak i tych narzuconych przez otoczenie. Życie zaczyna być dla Ciebie realne dopiero wtedy, gdy pojawia się niepewność i stawka."
+        "Lubisz sprawdzać, gdzie kończą się Twoje możliwości i ograniczenia narzucone przez innych. Najwięcej energii czujesz wtedy, gdy wynik nie jest pewny i naprawdę jest o co zawalczyć."
       ],
       "daily": [
-        "Wchodzisz w sytuacje bez pełnej gwarancji bezpieczeństwa, bo to właśnie brak kontroli daje Ci energię. Działasz szybciej, niż zdążysz wszystko przeanalizować, ufając własnemu instynktowi. Ruch i decyzja są dla Ciebie sposobem na oswojenie lęku."
+        "Podejmujesz wyzwania bez gwarancji powodzenia. Niepewność dodaje Ci energii, a instynkt często wyprzedza dokładną analizę. Działanie i podejmowanie decyzji pomagają Ci oswoić lęk."
       ],
       "strengths": [
-        "Potrafisz zachować odwagę tam, gdzie inni się wycofują lub zatrzymują. Dobrze odnajdujesz się w momentach przełomu, gdy trzeba zrobić krok w nieznane. Twoja gotowość do ryzyka często otwiera nowe ścieżki."
+        "Masz odwagę zrobić krok tam, gdzie inni się zatrzymują. Dobrze odnajdujesz się w przełomowych momentach, gdy trzeba spróbować czegoś nieznanego. Twoja gotowość do ryzyka otwiera nowe możliwości."
       ],
       "watchOut": [
-        "Zdarza się, że intensywność przesłania Ci konsekwencje, które pojawiają się później. Czasem mylisz napięcie z kierunkiem."
+        "Silne emocje mogą przesłonić skutki, które ujawnią się dopiero później. Czasem samo poczucie ekscytacji bierzesz za znak, że idziesz w dobrą stronę."
       ],
       "underPressure": [
-        "Pod presją jeszcze mocniej pchasz się do przodu, zamiast zwalniać. Adrenalina pomaga Ci działać, ale potrafi zagłuszyć sygnały ostrzegawcze."
+        "Pod presją jeszcze mocniej przyspieszasz. Adrenalina pomaga Ci działać, ale może też zagłuszać sygnały ostrzegawcze."
       ],
       "relationships": [
-        "W relacjach jesteś intensywny i wciągający, ale nie zawsze stabilny. Ludzie czują przy Tobie ekscytację, choć bywa, że trudno im za Tobą nadążyć. Bliskość pojawia się tam, gdzie jest przestrzeń na zmienność i tempo."
+        "Wnosisz do relacji emocje i ekscytację, choć nie zawsze dajesz poczucie stabilności. Inni chętnie dają się porwać Twojej energii, ale czasem trudno im nadążyć. Dobrze czujesz się tam, gdzie jest miejsce na zmianę i spontaniczne decyzje."
       ]
     },
     "P16": {
       "core": [
-        "Masz silną potrzebę poruszania ludzi i sytuacji, zamiast biernego obserwowania. Życie nabiera dla Ciebie sensu wtedy, gdy coś zaczyna reagować, zmieniać się i odpowiadać na Twoją obecność."
+        "Wolisz zachęcać ludzi do działania, niż przyglądać się z boku. Czujesz satysfakcję, gdy dzięki Tobie coś się ożywia, zmienia lub rusza z miejsca."
       ],
       "daily": [
-        "Naturalnie wnosisz energię tam, gdzie wcześniej panowała stagnacja lub zawieszenie. Reagujesz na ludzi, emocje i dynamikę chwili szybciej, niż zdążysz to nazwać. Często inicjujesz ruch, zanim inni uświadomią sobie, że czegoś im brakowało."
+        "Wnosisz energię tam, gdzie niewiele się dzieje. Szybko wyczuwasz nastrój ludzi i reagujesz na to, co wydarza się w danej chwili. Często inicjujesz coś, zanim inni zdążą zauważyć, że brakowało im impulsu."
       ],
       "strengths": [
-        "Potrafisz ożywić atmosferę i uruchomić potencjał, który był uśpiony. Łączysz ludzi wokół impulsu, emocji lub wspólnego momentu, nawet jeśli trwa on krótko. Twoja obecność sprawia, że rzeczy zaczynają się dziać."
+        "Potrafisz ożywić atmosferę i wydobyć z ludzi chęć działania. Łączysz ich wokół pomysłu, emocji albo wspólnie przeżytej chwili. Przy Tobie łatwiej się zaangażować i spróbować czegoś nowego."
       ],
       "watchOut": [
-        "Zdarza się, że ciągły ruch przykrywa potrzebę zatrymania i domknięcia spraw. Gdy energia opada, możesz odczuwać pustkę lub zniecierpliwienie."
+        "Ciągła aktywność może utrudniać Ci zatrzymanie się i dokończenie rozpoczętych spraw. Gdy energia spada, możesz odczuwać pustkę lub zniecierpliwienie."
       ],
       "underPressure": [
-        "Pod presją szukasz jeszcze więcej bodźców i kontaktu, zamiast zwalniać. Ruch pomaga Ci rozładować napięcie, ale potrafi też odsunąć moment refleksji."
+        "Pod presją szukasz jeszcze więcej zajęć i kontaktu z ludźmi. Aktywność pomaga rozładować napięcie, ale czasem odsuwa potrzebną chwilę namysłu."
       ],
       "relationships": [
-        "W relacjach jesteś intensywny, żywy i łatwy do wyczucia. Ludzie szybko reagują na Twoją energię, nawet jeśli nie zawsze potrafią za nią nadążyć. Bliskość pojawia się tam, gdzie jest przestrzeń na spontaniczność, zmienność i emocje."
+        "Okazujesz emocje wyraźnie i łatwo wyczuć Twój nastrój. Ludzie szybko reagują na Twoją energię, choć nie zawsze dotrzymują Ci kroku. Bliskość budujesz tam, gdzie jest miejsce na spontaniczność, zmiany i szczere emocje."
       ]
     }
   },
@@ -671,13 +685,13 @@
       "how": "Jak to działa?",
       "sample": "Zobacz przykładowy wynik",
       "nav": "Zanim zaczniesz",
-      "communityAlt": "Ilustracyjny kolaż portretów społeczności",
+      "communityAlt": "Kolaż przykładowych portretów",
       "avatarAlt": "Awatar osobowości {number} z 16",
       "refund": "Nie tego oczekiwałeś? Poproś o zwrot w ciągu 7 dni, bez podawania powodu. Jeden zwrot na użytkownika.",
       "refundTerms": "Zasady zwrotów",
       "detailsTitle": "Co odblokujesz za 1 USD?",
-      "detailsBody": "Twój typ osobowości i awatar, wyniki cech oraz sześć części o tym, co Cię napędza, codziennych zachowaniach, mocnych stronach, słabych punktach, presji i relacjach. Pobierz PDF i zachowaj go na później.",
-      "detailsFree": "Odpowiadanie jest darmowe. Pełny wynik kosztuje 1 USD. Nie potrzebujesz konta.",
+      "detailsBody": "Twój typ osobowości, awatar i wyniki cech. Do tego sześć krótkich opisów: co Cię napędza, jak działasz na co dzień, Twoje mocne strony, na co warto uważać, reakcje pod presją i relacje. Raport PDF możesz zachować na później.",
+      "detailsFree": "Test jest darmowy. Pełny wynik kosztuje 1 USD. Nie potrzebujesz konta.",
       "moreTitle": "Chcesz wiedzieć więcej, zanim zaczniesz?",
       "moreHow": "Sprawdź, jak działa test z 25 pytaniami",
       "moreBody": "oraz co wynik może Ci powiedzieć, a czego nie.",
@@ -695,14 +709,16 @@
       "about": "O nas",
       "compare16": "Porównanie z 16Personalities",
       "compareMind": "Porównanie z MindTypo",
-      "footer": "Stopka"
+      "footer": "Stopka",
+      "language": "Wybierz język"
     },
     "preview": {
       "label": "Wybrane zrzuty ekranu wyniku osobowości",
-      "profileAlt": "Wynik Animatora: awatar, główne cechy i codzienne zachowania",
+      "profileAlt": "Przykładowy raport po angielsku: awatar, motywacje i codzienne zachowania",
       "detailAlt": "Częściowo zasłonięte sekcje o mocnych stronach, słabych punktach, presji i relacjach",
       "traitsAlt": "Wykresy cech osobowości: okrągłe wskaźniki i pięć kolorowych pasków",
-      "caption": "Fragment przykładowego wyniku. Twój profil zależy od Twoich odpowiedzi."
+      "caption": "Fragment przykładowego wyniku. Twój profil zależy od Twoich odpowiedzi.",
+      "languageNote": "Przykład po angielsku. Swój raport otrzymasz w wybranym języku."
     },
     "titles": {
       "pricing": "Darmowy test osobowości. Pełny raport za 1 USD.",
@@ -714,9 +730,9 @@
     },
     "descriptions": {
       "pricing": "Odpowiedz bezpłatnie na 25 pytań. Odblokuj typ osobowości, awatar, wyniki cech i raport PDF za 1 USD, jednorazowo. Bez konta i subskrypcji.",
-      "how": "Co mierzy 25 pytań, jak cechy Big Five tworzą 16 profili tellmejoe., co oznacza trafność i jak działają ponowne testy oraz zwroty.",
+      "how": "Sprawdź, co mierzy 25 pytań, jak dobieramy jeden z 16 profili i jak rozumieć wynik. Poznaj też zasady powtarzania testu i zwrotów.",
       "sample": "Fragment Twojego wyniku: awatar osobowości i wykresy cech. Kilka szczegółów, bez odsłaniania całego raportu.",
-      "about": "Krótki test osobowości do autorefleksji, prowadzony przez osobę z jednoosobową działalnością w Szwecji. Skontaktuj się z tellmejoe. w sprawie raportu lub płatności.",
+      "about": "Krótki test, który pomaga lepiej poznać siebie. tellmejoe. to jednoosobowa firma ze Szwecji. Masz pytania o raport lub płatność? Napisz do nas.",
       "compare16": "Porównaj krótki raport za 1 USD z darmowymi wynikami i płatnymi narzędziami kariery 16Personalities. Różne podejścia, wyjaśnione prostym językiem.",
       "compareMind": "Porównaj 25 pytań i raport za 1 USD w tellmejoe. z testem MindTypo: 93 pytania, darmowe wyniki podstawowe i pełny raport za 9,90 USD."
     },
@@ -731,7 +747,7 @@
       "terms": "Regulamin",
       "founder": "Poznaj autora"
     },
-    "howIntro": "Dla osób, które chcą nazwać swoje codzienne zachowania i porównać je ze znajomymi. To narzędzie do autorefleksji, nie do rekrutacji ani diagnozy.",
+    "howIntro": "Ten test pomaga nazwać to, co zauważasz w swoim zachowaniu, i porównać wrażenia ze znajomymi. Służy lepszemu poznaniu siebie, a nie diagnozie ani ocenie kandydatów do pracy.",
     "pricing": {
       "freeTitle": "Test: bezpłatny",
       "freeBody": "25 pytań. Kilka minut. Bez zakładania konta. Najpierw odpowiedz, potem zdecyduj, czy chcesz zapłacić.",
@@ -741,11 +757,11 @@
       "features": [
         "Twój typ osobowości i awatar",
         "Wyniki pięciu cech oraz stabilność emocjonalna",
-        "Sześć części: główne cechy, codzienne zachowania, mocne strony, słabe punkty, presja i relacje",
+        "Sześć opisów: co Cię napędza, codzienne nawyki, mocne strony, na co uważać, reakcje pod presją i relacje",
         "PDF do pobrania i zachowania"
       ],
       "buyTitle": "Zobacz, co kupujesz",
-      "buyBody": "Obejrzyj próbkę przed rozpoczęciem testu. Powtórzenie testu jest darmowe; odblokowanie nowego wyniku kosztuje kolejne 1 USD.",
+      "buyBody": "Zobacz przykładowy raport przed rozpoczęciem testu. Możesz powtórzyć test za darmo, ale odblokowanie nowego wyniku kosztuje kolejne 1 USD.",
       "paymentTitle": "Płatność i zwroty",
       "paymentBody": "Bezpieczna płatność przez Stripe. Nie otrzymujemy pełnych danych Twojej karty.",
       "refund": "Nie tego oczekiwałeś? Poproś o zwrot w ciągu 7 dni, bez podawania powodu. Jeden zwrot na użytkownika.",
@@ -755,13 +771,13 @@
       "compareLink": "Zobacz porównanie i źródło"
     },
     "sample": {
-      "title": "Mały podgląd. Twój własny wynik czeka.",
+      "title": "Zajrzyj do przykładowego raportu",
       "body": "Te wybrane fragmenty pokazują wygląd wyniku. Twój profil, awatar i wyniki cech zależą od Twoich odpowiedzi.",
-      "included": "Pełny wynik za 1 USD obejmuje główne cechy, codzienne zachowania, mocne strony, słabe punkty, reakcje pod presją i relacje oraz PDF do zachowania."
+      "included": "Za 1 USD poznasz to, co Cię napędza, swoje nawyki i mocne strony, a także to, na co warto uważać, jak reagujesz pod presją i budujesz relacje. Otrzymasz też raport PDF do pobrania."
     },
     "about": {
-      "title": "Krótki sposób na poznanie swoich zachowań",
-      "body": "tellmejoe. oferuje test osobowości z 25 pytaniami i raport za 1 USD. Służy osobistej refleksji i rozmowom ze znajomymi.",
+      "title": "Kilka minut, żeby lepiej poznać siebie",
+      "body": "tellmejoe. to test z 25 pytaniami i pełny raport za 1 USD. Pomaga przyjrzeć się sobie i daje temat do ciekawych rozmów ze znajomymi.",
       "operatorTitle": "Kto prowadzi serwis?",
       "operatorBody": "Zgodnie z regulaminem tellmejoe. jest prowadzone przez osobę z jednoosobową działalnością gospodarczą w Szwecji.",
       "contactTitle": "Masz pytania o raport lub płatność?",
@@ -769,7 +785,7 @@
       "howLink": "Sprawdź, jak działa test i czego możesz się z niego dowiedzieć"
     },
     "comparison": {
-      "intro": "Wybierz tellmejoe., jeśli chcesz krótkiej autorefleksji i PDF za 1 USD. Wybierz inny serwis, jeśli jego darmowe wyniki, model lub dodatkowe narzędzia lepiej odpowiadają Twoim potrzebom. Nie jesteśmy powiązani z żadnym z tych serwisów.",
+      "intro": "Wybierz tellmejoe., jeśli chcesz w kilka minut lepiej poznać siebie i otrzymać raport PDF za 1 USD. Inny serwis może bardziej Ci odpowiadać, jeśli szukasz darmowego wyniku lub dodatkowych narzędzi. Nie jesteśmy powiązani z żadnym z porównywanych serwisów.",
       "caption": "Co otrzymujesz przed płatnością i po niej",
       "feature": "Cecha",
       "time": "Czas",
@@ -781,11 +797,11 @@
       "sixteenTime": "Około 10 minut",
       "ourFree": "Pytania; pełny wynik kosztuje 1 USD",
       "mindFree": "Test, typ, wyniki cech i krótkie wyjaśnienie",
-      "sixteenFree": "Test osobowości i podstawowe wyniki typu",
+      "sixteenFree": "Test osobowości i podstawowy opis typu",
       "ourPaid": "1 USD jednorazowo za jeden wynik i PDF",
       "mindPaid": "Pełny raport: 9,90 USD jednorazowo; mogą dojść podatki",
       "sixteenPaid": "Premium Career Suite; aktualne ceny regionalne na stronie serwisu",
-      "ourFramework": "Cechy Big Five przeliczone na 16 profili tellmejoe.",
+      "ourFramework": "Cechy Wielkiej Piątki jako podstawa wyboru jednego z 16 profili tellmejoe.",
       "mindFramework": "Preferencje osobowości inspirowane typologią Junga",
       "sixteenFramework": "Własny model 16 typów osobowości",
       "depthTitle": "Różne produkty, różna szczegółowość",
@@ -801,15 +817,15 @@
     "faq": [
       {
         "question": "Co mierzy 25 pytań?",
-        "answer": "Po pięć pytań dotyczy ekstrawersji, otwartości, sumienności, ugodowości i neurotyczności, czyli cech Big Five. Odpowiadasz na pięciostopniowej skali. Wyniki od 0 do 100 opisują Twoje odpowiedzi, a nie pozycję procentylową względem innych osób."
+        "answer": "Każdej z pięciu cech Wielkiej Piątki poświęcamy pięć pytań. Są to ekstrawersja, otwartość, sumienność, ugodowość i neurotyczność. Przy każdym zdaniu wybierasz jedną z pięciu odpowiedzi. Wynik od 0 do 100 opisuje Twoje odpowiedzi — nie pokazuje, jaki procent osób uzyskał wynik niższy od Ciebie."
       },
       {
         "question": "Jak pięć cech tworzy 16 typów osobowości?",
-        "answer": "tellmejoe. stosuje własne przeliczenie: energia społeczna wynika z ekstrawersji, potrzeba struktury z sumienności, orientacja łączy ugodowość i otwartość, a spokój jest odwrotnością neurotyczności. Każda oś jest dzielona wokół środka, aby wybrać jeden z 16 profili. To profile tellmejoe., nie oficjalne czteroliterowe typy MBTI."
+        "answer": "Korzystamy z własnego sposobu łączenia wyników. Ekstrawersja opisuje energię w kontaktach z ludźmi, sumienność — potrzebę porządku, a połączenie ugodowości i otwartości — ogólne nastawienie. Spokój obliczamy jako odwrotność neurotyczności. Wynik po jednej lub drugiej stronie środka każdej z tych czterech skal wskazuje jeden z 16 profili. To profile tellmejoe., a nie oficjalne czteroliterowe typy MBTI."
       },
       {
         "question": "Czy wynik jest trafny? Czy to diagnoza kliniczna?",
-        "answer": "Pytania opierają się na modelu Big Five, ale nie oznacza to walidacji tego konkretnego testu z 25 pytaniami ani jego 16 profili. Nie publikujemy niezależnie zmierzonego wskaźnika trafności. Raport służy refleksji i rozmowom ze znajomymi, nie diagnozowaniu, rekrutacji ani decyzjom klinicznym."
+        "answer": "Pytania opierają się na modelu Wielkiej Piątki. Nie oznacza to jednak, że trafność tego konkretnego testu i podziału na 16 profili została niezależnie potwierdzona. Nie podajemy procentowego wskaźnika trafności. Traktuj raport jako okazję do przyjrzenia się sobie i rozmowy ze znajomymi, nie jako podstawę diagnozy, rekrutacji ani decyzji medycznych."
       },
       {
         "question": "Co jest darmowe, a co kosztuje 1 USD?",
@@ -824,5 +840,12 @@
         "answer": "Regulamin pozwala poprosić o zwrot w ciągu 7 dni bez podawania powodu, z limitem jednego zwrotu na użytkownika. Napisz na support@hellotmj.com i podaj informacje pozwalające odnaleźć płatność. Obsługuje ją Stripe; tellmejoe. nie otrzymuje pełnych danych Twojej karty."
       }
     ]
+  },
+  "Legal": {
+    "back": "Wróć",
+    "privacyTitle": "Polityka prywatności",
+    "termsTitle": "Regulamin",
+    "updated": "Ostatnia aktualizacja: {date}",
+    "languageNotice": "Ten dokument jest obecnie dostępny w języku angielskim."
   }
 }

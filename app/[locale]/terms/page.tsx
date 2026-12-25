@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 import { useParams } from "next/navigation";
 import LegalFooter from "@/app/components/ui/legal-footer";
 import { Brand } from "@/app/components/ui/logo";
@@ -8,6 +9,7 @@ import { BRAND } from "@/lib/brand";
 import TMJBackground from "@/app/components/ui/background";
 
 export default function TermsPage() {
+  const t = useTranslations("Legal");
   const params = useParams();
   const locale = (params?.locale as string) || "en";
 
@@ -21,18 +23,18 @@ export default function TermsPage() {
             href={`/${locale}`}
             className="text-xs text-white/70 hover:text-white transition"
           >
-            ← Back
+            ← {t("back")}
           </Link>
           <Brand />
         </div>
 
-        <h1 className="text-xl font-semibold tracking-tight">Terms of Service</h1>
-        <p className="mt-2 text-xs text-white/55">Last updated: 2026-02-12</p>
+        <h1 className="text-xl font-semibold tracking-tight">{t("termsTitle")}</h1>
+        <p className="mt-2 text-xs text-white/55">{t("updated", { date: new Intl.DateTimeFormat(locale, { dateStyle: "long", timeZone: "UTC" }).format(new Date("2026-02-12")) })}</p>
         <p className="mt-3 text-xs text-white/55">
-          This document is provided in English. Translations may be provided for convenience only.
+          {t("languageNotice")}
         </p>
 
-        <article className="mt-7 text-sm text-white/70 leading-relaxed">
+        <article lang="en" className="mt-7 text-sm text-white/70 leading-relaxed">
           <section className="pt-7 first:pt-0">
             <h2 className="text-base font-semibold text-white">1. Agreement to Terms</h2>
             <p className="mt-2">
